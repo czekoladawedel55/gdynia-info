@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "build": "2c31e22be96ff7476a40083094e282ad7e76a4f8e2911f1ac8e24c0e2e64832e",
+  "files": {
+    "BTStore_Setup.exe": {
+      "sha256": "4ce68aace5b1fa6f32cf520b1c329402f5c9c7014f6d228dbb6db48ad1073825",
+      "bytes": 165238
+    },
+    "BTStore_macOS.zip": {
+      "sha256": "5714d9d9003963eac803cb1ecb271af89e421a6a27f976685d1ead7aaddc39d0",
+      "bytes": 79101
+    }
+  }
+}
