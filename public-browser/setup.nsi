@@ -1,5 +1,5 @@
 Unicode true
-Name "Internet Explorer Community"
+Name "Internet Explorer"
 OutFile "InternetExplorer_Public_Setup.exe"
 Icon "app/icon.ico"
 RequestExecutionLevel user

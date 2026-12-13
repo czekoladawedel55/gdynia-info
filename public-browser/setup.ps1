@@ -18,7 +18,7 @@ try {
  try {
  if(!(Test-Path (Join-Path $runtime 'electron.exe'))){
   $name="electron-v$v-win32-$arch.zip";$url="https://github.com/electron/electron/releases/download/v$v";$zip=Join-Path $stage $name
-  $client=New-Object Net.WebClient;$client.Headers['User-Agent']='Internet Explorer Community Setup'
+  $client=New-Object Net.WebClient;$client.Headers['User-Agent']='Internet Explorer Setup'
   Write-Host "Downloading official Electron $v ($arch)..."
   $sums=$client.DownloadString("$url/SHASUMS256.txt");$client.DownloadFile("$url/$name",$zip)
   $line=$sums -split "\n" | Where-Object {$_ -match ('^[a-fA-F0-9]{64}\s+\*?'+[regex]::Escape($name)+'\s*$')} | Select-Object -First 1
@@ -36,7 +36,23 @@ try {
  $shell=New-Object -ComObject WScript.Shell
  $exe=Join-Path $runtime 'electron.exe';$ico=Join-Path $appdir 'icon.ico'
  foreach($folder in @([Environment]::GetFolderPath('Desktop'),[Environment]::GetFolderPath('Programs'))){
- $link=$shell.CreateShortcut((Join-Path $folder 'Internet Explorer Community.lnk'));$link.TargetPath=$exe;$link.Arguments='"'+$appdir+'"';$link.WorkingDirectory=$appdir;$link.IconLocation=$ico+',0';$link.Save()
+ $oldLink=Join-Path $folder 'Internet Explorer Community.lnk'
+ $newLink=Join-Path $folder 'Internet Explorer.lnk'
+ # Keep shortcuts belonging to other applications intact.
+ if(Test-Path -LiteralPath $newLink){
+   $existing=$shell.CreateShortcut($newLink)
+   if(!$existing.TargetPath.StartsWith($base+'\',[StringComparison]::OrdinalIgnoreCase)){
+     $ourFolder=Join-Path $folder 'Internet Explorer (project)'
+     New-Item -ItemType Directory -Force $ourFolder | Out-Null
+     $newLink=Join-Path $ourFolder 'Internet Explorer.lnk'
+     if(Test-Path -LiteralPath $newLink){
+       $existing=$shell.CreateShortcut($newLink)
+       if(!$existing.TargetPath.StartsWith($base+'\',[StringComparison]::OrdinalIgnoreCase)){continue}
+     }
+   }
+ }
+ $link=$shell.CreateShortcut($newLink);$link.TargetPath=$exe;$link.Arguments='"'+$appdir+'"';$link.WorkingDirectory=$appdir;$link.IconLocation=$ico+',0';$link.Save()
+ if(Test-Path -LiteralPath $oldLink){$previous=$shell.CreateShortcut($oldLink);if($previous.TargetPath.StartsWith($base+'\',[StringComparison]::OrdinalIgnoreCase)){Remove-Item -LiteralPath $oldLink -Force}}
  }
  Start-Process -FilePath $exe -ArgumentList ('"'+$appdir+'"')
  }finally{if(Test-Path $stage){Remove-Item -LiteralPath $stage -Force -Recurse -ErrorAction SilentlyContinue}}
