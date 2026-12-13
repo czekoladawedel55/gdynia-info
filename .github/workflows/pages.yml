@@ -49,6 +49,10 @@ jobs:
       - name: Zweryfikuj opublikowany APK
         run: |
           python3 -c "import json, hashlib, zipfile; from pathlib import Path; p=Path('site/download'); m=json.loads((p/'android-manifest.json').read_text()); f=p/m['file']; assert f.stat().st_size==m['bytes']; assert hashlib.sha256(f.read_bytes()).hexdigest()==m['sha256']; assert zipfile.ZipFile(f).testzip() is None; print('Android',m['version'],'verified')"
+      - name: Sprawdź BT Store APK
+        run: |
+          node --check site/store/downloads/downloads.js
+          python3 -c "import json, hashlib, zipfile; from pathlib import Path; p=Path('site/store/downloads'); m=json.loads((p/'android.json').read_text()); f=p/m['file']; assert f.stat().st_size==m['bytes']; assert hashlib.sha256(f.read_bytes()).hexdigest()==m['sha256']; assert zipfile.ZipFile(f).testzip() is None"
       - name: Zachowaj dane dla kolejnego odczytu
         run: |
           git config user.name 'github-actions[bot]'
