@@ -10,3 +10,5 @@ header,nav,#addressForm,#tabs,footer,aside{flex-shrink:0}
 
 /* Hide desktop status strip */
 body>footer{display:none!important}
+
+#nav-error{padding:8px 12px;background:#fff2ce;color:#713900;overflow-wrap:anywhere;flex-shrink:0}
