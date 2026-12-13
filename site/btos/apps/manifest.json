@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "apps": {
+    "internet-explorer": {
+      "version": "1.0.5",
+      "file": "internet-explorer.zip",
+      "sha256": "176b1d4bd1f2c7510533a18383cdffa7d0c592aa959f08a1dd6eff2f6e3c3645",
+      "bytes": 45468
+    },
+    "btstore": {
+      "version": "0.1.0",
+      "file": "btstore.zip",
+      "sha256": "1fb5a9c145b058d85b27c8657da715512968ad7c78810b0fb204ad9c73894293",
+      "bytes": 3038
+    }
+  }
+}
