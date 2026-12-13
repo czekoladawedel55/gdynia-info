@@ -29,11 +29,19 @@ jobs:
           python3 update.py
           python3 public-browser/rss.py
           python3 -c "import base64; from pathlib import Path; Path('site/download/icon.png').write_bytes(base64.b64decode(Path('public-browser/icon.b64').read_text()))"
+      - name: Zbuduj publiczne instalatory (tylko gdy zmienił się kod)
+        continue-on-error: true
+        run: |
+          if ! command -v makensis >/dev/null || ! /usr/bin/python3 -c 'from PIL import Image'; then
+            sudo apt-get update -qq
+            sudo apt-get install -y nsis python3-pil
+          fi
+          /usr/bin/python3 public-browser/build.py
       - name: Zachowaj dane dla kolejnego odczytu
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add site/news.json
+          git add site/news.json site/download/ site/rss.xml
           if ! git diff --cached --quiet; then
             git commit -m 'Aktualizacja danych Gdynia INFO'
             git pull --rebase origin main
