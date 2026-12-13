@@ -31,6 +31,7 @@ jobs:
           python3 -c "import base64; from pathlib import Path; Path('site/download/icon.png').write_bytes(base64.b64decode(Path('public-browser/icon.b64').read_text()))"
       - name: Aktualizuj regionalne wiadomości World INFO
         run: |
+          node --check site/world/translations.js
           node --check site/world/portal.js
           python3 world_update.py
       - name: Zbuduj publiczne instalatory (tylko gdy zmienił się kod)

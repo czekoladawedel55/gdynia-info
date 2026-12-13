@@ -8,7 +8,7 @@ P=Path('site/world'); C=json.loads((P/'catalog.json').read_text()); now=datetime
 template=(P/'index.html').read_text()
 for c in C:
     d=P/c['code'];d.mkdir(exist_ok=True)
-    (d/'index.html').write_text(template.replace('<html lang="pl">','<html lang="pl" data-country="'+c['code']+'">',1).replace('<head>','<head><base href="../">',1),encoding='utf-8')
+    (d/'index.html').write_text(template.replace('<html lang="en">','<html lang="'+c['lang']+'" data-country="'+c['code']+'">',1).replace('<head>','<head><base href="../">',1),encoding='utf-8')
 def out(c,i):
     return P/'feeds'/c['code']/('country.json' if i is None else f'city-{i}.json')
 def age(p):
