@@ -1,10 +1,10 @@
 {
-  "version": "1.0.3",
-  "versionCode": 5,
+  "version": "1.0.4",
+  "versionCode": 6,
   "package": "pl.bartek.retroexplorer.community",
   "file": "InternetExplorer_Public.apk",
-  "bytes": 37427,
-  "sha256": "d07f0b67b7fa33c1003182994785268850e793d00b58e40864257ebd8955c109",
+  "bytes": 41523,
+  "sha256": "5cfdd2189126a29e6533b254c5952b960a2d4e310c8b594241ead6ec60f12805",
   "certificate_sha256": "d4d6befe1776581ece89d9a31b0f1bb2f99b2346fde675b1a4efc05948fe0caf",
   "minSdk": 26
 }
