@@ -29,6 +29,10 @@ jobs:
           python3 update.py
           python3 public-browser/rss.py
           python3 -c "import base64; from pathlib import Path; Path('site/download/icon.png').write_bytes(base64.b64decode(Path('public-browser/icon.b64').read_text()))"
+      - name: Aktualizuj regionalne wiadomości World INFO
+        run: |
+          node --check site/world/portal.js
+          python3 world_update.py
       - name: Zbuduj publiczne instalatory (tylko gdy zmienił się kod)
         continue-on-error: true
         run: |
@@ -42,6 +46,7 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add site/news.json site/download/ site/rss.xml
+          if [ -d site/world/feeds ]; then git add site/world/feeds; fi
           if ! git diff --cached --quiet; then
             git commit -m 'Aktualizacja danych Gdynia INFO'
             git pull --rebase origin main
