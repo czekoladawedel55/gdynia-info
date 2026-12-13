@@ -37,12 +37,12 @@ with tempfile.TemporaryDirectory() as td:
     im.resize((512,512)).save(resources/'InternetExplorer.icns')
     launcher=contents/'MacOS/InternetExplorer';shutil.copyfile(src/'mac.sh',launcher);launcher.chmod(0o755)
     subprocess.run(['bash','-n',str(launcher)],check=True)
-    (contents/'Info.plist').write_bytes(plistlib.dumps({'CFBundleName':'Internet Explorer Community','CFBundleDisplayName':'Internet Explorer Community','CFBundleExecutable':'InternetExplorer','CFBundleIconFile':'InternetExplorer.icns','CFBundleIdentifier':'pl.gdyniainfo.explorer.community','CFBundlePackageType':'APPL','CFBundleShortVersionString':'1.0.3','CFBundleVersion':'4','LSMinimumSystemVersion':'10.11','NSHighResolutionCapable':True}))
+    (contents/'Info.plist').write_bytes(plistlib.dumps({'CFBundleName':'Internet Explorer Community','CFBundleDisplayName':'Internet Explorer Community','CFBundleExecutable':'InternetExplorer','CFBundleIconFile':'InternetExplorer.icns','CFBundleIdentifier':'pl.gdyniainfo.explorer.community','CFBundlePackageType':'APPL','CFBundleShortVersionString':'1.0.4','CFBundleVersion':'5','LSMinimumSystemVersion':'10.11','NSHighResolutionCapable':True}))
     with zipfile.ZipFile(t/names[1],'w',zipfile.ZIP_DEFLATED) as z:
         for p in mac.rglob('*'):
             if p.is_file():z.write(p,p.relative_to(t))
     shutil.copyfile(t/names[0],dest/names[0]);shutil.copyfile(t/names[1],dest/names[1]);(dest/'icon.png').write_bytes(png)
-    m={'version':'1.0.3-preview','build':build,'files':{n:{'sha256':hashlib.sha256((dest/n).read_bytes()).hexdigest(),'bytes':(dest/n).stat().st_size} for n in names}}
+    m={'version':'1.0.4-preview','build':build,'files':{n:{'sha256':hashlib.sha256((dest/n).read_bytes()).hexdigest(),'bytes':(dest/n).stat().st_size} for n in names}}
     manifest.write_text(json.dumps(m,indent=2)+'\n')
     for p in dest.iterdir():
         if p.is_file() and p.name.startswith('InternetExplorer_') and p.suffix.lower() in ('.exe','.zip','.dmg','.msi') and p.name not in names:p.unlink()

@@ -48,6 +48,7 @@ public class MainActivity extends Activity {
         caption.setBackground(blue);caption.setPadding(dp(7),0,dp(5),0);
         ImageView logo=new ImageView(this);logo.setImageResource(getResources().getIdentifier("explorer","drawable",getPackageName()));
         caption.addView(logo,new LinearLayout.LayoutParams(dp(26),dp(26)));
+        logo.setContentDescription("Internet Explorer");logo.setFocusable(true);logo.setOnClickListener(v->logoAnimation());
         caption.addView(btn("⚙","Ustawienia / Settings",()->settings(false)),new LinearLayout.LayoutParams(dp(39),dp(30)));
         title=new TextView(this);title.setTextColor(Color.WHITE);title.setTextSize(15);title.setTypeface(null,Typeface.BOLD);title.setSingleLine(true);title.setEllipsize(android.text.TextUtils.TruncateAt.END);
         caption.addView(title,new LinearLayout.LayoutParams(0,dp(30),1));title.setGravity(Gravity.CENTER_VERTICAL);title.setText("Internet Explorer");
@@ -75,6 +76,27 @@ public class MainActivity extends Activity {
         content=new FrameLayout(this);content.setBackgroundColor(Color.WHITE);root.addView(content,new LinearLayout.LayoutParams(-1,0,1));
         status=new TextView(this);status.setTextSize(11);status.setTextColor(INK);status.setPadding(dp(6),0,dp(6),0);status.setGravity(Gravity.CENTER_VERTICAL);status.setSingleLine(true);status.setEllipsize(android.text.TextUtils.TruncateAt.END);status.setVisibility(View.GONE);
         newTab(home());if(!prefs.getBoolean("configured",false))settings(true);
+    }
+
+    private void logoAnimation(){
+        Dialog d=new Dialog(this);
+        d.requestWindowFeature(Window.FEATURE_NO_TITLE);
+        FrameLayout scene=new FrameLayout(this);
+        GradientDrawable gradient=new GradientDrawable(GradientDrawable.Orientation.TL_BR,new int[]{0xffa4d5ff,0xff3976bf,0xff082d63});gradient.setCornerRadius(dp(12));scene.setBackground(gradient);
+        LinearLayout stack=new LinearLayout(this);stack.setOrientation(1);stack.setGravity(Gravity.CENTER);stack.setPadding(dp(18),dp(25),dp(18),dp(25));
+        ImageView emblem=new ImageView(this);emblem.setImageResource(getResources().getIdentifier("explorer","drawable",getPackageName()));stack.addView(emblem,new LinearLayout.LayoutParams(dp(132),dp(132)));
+        TextView name=new TextView(this);name.setText("Internet Explorer");name.setTextColor(Color.WHITE);name.setTextSize(25);name.setGravity(Gravity.CENTER);name.setTypeface(null,Typeface.BOLD);stack.addView(name);
+        TextView edition=new TextView(this);edition.setText("Community Edition");edition.setTextColor(0xffe6f4ff);edition.setTextSize(13);edition.setGravity(Gravity.CENTER);stack.addView(edition);
+        scene.addView(stack,new FrameLayout.LayoutParams(-1,-1));d.setContentView(scene);d.setCancelable(true);d.setCanceledOnTouchOutside(true);
+        scene.setOnClickListener(v->d.dismiss());d.show();Window w=d.getWindow();if(w!=null){w.setBackgroundDrawableResource(android.R.color.transparent);w.setLayout(Math.min(dp(460),getResources().getDisplayMetrics().widthPixels-dp(40)),dp(280));}
+        boolean motion=android.os.Build.VERSION.SDK_INT<26||android.animation.ValueAnimator.areAnimatorsEnabled();
+        if(motion){emblem.setAlpha(0f);emblem.setScaleX(.3f);emblem.setScaleY(.3f);emblem.setRotation(-65f);
+            emblem.animate().alpha(1f).scaleX(1.12f).scaleY(1.12f).rotation(12f).setDuration(680).withEndAction(()->emblem.animate().scaleX(1f).scaleY(1f).rotation(0f).setDuration(430).start()).start();
+            name.setAlpha(0);name.setTranslationY(dp(10));edition.setAlpha(0);
+            name.animate().alpha(1).translationY(0).setStartDelay(350).setDuration(520).start();edition.animate().alpha(1).setStartDelay(450).setDuration(520).start();
+        }
+        Handler h=new Handler(Looper.getMainLooper());Runnable close=()->{if(d.isShowing()&&!isFinishing()&&!isDestroyed())d.dismiss();};
+        d.setOnDismissListener(x->{h.removeCallbacks(close);emblem.animate().cancel();name.animate().cancel();edition.animate().cancel();});h.postDelayed(close,3200);
     }
     private TextView btn(String text,String desc,Runnable click){TextView v=new TextView(this);v.setText(text);v.setTextSize(20);v.setTypeface(null,Typeface.BOLD);v.setGravity(Gravity.CENTER);v.setTextColor(0xff194d9a);String en=englishLabel(desc);translated.put(v,new String[]{desc,en});v.setContentDescription(tr(desc,en));v.setBackground(bg(0xfff9f8ef,0xffa5a9a0));v.setOnClickListener(x->click.run());v.setTooltipText(tr(desc,en));return v;}
     private void addButton(LinearLayout bar,String text,String desc,Runnable click){LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(0,-1,1);p.setMargins(dp(1),0,dp(1),0);bar.addView(btn(text,desc,click),p);}
