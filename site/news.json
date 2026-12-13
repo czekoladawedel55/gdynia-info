@@ -1,30 +1,215 @@
 {
-  "checked_at": "2026-12-13",
-  "initial": true,
-  "sources": {
-    "ZKM Gdynia": "Oczekuje na pierwszy automatyczny odczyt",
-    "Miasto Gdynia": "Oczekuje na pierwszy automatyczny odczyt"
-  },
+  "checked_at": "2026-12-13T20:34:10.118109+01:00",
   "items": [
     {
       "category": "transport",
       "source": "ZKM Gdynia",
-      "title": "Aktualne komunikaty komunikacji miejskiej",
-      "summary": "Oficjalna lista zmian tras i rozkładów; sprawdź czas obowiązywania danego komunikatu.",
-      "url": "https://zkmgdynia.pl/komunikaty/"
+      "title": "Przeniesienie przystanków Maciejewicza 01 i 02 w Gdyni",
+      "url": "https://zkmgdynia.pl/komunikaty/przeniesienie-przystankow-maciejewicza-01-i-02-w-gdyni-453"
+    },
+    {
+      "category": "transport",
+      "source": "ZKM Gdynia",
+      "title": "Przebudowa ul. Dębogórskiej w Rumi. Zmiany tras linii",
+      "url": "https://zkmgdynia.pl/komunikaty/przebudowa-ul-debogorskiej-w-rumi-zmiany-tras-linii-460"
+    },
+    {
+      "category": "transport",
+      "source": "ZKM Gdynia",
+      "title": "Jeden kierunek ruchu na ul. Tetmajera w Gdyni. Zmiana tras linii 204 i 252",
+      "url": "https://zkmgdynia.pl/komunikaty/jeden-kierunek-ruchu-na-ul-tetmajera-w-gdyni-zmiana-tras-linii-204-i-252-477"
+    },
+    {
+      "category": "transport",
+      "source": "ZKM Gdynia",
+      "title": "Prace drogowe na ul. Swarzewskiej w Gdyni. Tymczasowa zmiana trasy linii",
+      "url": "https://zkmgdynia.pl/komunikaty/prace-drogowe-na-ul-swarzewskiej-w-gdyni-tymczasowa-zmiana-trasy-linii-520"
+    },
+    {
+      "category": "transport",
+      "source": "ZKM Gdynia",
+      "title": "Prace drogowe na ul. Jana z Kolna w Sopocie. Tymczasowa zmiana trasy linii",
+      "url": "https://zkmgdynia.pl/komunikaty/prace-drogowe-na-ul-jana-z-kolna-w-sopocie-tymczasowa-zmiana-trasy-linii-532"
+    },
+    {
+      "category": "transport",
+      "source": "ZKM Gdynia",
+      "title": "Uruchomienie nowego przystanku przy Al. Zwycięstwa w Gdyni",
+      "url": "https://zkmgdynia.pl/komunikaty/uruchomienie-nowego-przystanku-przy-al-zwyciestwa-w-gdyni-533"
+    },
+    {
+      "category": "transport",
+      "source": "ZKM Gdynia",
+      "title": "Prace drogowe na ul. Mickiewicza w Sopocie. Tymczasowa zmiana tras linii",
+      "url": "https://zkmgdynia.pl/komunikaty/prace-drogowe-na-ul-mickiewicza-w-sopocie-tymczasowa-zmiana-tras-linii-537"
+    },
+    {
+      "category": "transport",
+      "source": "ZKM Gdynia",
+      "title": "Remont zatoki przystankowej. Tymczasowe przeniesienie przystanku Malczewskiego 01 w Sopocie",
+      "url": "https://zkmgdynia.pl/komunikaty/remont-zatoki-przystankowej-tymczasowe-przeniesienie-przystanku-malczewskiego-01-w-sopocie-543"
+    },
+    {
+      "category": "transport",
+      "source": "ZKM Gdynia",
+      "title": "Korekta rozkładów jazdy",
+      "url": "https://zkmgdynia.pl/komunikaty/korekta-rozkladow-jazdy-544"
+    },
+    {
+      "category": "transport",
+      "source": "ZKM Gdynia",
+      "title": "Dodatkowa obsługa komunikacyjna",
+      "url": "https://zkmgdynia.pl/komunikaty/dodatkowa-obsluga-komunikacyjna-547"
+    },
+    {
+      "category": "transport",
+      "source": "ZKM Gdynia",
+      "title": "Prace drogowe na ul. Skarbka. Tymczasowe przeniesienie przystanku Demptowo 02",
+      "url": "https://zkmgdynia.pl/komunikaty/prace-drogowe-na-ul-skarbka-tymczasowe-przeniesienie-przystanku-demptowo-02-548"
     },
     {
       "category": "city",
       "source": "Miasto Gdynia",
-      "title": "Komunikaty miejskie i drogowe",
-      "summary": "Oficjalne ogłoszenia miasta, w tym informacje o organizacji ruchu.",
-      "url": "https://www.gdynia.pl/komunikaty"
+      "title": "Aplikacje mobilne",
+      "url": "https://www.gdynia.pl/dla-mediow/gdynskie-aplikacje,7254/aplikacje,496218"
+    },
+    {
+      "category": "city",
+      "source": "Miasto Gdynia",
+      "title": "Kamery internetowe",
+      "url": "https://www.gdynia.pl/dla-mediow/kamery,6546/kamery-nowe,502840"
+    },
+    {
+      "category": "city",
+      "source": "Miasto Gdynia",
+      "title": "Projekty Europejskie",
+      "url": "https://www.gdynia.pl/ue/projekty-europejskie,8068/projekty-europejskie,532805"
+    },
+    {
+      "category": "city",
+      "source": "Miasto Gdynia",
+      "title": "Planowanie i zagospodarowanie przestrzenne",
+      "url": "https://www.gdynia.pl/mieszkaniec/aktualnosci-14,7189/biuro-planowania-przestrzennego-miasta-gdyni,496354"
+    },
+    {
+      "category": "city",
+      "source": "Miasto Gdynia",
+      "title": "Zdjęcia i materiały wideo",
+      "url": "https://www.gdynia.pl/dla-mediow/serwis-foto,4123/serwis-foto,576871"
+    },
+    {
+      "category": "city",
+      "source": "Miasto Gdynia",
+      "title": "Polityka prywatności portalu www.gdynia.pl",
+      "url": "https://www.gdynia.pl/dla-mediow/polityka-prywatnosci-portalu-www-gdynia-pl,7572/polityka-prywatnosci,515824"
+    },
+    {
+      "category": "city",
+      "source": "Miasto Gdynia",
+      "title": "Regulamin korzystania z portalu www.gdynia.pl",
+      "url": "https://www.gdynia.pl/dla-mediow/regulamin-korzystania-z-portalu-www-gdynia-pl,7571/regulamin-korzystania-z-portalu-www-gdynia-pl,515827"
+    },
+    {
+      "category": "city",
+      "source": "Miasto Gdynia",
+      "title": "Regulamin profilu „Gdynia” w serwisie Facebook.com",
+      "url": "https://www.gdynia.pl/dla-mediow/regulamin-profilu-gdynia-w-serwisie-facebook-com,8552/regulamin-profilu-gdynia-w-serwisie-facebook-com,558428"
+    },
+    {
+      "category": "city",
+      "source": "Miasto Gdynia",
+      "title": "Regulamin strony internetowej „Urząd Miasta Gdyni” w serwisie Facebook.com",
+      "url": "https://www.gdynia.pl/dla-mediow/regulamin-strony-internetowej-urzad-miasta-gdyni-w-serwisie-facebook-com,9111/regulamin-strony-internetowej-urzad-miasta-gdyni-w-serwisie-facebook-com,590248"
+    },
+    {
+      "category": "city",
+      "source": "Miasto Gdynia",
+      "title": "Biuro Planowania Przestrzennego Miasta Gdynia",
+      "url": "https://www.gdynia.pl/wykaz-miejscowych-planow-zagospodarowania-przestrzennego,7193/biuro-planowania-przestrzennego-miasta-gdynia,496359"
+    },
+    {
+      "category": "city",
+      "source": "Miasto Gdynia",
+      "title": "Co nowego Przyjaciele „Ciapkowa” ponownie spotkali się przy psiokociej choince",
+      "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/przyjaciele-ciapkowa-ponownie-spotkali-sie-przy-psiokociej-choince,600388"
+    },
+    {
+      "category": "city",
+      "source": "Miasto Gdynia",
+      "title": "Co nowego Gdynia odsłoniła certyfikaty UNESCO",
+      "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/gdynia-odslonila-certyfikaty-unesco,600387"
+    },
+    {
+      "category": "city",
+      "source": "Miasto Gdynia",
+      "title": "Co nowego Umowa na dokumentację projektową rozbudowy Estakady Kwiatkowskiego podpisana",
+      "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/umowa-na-dokumentacje-projektowa-rozbudowy-estakady-kwiatkowskiego-podpisana,600370"
+    },
+    {
+      "category": "city",
+      "source": "Miasto Gdynia",
+      "title": "Co nowego Oto 15 nowych gwiazd Open'er Festival 2027",
+      "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/oto-15-nowych-gwiazd-open-er-festival-2027,600383"
+    },
+    {
+      "category": "city",
+      "source": "Miasto Gdynia",
+      "title": "Co nowego Śnieg, zawieje i silny wiatr. Uwaga na trudne warunki",
+      "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/snieg-zawieje-i-silny-wiatr-uwaga-na-trudne-warunki,600380"
+    },
+    {
+      "category": "city",
+      "source": "Miasto Gdynia",
+      "title": "Co nowego Odliczamy do świąt. Gdyński Jarmark Świąteczny zaprasza",
+      "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/odliczamy-do-swiat-gdynski-jarmark-swiateczny-zaprasza,600367"
+    },
+    {
+      "category": "city",
+      "source": "Miasto Gdynia",
+      "title": "11.12.2026 Ulica Północna – czasowa organizacja ruchu",
+      "url": "https://www.gdynia.pl/mieszkaniec/komunikaty-3,7205/ul-polnocna-czasowa-organizacja-ruchu,599873"
+    },
+    {
+      "category": "city",
+      "source": "Miasto Gdynia",
+      "title": "11.12.2026 Ul. Kleeberga – naprawa nawierzchni",
+      "url": "https://www.gdynia.pl/mieszkaniec/komunikaty-3,7205/ul-kleeberga-naprawa-nawierzchni,600379"
+    },
+    {
+      "category": "city",
+      "source": "Miasto Gdynia",
+      "title": "11.12.2026 Ul. Skarbka – naprawa nawierzchni",
+      "url": "https://www.gdynia.pl/mieszkaniec/komunikaty-3,7205/ul-skarbka-naprawa-nawierzchni,600378"
+    },
+    {
+      "category": "city",
+      "source": "Miasto Gdynia",
+      "title": "08.12.2026 Trasa Kwiatkowskiego – naprawa kanalizacji deszczowej",
+      "url": "https://www.gdynia.pl/mieszkaniec/komunikaty-3,7205/trasa-kwiatkowskiego-naprawa-kanalizacji-deszczowej,600253"
     },
     {
       "category": "gkm",
-      "source": "ZKM Gdynia",
-      "title": "Aktualności dotyczące komunikacji miejskiej",
-      "url": "https://zkmgdynia.pl/aktualnosci/"
+      "source": "ZKM Gdynia – wiadomości GKM",
+      "title": "70 lat linii autobusowej 121",
+      "url": "https://zkmgdynia.pl/aktualnosci/70-lat-linii-autobusowej-121-4286"
+    },
+    {
+      "category": "gkm",
+      "source": "ZKM Gdynia – wiadomości GKM",
+      "title": "Jubileusz 45-lecia wprowadzenia przegubowych Ikarusów 280 do gdyńskiej komunikacji miejskiej",
+      "url": "https://zkmgdynia.pl/aktualnosci/jubileusz-45-lecia-wprowadzenia-przegubowych-ikarusow-280-do-gdynskiej-komunikacji-miejskiej-4285"
+    },
+    {
+      "category": "gkm",
+      "source": "ZKM Gdynia – wiadomości GKM",
+      "title": "30 lat funkcjonowania PA GRYF w gdyńskiej komunikacji miejskiej (1996-2026)",
+      "url": "https://zkmgdynia.pl/aktualnosci/30-lat-funkcjonowania-pa-gryf-w-gdynskiej-komunikacji-miejskiej-1996-2026-4284"
     }
-  ]
+  ],
+  "sources": {
+    "ZKM Gdynia": "odczytano 11 pozycji",
+    "Miasto Gdynia": "odczytano 20 pozycji",
+    "ZKM Gdynia – wiadomości GKM": "odczytano 3 pozycji"
+  },
+  "initial": false
 }
