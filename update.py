@@ -163,13 +163,3 @@ data={'checked_at':now.isoformat(),'items':unique,'sources':status,'initial':Fal
 if now.hour>=8 and (not old.get('morning') or old['morning'].get('at','')[:10]!=now.date().isoformat()) and any(s.startswith('odczytano') for s in status.values()):data['morning']={'at':now.isoformat(),'items':unique[:5]}
 elif old.get('morning'):data['morning']=old['morning']
 P.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-,'city','Miasto Gdynia'))
-gather('ZKM Gdynia – wiadomości GKM','gkm',lambda:[x for x in links('https://zkmgdynia.pl/',r'/aktualnosci/[^/]+-\d+$','gkm','ZKM Gdynia – wiadomości GKM') if re.search(r'GKM|Gdyńsk\w* Komunikacj|trolejbus|autobus',x['title'],re.I)])
-seen=set();unique=[]
-for x in items:
-    if x['url'] not in seen:seen.add(x['url']);unique.append(x)
-unique.sort(key=lambda x:x.get('published',''),reverse=True)
-data={'checked_at':now.isoformat(),'items':unique,'sources':status,'initial':False}
-if now.hour==8 and any(s.startswith('odczytano') for s in status.values()):data['morning']={'at':now.isoformat(),'items':unique[:5]}
-elif old.get('morning'):data['morning']=old['morning']
-P.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
