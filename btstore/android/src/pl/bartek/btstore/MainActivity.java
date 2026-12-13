@@ -52,10 +52,10 @@ public class MainActivity extends Activity {
   status=text("Katalog aplikacji",14,INK);panel.addView(status);
   progress=new ProgressBar(this,null,android.R.attr.progressBarStyleHorizontal);progress.setMax(100);progress.setVisibility(View.GONE);panel.addView(progress,new LinearLayout.LayoutParams(-1,dp(9)));root.addView(panel);
   ScrollView scroll=new ScrollView(this);list=col();pad(list,14);scroll.addView(list);root.addView(scroll,new LinearLayout.LayoutParams(-1,0,1));
-  TextView foot=text("Android • BT Store 1.1.0 • Instalacja przez system Android",12,0xff516681);pad(foot,12);root.addView(foot);
+  TextView foot=text("Android • BT Store 1.2.0 • Instalacja przez system Android",12,0xff516681);pad(foot,12);root.addView(foot);
   setContentView(root);load();
  }
- @Override protected void onResume(){super.onResume();visible=this;Intent approval=pendingApproval;if(approval!=null){pendingApproval=null;showApproval(approval);}else if(!busy&&!loading){String last=getSharedPreferences("install",0).getString("message","");if(!last.isEmpty())status.setText(last);}}
+ @Override protected void onResume(){super.onResume();visible=this;Intent approval=pendingApproval;if(approval!=null){pendingApproval=null;showApproval(approval);}else if(!loading){android.content.SharedPreferences prefs=getSharedPreferences("install",0);String last=prefs.getString("message","");if(prefs.getBoolean("terminal",false)&&!last.isEmpty()){prefs.edit().remove("terminal").remove("message").apply();finish(last);}else if(!busy&&!last.isEmpty())status.setText(last);}}
  @Override protected void onPause(){if(visible==this)visible=null;super.onPause();}
  @Override protected void onDestroy(){destroyed=true;if(visible==this)visible=null;worker.shutdownNow();super.onDestroy();}
  void display(String msg,int percent,boolean active){
@@ -73,7 +73,7 @@ public class MainActivity extends Activity {
   });
  }
  void render(){list.removeAllViews();TextView banner=text("Aplikacje i gry",25,INK);banner.setTypeface(null,Typeface.BOLD);list.addView(banner);
-  TextView note=text("Wybierz wydanie. Sklep pobierze i sprawdzi APK, a Android poprosi o wymagane potwierdzenie instalacji.",14,0xff516681);note.setPadding(0,dp(7),0,dp(14));list.addView(note);
+  TextView note=text("Wybierz wydanie. Pierwszą instalację potwierdzasz w Androidzie. Aktualizacje mogą przebiegać bez kolejnego okna, jeżeli system na to zezwoli.",14,0xff516681);note.setPadding(0,dp(7),0,dp(14));list.addView(note);
   for(String name:new String[]{"Internet Explorer","BTBlocks"}){
    ArrayList<Release> options=new ArrayList<>();for(Release r:releases)if(name.equals(r.app))options.add(r);
    LinearLayout card=col();pad(card,16);card.setBackground(shape(Color.WHITE,0xffcbd9e9));LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(-1,-2);p.setMargins(0,0,0,dp(12));list.addView(card,p);
@@ -84,9 +84,23 @@ public class MainActivity extends Activity {
  }
  void choose(ArrayList<Release> options){if(busy)return;String[] labels=new String[options.size()];for(int i=0;i<labels.length;i++){Release r=options.get(i);labels[i]=r.version+" • "+String.format(Locale.ROOT,"%.2f MB",r.bytes/1048576d)+(r.channel.contains("debug")?" • DEBUG":"");}
   final int[] selected={0};AlertDialog d=new AlertDialog.Builder(this).setTitle("Wybierz wersję — "+options.get(0).app).setSingleChoiceItems(labels,0,(x,i)->selected[0]=i).setNegativeButton("Anuluj",null).setPositiveButton("Pobierz i zainstaluj",(x,i)->install(options.get(selected[0]))).create();d.show();}
+ // Android, not BT Store, makes the final authorization decision.
+ boolean eligibleUpdate(PackageInfo incoming){
+  if(Build.VERSION.SDK_INT<31||incoming.applicationInfo==null)return false;
+  int sdk=Build.VERSION.SDK_INT;
+  int minimum=sdk>=37?35:sdk>=36?34:sdk>=35?33:sdk>=34?31:sdk>=33?30:29;
+  if(incoming.applicationInfo.targetSdkVersion<minimum)return false;
+  try{
+   PackageManager pm=getPackageManager();
+   PackageInfo old=pm.getPackageInfo(incoming.packageName,0);
+   if(incoming.getLongVersionCode()<=old.getLongVersionCode())return false;
+   if(getPackageName().equals(incoming.packageName))return true;
+   return getPackageName().equals(pm.getInstallSourceInfo(incoming.packageName).getInstallingPackageName());
+  }catch(Exception e){return false;}
+ }
  static boolean trusted(URL u){String h=u.getHost();return "https".equals(u.getProtocol())&&u.getUserInfo()==null&&(u.getPort()==-1||u.getPort()==443)&&(h.equals("czekoladawedel55.github.io")||h.equals("drive.google.com")||h.equals("drive.usercontent.google.com")||h.endsWith(".googleusercontent.com"));}
  static HttpURLConnection connect(String address)throws Exception{
-  URL u=new URL(address);for(int i=0;i<8;i++){if(!trusted(u))throw new IOException("Niedozwolony adres pobierania");HttpURLConnection c=(HttpURLConnection)u.openConnection();c.setInstanceFollowRedirects(false);c.setConnectTimeout(15000);c.setReadTimeout(30000);c.setRequestProperty("Accept-Encoding","identity");c.setRequestProperty("User-Agent","BTStore/1.1.0");int code=c.getResponseCode();if(code>=300&&code<400){String loc=c.getHeaderField("Location");c.disconnect();if(loc==null)throw new IOException("Nieprawidłowe przekierowanie");u=new URL(u,loc);continue;}if(code!=200){c.disconnect();throw new IOException("HTTP "+code);}return c;}throw new IOException("Za dużo przekierowań");
+  URL u=new URL(address);for(int i=0;i<8;i++){if(!trusted(u))throw new IOException("Niedozwolony adres pobierania");HttpURLConnection c=(HttpURLConnection)u.openConnection();c.setInstanceFollowRedirects(false);c.setConnectTimeout(15000);c.setReadTimeout(30000);c.setRequestProperty("Accept-Encoding","identity");c.setRequestProperty("User-Agent","BTStore/1.2.0");int code=c.getResponseCode();if(code>=300&&code<400){String loc=c.getHeaderField("Location");c.disconnect();if(loc==null)throw new IOException("Nieprawidłowe przekierowanie");u=new URL(u,loc);continue;}if(code!=200){c.disconnect();throw new IOException("HTTP "+code);}return c;}throw new IOException("Za dużo przekierowań");
  }
  static JSONObject json(String url)throws Exception{HttpURLConnection c=connect(url);try(InputStream in=c.getInputStream();ByteArrayOutputStream out=new ByteArrayOutputStream()){byte[] b=new byte[4096];int n;while((n=in.read(b))!=-1){if(out.size()+n>1024*1024)throw new IOException("Za duży katalog");out.write(b,0,n);}return new JSONObject(out.toString("UTF-8"));}finally{c.disconnect();}}
  static String hex(byte[] b){StringBuilder s=new StringBuilder();for(byte x:b)s.append(String.format(Locale.ROOT,"%02x",x&255));return s.toString();}
@@ -99,20 +113,21 @@ public class MainActivity extends Activity {
    PackageInfo info=getPackageManager().getPackageArchiveInfo(f.getAbsolutePath(),0);if(info==null||info.packageName==null||(r.packageName!=null&&!r.packageName.equals(info.packageName)))throw new IOException("Nieprawidłowy pakiet APK");
    if(!getPackageManager().canRequestPackageInstalls())throw new SecurityException("Android nie zezwala BT Store na instalowanie aplikacji.");
    PackageInstaller installer=getPackageManager().getPackageInstaller();PackageInstaller.SessionParams params=new PackageInstaller.SessionParams(PackageInstaller.SessionParams.MODE_FULL_INSTALL);params.setAppPackageName(info.packageName);params.setSize(r.bytes);
-   if(Build.VERSION.SDK_INT>=31)params.setRequireUserAction(PackageInstaller.SessionParams.USER_ACTION_REQUIRED);
+   boolean update=eligibleUpdate(info);
+   if(Build.VERSION.SDK_INT>=31)params.setRequireUserAction(update?PackageInstaller.SessionParams.USER_ACTION_NOT_REQUIRED:PackageInstaller.SessionParams.USER_ACTION_REQUIRED);
    int id=installer.createSession(params);boolean committed=false;
    try(PackageInstaller.Session session=installer.openSession(id);InputStream in=new FileInputStream(f);OutputStream out=session.openWrite("base.apk",0,r.bytes)){
     byte[] b=new byte[32768];int n;while((n=in.read(b))!=-1)out.write(b,0,n);session.fsync(out);out.close();
-    Intent result=new Intent(this,InstallResultReceiver.class).setAction(RESULT).putExtra("app",r.app).putExtra("version",r.version);
+    Intent result=new Intent(this,InstallResultReceiver.class).setAction(RESULT).putExtra("app",r.app).putExtra("version",r.version).putExtra("update",update);
     int flags=PendingIntent.FLAG_UPDATE_CURRENT;if(Build.VERSION.SDK_INT>=31)flags|=PendingIntent.FLAG_MUTABLE;
     PendingIntent pi=PendingIntent.getBroadcast(this,id,result,flags);
-    getSharedPreferences("install",0).edit().putString("message",r.app+" • Oczekiwanie na instalator systemowy").apply();
-    post(()->display(r.app+" • Oczekiwanie na instalator systemowy",-1,true));session.commit(pi.getIntentSender());committed=true;
+    getSharedPreferences("install",0).edit().putBoolean("terminal",false).putString("message",r.app+" • Oczekiwanie na instalator systemowy").apply();
+    post(()->display(r.app+(update?" • Aktualizowanie (decyzja Androida)":" • Oczekiwanie na instalator systemowy"),-1,true));session.commit(pi.getIntentSender());committed=true;
    }finally{if(!committed)try{installer.abandonSession(id);}catch(Exception ignored){}}
   }catch(Exception e){final String message=e.getMessage()==null?"Nie można pobrać lub zainstalować pakietu":e.getMessage();post(()->{finish("Nie udało się: "+message);if(!(e instanceof SecurityException)&&r.publicUrl!=null&&r.publicUrl.startsWith("https://drive.google.com/file/d/"))new AlertDialog.Builder(this).setTitle("Pobieranie BTBlocks").setMessage("Nie udało się pobrać i sprawdzić APK w sklepie. Możesz otworzyć oryginalną publiczną stronę wydania.").setNegativeButton("Zamknij",null).setPositiveButton("Strona wydania",(x,i)->{try{startActivity(new Intent(Intent.ACTION_VIEW,Uri.parse(r.publicUrl)));}catch(Exception ignored){}}).show();});}
   finally{if(f!=null)f.delete();}
   });
  }
  void showApproval(Intent intent){display("Potwierdź instalację w oknie Androida",-1,true);try{startActivity(intent);}catch(Exception e){finish("Nie udało się otworzyć instalatora Androida.");}}
- void finish(String message){busy=false;refresh.setEnabled(!loading);display(message,100,false);render();}
+ void finish(String message){getSharedPreferences("install",0).edit().remove("terminal").remove("message").apply();busy=false;refresh.setEnabled(!loading);display(message,100,false);render();}
 }
