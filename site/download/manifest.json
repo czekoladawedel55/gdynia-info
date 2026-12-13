@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0-preview",
+  "build": "a6ef643e1ba08495710590e85b41e4103706552967ac0da3a73545775d368756",
+  "files": {
+    "InternetExplorer_Public_Setup.exe": {
+      "sha256": "c3d189996db4070b5b9e4983dedc2dac1ff6b8895cbc7a55ee372fef5830c0a8",
+      "bytes": 151657
+    },
+    "InternetExplorer_Public_macOS.zip": {
+      "sha256": "a8054a71297b784e18ff516ec5d4b4b401e8782ac164613e30d8a46556a12ca7",
+      "bytes": 869474
+    }
+  }
+}
