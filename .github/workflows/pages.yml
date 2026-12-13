@@ -17,6 +17,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - name: Pobierz aktualne informacje
         run: python3 update.py
       - name: Zachowaj dane dla kolejnego odczytu
@@ -26,6 +28,7 @@ jobs:
           git add site/news.json
           if ! git diff --cached --quiet; then
             git commit -m 'Aktualizacja danych Gdynia INFO'
+            git pull --rebase origin main
             git push
           fi
       - uses: actions/configure-pages@v5
