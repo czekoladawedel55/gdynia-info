@@ -35,6 +35,10 @@ jobs:
           node --check site/world/portal.js
           node --check site/store/store.js
           python3 world_update.py
+      - name: Zbuduj aplikacje BTOS Linux
+        run: |
+          python3 btos/test_apps.py
+          python3 btos/build_apps.py
       - name: Zbuduj publiczne instalatory (tylko gdy zmienił się kod)
         continue-on-error: true
         run: |
@@ -57,7 +61,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add site/news.json site/download/ site/rss.xml site/store/downloads/
+          git add site/news.json site/download/ site/rss.xml site/store/downloads/ site/btos/apps/
           if [ -d site/world/feeds ]; then git add site/world/feeds; fi
           if ! git diff --cached --quiet; then
             git commit -m 'Aktualizacja danych Gdynia INFO'

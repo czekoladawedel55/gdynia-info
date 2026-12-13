@@ -1,0 +1,9 @@
+[Unit]
+Description=Check for BTOS application updates
+[Timer]
+OnStartupSec=3min
+OnUnitActiveSec=6h
+RandomizedDelaySec=1min
+Persistent=true
+[Install]
+WantedBy=timers.target

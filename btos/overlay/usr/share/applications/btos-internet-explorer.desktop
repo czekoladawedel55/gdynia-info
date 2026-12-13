@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Internet Explorer
+Comment=Independent project browser
+Exec=/usr/local/bin/btos-launch internet-explorer
+Icon=/opt/btos/apps/internet-explorer/icon.png
+Terminal=false
+Type=Application
+Categories=Network;WebBrowser;

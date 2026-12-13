@@ -1,0 +1,9 @@
+#!/usr/bin/python3
+import os,sys
+sys.path.insert(0,'/usr/local/lib/btos')
+from updater import current,APPS
+if os.geteuid()==0 or len(sys.argv)!=2 or sys.argv[1] not in APPS:raise SystemExit('Run as desktop user')
+app=sys.argv[1];folder,_=current(app)
+if app=='internet-explorer':
+    os.execv('/opt/btos/electron/electron',['electron',str(folder)])
+os.execv('/usr/bin/python3',['python3',str(folder/'store.py')])

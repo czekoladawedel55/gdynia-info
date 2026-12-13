@@ -1,0 +1,5 @@
+[Unit]
+Description=BTOS user application update check
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /usr/local/lib/btos/updater.py --auto

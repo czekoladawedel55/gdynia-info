@@ -1,0 +1,39 @@
+name: BTOS 0.1 - build Live ISO
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'btos/**'
+      - '.github/workflows/btos.yml'
+permissions:
+  contents: read
+concurrency:
+  group: btos-iso
+  cancel-in-progress: false
+jobs:
+  iso:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate application bundles and source
+        run: |
+          python3 btos/test_apps.py
+          python3 -m py_compile btos/store/store.py btos/overlay/usr/local/lib/btos/updater.py btos/overlay/usr/local/bin/btos-launch
+          bash -n btos/build.sh
+          for f in public-browser/app/*.js; do node --check "$f"; done
+          node public-browser/app/navigation.test.js
+      - name: Build Debian 13 live image in isolated build container
+        run: |
+          mkdir -p "$RUNNER_TEMP/btos-out"
+          docker run --rm --privileged -v "$GITHUB_WORKSPACE:/src:ro" -v "$RUNNER_TEMP/btos-out:/out" debian:13 bash -ec 'apt-get update; DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends live-build debootstrap ca-certificates curl unzip python3 xorriso squashfs-tools dosfstools syslinux-common isolinux grub-pc-bin grub-efi-amd64-bin mtools; bash /src/btos/build.sh /out'
+      - name: Verify image checksum
+        run: cd "$RUNNER_TEMP/btos-out" && sha256sum -c SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: BTOS-0.1-amd64-ISO
+          path: ${{ runner.temp }}/btos-out/
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 30
