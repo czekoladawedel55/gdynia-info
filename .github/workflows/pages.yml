@@ -31,6 +31,8 @@ jobs:
             git pull --rebase origin main
             git push
           fi
+      - name: Przygotuj rozkład jazdy i prognozy ZKM
+        run: python3 transit.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
