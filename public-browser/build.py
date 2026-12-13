@@ -21,7 +21,7 @@ with tempfile.TemporaryDirectory() as td:
     t=Path(td);app=t/'app';shutil.copytree(src/'app',app);shutil.copyfile(root/'site/world/region.js',app/'region.js')
     png=base64.b64decode((src/'icon.b64').read_text());(app/'icon.png').write_bytes(png)
     im=Image.open(app/'icon.png').convert('RGBA')
-    im.save(app/'icon.ico',sizes=[(16,16),(32,32),(48,48),(64,64)])
+    im.save(app/'icon.ico',sizes=[(16,16),(24,24),(32,32),(48,48),(64,64),(128,128),(256,256)])
     for p in app.glob('*.js'):subprocess.run(['node','--check',str(p)],check=True)
     with zipfile.ZipFile(t/'app.zip','w',zipfile.ZIP_DEFLATED) as z:
         for p in app.rglob('*'):
