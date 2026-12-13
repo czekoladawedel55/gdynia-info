@@ -18,7 +18,7 @@ if(newUrls.has(x.url)){a.classList.add('new-item');let t=node('span','NOWE W SER
 a.append(meta,node('h3',x.title));
 if(x.image&&allowedPhoto(x.image)&&!/(wypadek|śmierć|zabój|samobój|atak|strzelan|ofiary|pożar|przemoc|katastrof)/i.test(x.title)){let img=document.createElement('img');img.className='article-photo';img.src=x.image;img.alt='Ilustracja ze źródła: '+x.source;img.loading='lazy';img.referrerPolicy='no-referrer';let credit=node('small','Zdjęcie: '+x.source);credit.className='photo-credit';img.onerror=()=>{img.remove();credit.remove();};a.append(img,credit);}
 if(x.summary)a.append(node('p',x.summary));
-let link=node('a','Czytaj w źródle →');try{let u=new URL(x.url);if(u.protocol==='https:'){link.href=u.href;link.rel='noopener';a.append(link);}}catch(e){}return a;}
+let link=node('a','Czytaj w źródle →');try{let u=new URL(x.url);if(u.protocol==='https:'){link.href=u.href;link.target='_blank';link.rel='noopener noreferrer';a.append(link);}}catch(e){}return a;}
 function render(){if(!data)return;const list=$('news');list.replaceChildren();let filtered=combined().filter(x=>selected==='all'||x.category===selected);if(!filtered.length)list.append(node('article','Brak zapisanych informacji w tej kategorii. Zajrzyj do oficjalnych źródeł.'));filtered.forEach(x=>list.append(item(x)));
 $('updated').textContent='Ostatnie sprawdzenie źródeł: '+date(data.checked_at)+(data.initial?' (wydanie początkowe)':'');
 let s=$('status');s.replaceChildren();for(const [k,v] of Object.entries(data.sources||{}))s.append(node('p',k+': '+v));
