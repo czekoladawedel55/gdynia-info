@@ -1,0 +1,30 @@
+{
+  "checked_at": "2026-12-13",
+  "initial": true,
+  "sources": {
+    "ZKM Gdynia": "Oczekuje na pierwszy automatyczny odczyt",
+    "Miasto Gdynia": "Oczekuje na pierwszy automatyczny odczyt"
+  },
+  "items": [
+    {
+      "category": "transport",
+      "source": "ZKM Gdynia",
+      "title": "Aktualne komunikaty komunikacji miejskiej",
+      "summary": "Oficjalna lista zmian tras i rozkładów; sprawdź czas obowiązywania danego komunikatu.",
+      "url": "https://zkmgdynia.pl/komunikaty/"
+    },
+    {
+      "category": "city",
+      "source": "Miasto Gdynia",
+      "title": "Komunikaty miejskie i drogowe",
+      "summary": "Oficjalne ogłoszenia miasta, w tym informacje o organizacji ruchu.",
+      "url": "https://www.gdynia.pl/komunikaty"
+    },
+    {
+      "category": "gkm",
+      "source": "ZKM Gdynia",
+      "title": "Aktualności dotyczące komunikacji miejskiej",
+      "url": "https://zkmgdynia.pl/aktualnosci/"
+    }
+  ]
+}
