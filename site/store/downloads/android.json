@@ -1,10 +1,10 @@
 {
-  "version": "1.1.0",
-  "versionCode": 2,
+  "version": "1.2.0",
+  "versionCode": 3,
   "package": "pl.bartek.btstore",
   "file": "BTStore.apk",
   "bytes": 25069,
-  "sha256": "03f7a219353ce069d2350a044d9b4aad632fa5588ca3be1cde4ff9d3e9b46966",
+  "sha256": "17ef8014fa2566620f8c1a73ffcb8a98439d0bab265cd3d156395b0ab386b600",
   "certificate_sha256": "0031db45e46d8abf381db816ea8d5913c79dc6261c28b343b75f4bf04de78cb6",
   "minSdk": 26
 }
