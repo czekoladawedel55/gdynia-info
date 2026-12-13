@@ -10,7 +10,73 @@
       "id": "btblocks",
       "name": "BTBlocks",
       "category": "Gry",
-      "description": "Projekt gier i minigier. Katalog czeka na zatwierdzone publiczne pliki wydania."
+      "description": "Kolekcja minigier i gier zręcznościowych. Wybierz dowolne opublikowane wydanie Windows lub Android.",
+      "releases": [
+        {
+          "platform": "windows",
+          "version": "1.7 Enhanced",
+          "name": "BTBlocks-v1.7-Enhanced-Setup.exe",
+          "bytes": 72053902,
+          "sha256": "b96dff6c0b13bd100c288a520f76eab29600c9f920d0da2798771953629d4151",
+          "channel": "current",
+          "url": "https://drive.google.com/file/d/1PqT_FkYE3FVnFzqG_HW6cx5eEYW1gaWd/view?usp=drivesdk"
+        },
+        {
+          "platform": "windows",
+          "version": "1.5 Christmas – Inspiron 620 Tribute",
+          "name": "BTBlocks-v1.5-Christmas-Inspiron-Tribute-Setup.exe",
+          "bytes": 72043493,
+          "sha256": "d4c605c2f42ed8f216582038cd77b17fc8ae33d303c1007297d5e7f35b81a84e",
+          "channel": "archive",
+          "url": "https://drive.google.com/file/d/1NIsA4JbjmLpiS4HRg8abveJIuGhEdyB_/view?usp=drivesdk"
+        },
+        {
+          "platform": "windows",
+          "version": "1.4 Christmas + Kafelkowy Labirynt",
+          "name": "BTBlocks-v1.4-Christmas-Tile-Maze-Setup.exe",
+          "bytes": 72041781,
+          "sha256": "e3dc448634ba8b278eed5d0cc9445b70afefef526800a507023a6c6bc697edc9",
+          "channel": "archive",
+          "url": "https://drive.google.com/file/d/1LEDSQbtDgdGUWsGZfwFnYnSY4MFmMmK-/view?usp=drivesdk"
+        },
+        {
+          "platform": "windows",
+          "version": "1.4 Christmas Original",
+          "name": "BTBlocks-v1.4-Christmas-Original-Setup.exe",
+          "bytes": 72028882,
+          "sha256": "9575b36cb5b3fc542ed1d9d64c701882622b053d6b61e10ce51ade15608cc387",
+          "channel": "archive",
+          "url": "https://drive.google.com/file/d/1dfKcGXOCyDXvSMeBSUTDf5Ev3UmZKw1Y/view?usp=drivesdk"
+        },
+        {
+          "platform": "windows",
+          "version": "1.3",
+          "name": "BTBlocks-v1.3-Setup.exe",
+          "bytes": 71959655,
+          "sha256": "881330a4b446f8d41548ab971d660f6a9a2e5c5f47cb2b5eecad1bc9ee19d796",
+          "channel": "archive",
+          "url": "https://drive.google.com/file/d/1UYH18dH5nfyBhhsiaHZjmY4161xGmSVP/view?usp=drivesdk"
+        },
+        {
+          "platform": "android",
+          "version": "1.8 Mobile LS2208 Code128 Beta",
+          "name": "BTBlocks-v1.8-Mobile-LS2208-Code128-Beta-DEBUG.apk",
+          "bytes": 4457675,
+          "sha256": "c69cf42f08792eab32b7b0ac3f9f73cdeb4d4d4dfadf62993a2ef1c90e8b614c",
+          "channel": "beta-debug",
+          "url": "https://drive.google.com/file/d/1yPmSEsQ4Asy-eFSoJf4P8CkNZqcMIcNu/view?usp=drivesdk"
+        },
+        {
+          "platform": "android",
+          "version": "1.8 Mobile DevLink QR Beta",
+          "name": "BTBlocks-v1.8-Mobile-DevLink-QR-Beta-DEBUG.apk",
+          "bytes": 4440946,
+          "sha256": "c03c0ee72fc83cae1212787caacc9944f33334de465b6fb943863d9563073b05",
+          "channel": "archive-debug",
+          "url": "https://drive.google.com/file/d/1q6vva5mNZfnKZTl0TY4OHsP80WgGzPIq/view?usp=drivesdk"
+        }
+      ],
+      "website": "https://czekoladawedel55.github.io/Games-For-Everyone-/"
     }
   ]
 }

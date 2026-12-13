@@ -33,6 +33,7 @@ jobs:
         run: |
           node --check site/world/translations.js
           node --check site/world/portal.js
+          node --check site/store/store.js
           python3 world_update.py
       - name: Zbuduj publiczne instalatory (tylko gdy zmienił się kod)
         continue-on-error: true
