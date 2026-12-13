@@ -1,0 +1,16 @@
+{
+  "apps": [
+    {
+      "id": "internet-explorer",
+      "name": "Internet Explorer",
+      "category": "Przeglądarka",
+      "description": "Klasyczny interfejs, karty, regionalny portal INFO i ustawienia startowe. Niezależny projekt, nie produkt Microsoft."
+    },
+    {
+      "id": "btblocks",
+      "name": "BTBlocks",
+      "category": "Gry",
+      "description": "Projekt gier i minigier. Katalog czeka na zatwierdzone publiczne pliki wydania."
+    }
+  ]
+}

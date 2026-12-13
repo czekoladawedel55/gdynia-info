@@ -1,0 +1,2 @@
+# BT Store
+First web storefront. Reads the existing desktop and Android release manifests, detects the operating system, verifies byte length and SHA-256 before download. No automatic installation yet. BTBlocks requires an approved public release. Drive integration is not configured; use publisher-selected files and per-file OAuth scope, never expose an entire Drive or private repository. A native client must preserve system installation approval, validate signed packages, and never bypass OS security.
