@@ -10,9 +10,11 @@ P=Path(__file__).parent/'site'/'news.json'
 old=json.loads(P.read_text(encoding='utf-8'))
 now=datetime.now(ZoneInfo('Europe/Warsaw'))
 items=[];status={}
-def get(url):
+def get(url, headers=False):
     req=urllib.request.Request(url,headers={'User-Agent':'GdyniaInfo/1.0 (public news aggregator)'})
-    with urllib.request.urlopen(req,timeout=15) as f:return f.read(2000000)
+    with urllib.request.urlopen(req,timeout=15) as f:
+        body=f.read(2000000)
+        return (body,f.headers) if headers else body
 def clean(s):return ' '.join(html.unescape(re.sub(r'<[^>]+>',' ',s or '')).split())
 def safe_url(url,base):
     u=urllib.parse.urljoin(base,url);p=urllib.parse.urlparse(u)
@@ -111,20 +113,27 @@ previous={x['url']:x for x in old.get('items',[]) if 'url' in x}
 def enrich(x):
     before=previous.get(x['url'],{})
     x['first_seen']=before.get('first_seen',now.isoformat())
-    for k in ('published','updated','image'):
+    for k in ('published','updated','image','teaser','embed_allowed'):
         if k not in x and before.get(k):x[k]=before[k]
     # Recheck recent or incomplete metadata, but do not hammer known older articles.
     last=normalized_date(before.get('metadata_checked'))
-    if last and datetime.fromisoformat(last)>now-timedelta(hours=6) and (x.get('published') or x.get('updated')): 
+    if last and datetime.fromisoformat(last)>now-timedelta(hours=6) and 'embed_allowed' in before and (x.get('published') or x.get('updated')): 
         x['metadata_checked']=last;return x
-    if last and datetime.fromisoformat(last)>now-timedelta(hours=2):
+    if last and datetime.fromisoformat(last)>now-timedelta(hours=2) and 'embed_allowed' in before:
         x['metadata_checked']=last;return x
     try:
-        p=ArticleMeta();p.feed(get(x['url']).decode('utf-8','replace'));m=p.meta
+        raw,headers=get(x['url'],headers=True)
+        p=ArticleMeta();p.feed(raw.decode('utf-8','replace'));m=p.meta
+        csp=headers.get('Content-Security-Policy','')
+        x['embed_allowed']=not headers.get('X-Frame-Options') and not re.search(r'(?:^|;)\s*frame-ancestors\b',csp,re.I)
         ld={}
         for s in p.scripts:
             try:ld=next(article_objects(json.loads(s)),{}) or ld
             except (ValueError,TypeError):pass
+        description=clean(ld.get('description') or m.get('og:description') or m.get('description') or '')
+        words=description.split()
+        if words and len(description)>20:
+            x['teaser']=' '.join(words[:20])+('…' if len(words)>20 else '')
         for key,vals in [('published',[m.get('article:published_time'),m.get('datepublished'),ld.get('datePublished')]+[v for k,v in p.times if k.lower()=='datepublished']),('updated',[m.get('article:modified_time'),m.get('datemodified'),ld.get('dateModified')]+[v for k,v in p.times if k.lower()=='datemodified'])]:
             for v in vals:
                 d=normalized_date(v)
