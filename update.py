@@ -57,7 +57,7 @@ def zkm():
         except Exception as e:print(feed,e)
     return out or links('https://zkmgdynia.pl/komunikaty/',r'/komunikaty/[^/]+-\d+$','transport','ZKM Gdynia')
 gather('ZKM Gdynia','transport',zkm)
-gather('Miasto Gdynia','city',lambda:links('https://www.gdynia.pl/',r'/aktualnosci/[^/]+,\d+/[^/]+,\d+$|/aktualnosci,\d+/[^/]+,\d+$|/komunikaty,\d+/[^/]+,\d+
+gather('Miasto Gdynia','city',lambda:links('https://www.gdynia.pl/',r'/[^/]+,\d+/[^/]+,\d+$','city','Miasto Gdynia'))
 gather('ZKM Gdynia – wiadomości GKM','gkm',lambda:[x for x in links('https://zkmgdynia.pl/',r'/aktualnosci/[^/]+-\d+$','gkm','ZKM Gdynia – wiadomości GKM') if re.search(r'GKM|Gdyńsk\w* Komunikacj|trolejbus|autobus',x['title'],re.I)])
 seen=set();unique=[]
 for x in items:
