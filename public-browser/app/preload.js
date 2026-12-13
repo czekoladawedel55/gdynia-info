@@ -1,0 +1,1 @@
+const {contextBridge,ipcRenderer}=require('electron');contextBridge.exposeInMainWorld('browserHost',{onTab:f=>ipcRenderer.on('new-tab',(_,u)=>f(u)),onShortcut:f=>ipcRenderer.on('shortcut',(_,k)=>f(k)),onInfo:f=>{ipcRenderer.on('runtime-info',(_,i)=>f(i));ipcRenderer.send('ready-info')},language:l=>ipcRenderer.send('language',l),service:id=>ipcRenderer.send('service',id)});

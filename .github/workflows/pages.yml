@@ -25,7 +25,10 @@ jobs:
           python3 -c "from pathlib import Path; s=Path('site/index.html').read_text(); Path('/tmp/gdynia-news.js').write_text(s.split('<script>')[1].split('</script>')[0])"
           node --check /tmp/gdynia-news.js
       - name: Pobierz aktualne informacje
-        run: python3 update.py
+        run: |
+          python3 update.py
+          python3 public-browser/rss.py
+          python3 -c "import base64; from pathlib import Path; Path('site/download/icon.png').write_bytes(base64.b64decode(Path('public-browser/icon.b64').read_text()))"
       - name: Zachowaj dane dla kolejnego odczytu
         run: |
           git config user.name 'github-actions[bot]'

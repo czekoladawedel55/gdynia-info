@@ -1,0 +1,2 @@
+# Internet Explorer Community Edition
+Public preview, separate local profile. Shared region catalog in site/world/region.js (ISO country codes, native language defaults, curated provider links). No sign-in backend, no mail collection. External publishers and operators are not mirrored. Gdynia remains the only integrated GTFS board. Legacy engines are unsupported; do not use for sensitive sign-ins.
