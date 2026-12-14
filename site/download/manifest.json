@@ -1,14 +1,14 @@
 {
   "version": "1.0.5-preview",
-  "build": "7d31bdfc856b03efa67bd462c4e6662b23789949d65e51a0ceffe821d4310e3a",
+  "build": "026afde7ac06c0245104923f5a474c885af934c5a18331ddf7537bff0f9dc2bf",
   "files": {
     "InternetExplorer_Public_Setup.exe": {
-      "sha256": "282354e7cedbe27df84118be0e7e53d5e8fb96e486c8ac73f7b053ef77b9cff0",
-      "bytes": 284684
+      "sha256": "bdfa6b8d90ca34e04229cb5e57def07876a5cc11a9d6bb70306ed582979ecda6",
+      "bytes": 285002
     },
     "InternetExplorer_Public_macOS.zip": {
-      "sha256": "2085dbb0504b5674870ec811cd1ca87420aae95d1e2e81fe056435f7e8c11210",
-      "bytes": 377707
+      "sha256": "03eca347a2c0a7e5ca183a45fff5262ddc600f1b419f8e88feca353ca36fa319",
+      "bytes": 378035
     }
   }
 }
