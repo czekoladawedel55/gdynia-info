@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T21:02:14.448250+01:00",
+  "checked_at": "2026-12-14T21:28:57.090663+01:00",
   "items": [
     {
       "category": "city",
@@ -10,7 +10,6 @@
       "published": "2026-12-14T16:30:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/2ad9c09c11ec042968ca1a7ad6086290.jpg",
       "teaser": "Trzy nagrody specjalne i wyróżnienie finansowe przyznano gdyńskim organizacjom pozarządowym w 32. edycji konkursu o Nagrodę Bursztynowego Mieczyka im. Macieja…",
-      "embed_allowed": false,
       "metadata_checked": "2026-12-14T21:02:14.448250+01:00"
     },
     {
@@ -22,7 +21,6 @@
       "published": "2026-12-14T15:13:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/9c4f3f78fd9942e83fe5955c62b9de51.jpg",
       "teaser": "Złoty medal Marty Prill, srebro Wiktorii Hass i trzy brązowe krążki – tak zakończyły się mistrzostwa Polski seniorek i seniorów…",
-      "embed_allowed": false,
       "metadata_checked": "2026-12-14T21:02:14.448250+01:00"
     },
     {
@@ -34,7 +32,8 @@
       "published": "2026-12-14T14:30:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/2e0c232e69790036ca5e483cf126e2d7.jpg",
       "teaser": "To historyczny sukces. Reprezentacja Akademii Marynarki Wojennej zwyciężyła w klasyfikacji drużynowej 15. edycji Międzynarodowych Regat Żeglarskich Admiral's Cup. Zawody, których…",
-      "metadata_checked": "2026-12-14T20:59:44.208755+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-14T21:28:57.090663+01:00"
     },
     {
       "category": "city",
@@ -45,7 +44,8 @@
       "published": "2026-12-14T13:00:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/14bcad9efedc27c1532428378ad62516.jpg",
       "teaser": "Indywidualne numery identyfikacyjne obiektów noclegowych, obowiązkowe regulaminy porządkowe, większe uprawnienia samorządów i wspólnot mieszkaniowych. To najważniejsze zmiany wynikające z podpisanej…",
-      "metadata_checked": "2026-12-14T20:59:44.208755+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-14T21:28:57.090663+01:00"
     },
     {
       "category": "city",
@@ -56,7 +56,8 @@
       "published": "2026-12-14T10:00:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/b8ef86f9ec89f4cbd8f695296449600f.JPG",
       "teaser": "Małgorzata Zagaja swój sklep gospodarstwa domowego prowadzi od 40 lat – w tym samym miejscu i z tym samym uśmiechem…",
-      "metadata_checked": "2026-12-14T20:59:44.208755+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-14T21:28:57.090663+01:00"
     },
     {
       "category": "city",
@@ -67,7 +68,6 @@
       "published": "2026-12-13T17:00:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/c79ae7e91e7c9650dd50942a125ef811.jpg",
       "teaser": "Już po raz dwunasty OTOZ Animals zaprosiło do „Ciapkowa” wszystkich tych, którzy dobro zwierząt mają w sercu. Mieszkańcy obsypali podopiecznych…",
-      "embed_allowed": false,
       "metadata_checked": "2026-12-14T21:02:14.448250+01:00"
     },
     {
@@ -79,7 +79,6 @@
       "published": "2026-12-11T13:45:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/c1a72fdcb3fe8626475690e479ea1994.jpg",
       "teaser": "Od poniedziałku 23 listopada, w związku z awarią wodociągu PEWIK przebiegającego pod przejazdem kolejowym w ciągu ul. Północnej w Gdyni,…",
-      "embed_allowed": false,
       "metadata_checked": "2026-12-14T21:02:14.448250+01:00"
     },
     {
@@ -91,7 +90,6 @@
       "published": "2026-12-11T13:04:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/c1a72fdcb3fe8626475690e479ea1994.jpg",
       "teaser": "Od wtorku, 15 grudnia, od godziny 8:00, na odcinku wewnętrznym ul. Gen. Dywizji Franciszka Kleeberga zostanie wprowadzona czasowa organizacja ruchu.",
-      "embed_allowed": false,
       "metadata_checked": "2026-12-14T21:02:14.448250+01:00"
     },
     {
@@ -103,7 +101,6 @@
       "published": "2026-12-11T12:57:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/c1a72fdcb3fe8626475690e479ea1994.jpg",
       "teaser": "Od poniedziałku 14 grudnia, od godziny 7:00, na ul. Skarbka zostanie wprowadzona czasowa organizacja ruchu.",
-      "embed_allowed": false,
       "metadata_checked": "2026-12-14T21:02:14.448250+01:00"
     },
     {
@@ -148,7 +145,6 @@
       "published": "2026-12-08T10:41:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/c1a72fdcb3fe8626475690e479ea1994.jpg",
       "teaser": "Od środy 9 grudnia, od godz. 19:00, na Trasie Kwiatkowskiego zostanie wprowadzona czasowa organizacja ruchu.",
-      "embed_allowed": false,
       "metadata_checked": "2026-12-14T21:02:14.448250+01:00"
     },
     {
@@ -261,7 +257,6 @@
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2025-07-30T11:35:00+02:00",
       "teaser": "Regulamin strony internetowej „Urząd Miasta Gdyni” w serwisie Facebook.com",
-      "embed_allowed": false,
       "metadata_checked": "2026-12-14T21:02:14.448250+01:00"
     },
     {
@@ -271,7 +266,6 @@
       "url": "https://www.gdynia.pl/dla-mediow/serwis-foto,4123/serwis-foto,576871",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2023-10-05T15:03:00+02:00",
-      "embed_allowed": false,
       "metadata_checked": "2026-12-14T21:02:14.448250+01:00"
     },
     {
@@ -281,7 +275,6 @@
       "url": "https://www.gdynia.pl/mieszkaniec/aktualnosci-14,7189/biuro-planowania-przestrzennego-miasta-gdyni,496354",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2021-08-19T08:00:00+02:00",
-      "embed_allowed": false,
       "metadata_checked": "2026-12-14T21:02:14.448250+01:00"
     },
     {
@@ -292,7 +285,6 @@
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2021-07-13T12:00:00+02:00",
       "teaser": "Profil „Gdynia” jest oficjalnym kanałem Urzędu Miasta Gdyni w serwisie Facebook.com. Znajdziecie tu m.in. informacje dla mieszkańców, turystów o bieżących…",
-      "embed_allowed": false,
       "metadata_checked": "2026-12-14T21:02:14.448250+01:00"
     },
     {
@@ -302,7 +294,6 @@
       "url": "https://www.gdynia.pl/ue/projekty-europejskie,8068/projekty-europejskie,532805",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2019-01-08T11:24:00+01:00",
-      "embed_allowed": false,
       "metadata_checked": "2026-12-14T21:02:14.448250+01:00"
     },
     {
@@ -312,7 +303,6 @@
       "url": "https://www.gdynia.pl/dla-mediow/regulamin-korzystania-z-portalu-www-gdynia-pl,7571/regulamin-korzystania-z-portalu-www-gdynia-pl,515827",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2018-01-05T15:03:00+01:00",
-      "embed_allowed": false,
       "metadata_checked": "2026-12-14T21:02:14.448250+01:00"
     },
     {
@@ -322,7 +312,6 @@
       "url": "https://www.gdynia.pl/dla-mediow/polityka-prywatnosci-portalu-www-gdynia-pl,7572/polityka-prywatnosci,515824",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2018-01-05T14:53:00+01:00",
-      "embed_allowed": false,
       "metadata_checked": "2026-12-14T21:02:14.448250+01:00"
     },
     {
@@ -332,7 +321,6 @@
       "url": "https://www.gdynia.pl/dla-mediow/kamery,6546/kamery-nowe,502840",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2017-11-29T14:15:00+01:00",
-      "embed_allowed": false,
       "metadata_checked": "2026-12-14T21:02:14.448250+01:00"
     },
     {
@@ -342,7 +330,6 @@
       "url": "https://www.gdynia.pl/wykaz-miejscowych-planow-zagospodarowania-przestrzennego,7193/biuro-planowania-przestrzennego-miasta-gdynia,496359",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2017-10-03T11:00:00+02:00",
-      "embed_allowed": false,
       "metadata_checked": "2026-12-14T21:02:14.448250+01:00"
     },
     {
@@ -352,7 +339,6 @@
       "url": "https://www.gdynia.pl/dla-mediow/gdynskie-aplikacje,7254/aplikacje,496218",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2017-07-06T12:37:00+02:00",
-      "embed_allowed": false,
       "metadata_checked": "2026-12-14T21:02:14.448250+01:00"
     }
   ],
