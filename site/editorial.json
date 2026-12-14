@@ -1,1 +1,13 @@
-{"checked_at":null,"items":[]}
+{
+  "checked_at": "2026-12-14T15:04:50+01:00",
+  "items": [
+    {
+      "category": "transport",
+      "source": "ZKM Gdynia",
+      "published": null,
+      "title": "Autobus 102 wróci na stałą trasę 18 grudnia",
+      "summary": "W komunikacie zaktualizowanym 14 grudnia 2026 o 08:41 ZKM potwierdził, że od pierwszego kursu 18 grudnia linia 102 wróci na stałą trasę w kierunku Chyloni Dworca PKP. Powrócą również stałe rozkłady i obsługa zawieszonych przystanków.",
+      "url": "https://zkmgdynia.pl/komunikaty/przywrocenie-stalej-trasy-linii-552"
+    }
+  ]
+}
