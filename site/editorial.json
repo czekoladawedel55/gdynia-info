@@ -1,6 +1,14 @@
 {
-  "checked_at": "2026-12-14T15:04:50+01:00",
+  "checked_at": "2026-12-14T17:55:33+01:00",
   "items": [
+    {
+      "category": "transport",
+      "source": "ZKM Gdynia",
+      "published": null,
+      "title": "17 grudnia: objazdy trolejbusów podczas obchodów rocznicowych",
+      "summary": "ZKM zaktualizował komunikat 14 grudnia o 16:01. W czwartek 17 grudnia około 5:45–7:30 zamknięcie al. Solidarności zmieni trasy linii 23, 24, 33 i 723. Około 17:15–18:15 objazdy w centrum obejmą linie 21, 22, 23, 24, 29, 32, 33 i 710. Linia 22 będzie kończyć kursy na Wzgórzu św. Maksymiliana zamiast przy dworcu głównym. Godziny mogą się zmienić.",
+      "url": "https://zkmgdynia.pl/komunikaty/56-rocznica-wydarzen-grudniowych-na-wybrzezu-zmiana-tras-linii-550"
+    },
     {
       "category": "transport",
       "source": "ZKM Gdynia",
