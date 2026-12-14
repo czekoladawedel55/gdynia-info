@@ -4,8 +4,8 @@
     "internet-explorer": {
       "version": "1.0.5",
       "file": "internet-explorer.zip",
-      "sha256": "176b1d4bd1f2c7510533a18383cdffa7d0c592aa959f08a1dd6eff2f6e3c3645",
-      "bytes": 45468
+      "sha256": "46f51d8f860a1579a0d1cc2e453e0c03afee8b31393878cab2764c397b972845",
+      "bytes": 45712
     },
     "btstore": {
       "version": "0.1.0",
