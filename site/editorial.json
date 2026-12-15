@@ -1,6 +1,14 @@
 {
-  "checked_at": "2026-12-14T17:55:33+01:00",
+  "checked_at": "2026-12-15T17:58:02+01:00",
   "items": [
+    {
+      "category": "city",
+      "source": "Zarząd Dróg Miejskich w Gdyni",
+      "published": "2026-12-15T14:22:00+01:00",
+      "title": "18–19 grudnia: ruch wahadłowy na ul. Zielonej",
+      "summary": "Od 19:00 w piątek do 6:00 w sobotę zaplanowano remont około 60 metrów jezdni od ul. Błękitnej w stronę ul. Dąbka. Ruch będzie sterowany ręcznie, a sygnalizacja świetlna wyłączona. Pogoda może wpłynąć na termin zakończenia robót.",
+      "url": "https://www.zdiz.gdynia.pl/ul-zielona-naprawa-nawierzchni/"
+    },
     {
       "category": "transport",
       "source": "ZKM Gdynia",
