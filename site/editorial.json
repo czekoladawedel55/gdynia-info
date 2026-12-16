@@ -1,6 +1,22 @@
 {
-  "checked_at": "2026-12-15T17:58:02+01:00",
+  "checked_at": "2026-12-16T01:55:14+01:00",
   "items": [
+    {
+      "category": "transport",
+      "source": "ZKM Gdynia",
+      "published": null,
+      "title": "18–19 grudnia: przeniesienie przystanku Dąbka – Zielona 01",
+      "summary": "Od około 19:00 w piątek do około 5:00 w sobotę przystanek w kierunku Oksywia Dolnego, Obłuża i Śródmieścia będzie przesunięty o około 60 metrów za skrzyżowanie z ul. Błękitną. Zmiana dotyczy linii 109, 128, 182, 197, 282, 770 i N10.",
+      "url": "https://zkmgdynia.pl/komunikaty/tymczasowa-zmiana-lokalizacji-przystanku-dabka-zielona-01-554"
+    },
+    {
+      "category": "transport",
+      "source": "ZKM Gdynia",
+      "published": null,
+      "title": "16 grudnia: zmiana przystanków linii 86 w Dębogórzu",
+      "summary": "Według komunikatu zaktualizowanego 15 grudnia o 11:11, w środę od 7:00 do 15:00 autobusy linii 86 będą korzystać z tymczasowych stanowisk na pętli Dębogórze-Wybudowanie – Leśna: w kierunku Kosakowa na środkowej wyspie, a w kierunku Rumi za wyjazdem z pętli.",
+      "url": "https://zkmgdynia.pl/komunikaty/prace-drogowe-na-petli-debogorze-wybudowanie-lesna-tymczasowa-zmiana-lokalizacji-przystanku-555"
+    },
     {
       "category": "city",
       "source": "Zarząd Dróg Miejskich w Gdyni",
