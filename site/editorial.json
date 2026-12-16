@@ -1,12 +1,28 @@
 {
-  "checked_at": "2026-12-16T19:02:45+01:00",
+  "checked_at": "2026-12-16T23:04:29+01:00",
   "items": [
+    {
+      "category": "transport",
+      "source": "Liczy się Gdynia",
+      "published": "2026-12-16T20:43:00+01:00",
+      "title": "Rada Miasta przyjęła zmianę uchwały dotyczącej ZKM",
+      "summary": "Według relacji opublikowanej 16 grudnia o 20:43, powołującej się na Urząd Miasta, radni przyjęli zmianę uchwały dotyczącej przekształcenia ZKM z zakładu budżetowego w jednostkę budżetową. Nie oznacza to automatycznie zmian rozkładów jazdy.",
+      "url": "https://liczysiegdynia.pl/wiadomosci/radni-gdyni-nie-uchwalili-budzetu-miasta-na-2027-rok"
+    },
+    {
+      "category": "transport",
+      "source": "ZKM Gdynia",
+      "published": null,
+      "title": "17 grudnia: objazdy i wcześniejsze odjazdy trolejbusów ze Stoczni",
+      "summary": "W aktualizacji z 16 grudnia o 13:59 ZKM poinformował, że 17 grudnia między 5:45 a 7:30 linie 23, 24 i 33 odjadą z pętli Stocznia Gdynia o 2 minuty wcześniej; odjazdy od Dworca Głównego PKP 03 pozostają bez zmian. Rano objazdy obejmą także linię 723, a około 17:15–18:15 linie 21, 22, 23, 24, 29, 32, 33 i 710. Linia 22 pojedzie do Wzgórza św. Maksymiliana zamiast do dworca.",
+      "url": "https://zkmgdynia.pl/komunikaty/56-rocznica-wydarzen-grudniowych-na-wybrzezu-zmiana-tras-linii-550"
+    },
     {
       "category": "city",
       "source": "Radio Gdańsk",
       "published": "2026-12-16T17:04:00+01:00",
       "title": "Radni Gdyni odrzucili projekt budżetu na 2027 rok",
-      "summary": "Na sesji 16 grudnia Rada Miasta nie przyjęła projektu budżetu na 2027 rok. Termin uchwalenia budżetu upływa z końcem stycznia. Nie potwierdzono w tym źródle wyniku głosowania nad uchwałą dotyczącą ZKM.",
+      "summary": "Na sesji 16 grudnia Rada Miasta nie przyjęła projektu budżetu na 2027 rok. Termin uchwalenia budżetu upływa z końcem stycznia.",
       "url": "https://radiogdansk.pl/wiadomosci/trojmiasto/2026/12/16/gdynia-bez-budzetu-na-2027-rok-radni-odrzucili-projekt/"
     },
     {
@@ -18,28 +34,12 @@
       "url": "https://zkmgdynia.pl/komunikaty/tymczasowa-zmiana-lokalizacji-przystanku-dabka-zielona-01-554"
     },
     {
-      "category": "transport",
-      "source": "ZKM Gdynia",
-      "published": null,
-      "title": "16 grudnia: zmiana przystanków linii 86 w Dębogórzu",
-      "summary": "Według komunikatu zaktualizowanego 15 grudnia o 11:11, w środę od 7:00 do 15:00 autobusy linii 86 będą korzystać z tymczasowych stanowisk na pętli Dębogórze-Wybudowanie – Leśna: w kierunku Kosakowa na środkowej wyspie, a w kierunku Rumi za wyjazdem z pętli.",
-      "url": "https://zkmgdynia.pl/komunikaty/prace-drogowe-na-petli-debogorze-wybudowanie-lesna-tymczasowa-zmiana-lokalizacji-przystanku-555"
-    },
-    {
       "category": "city",
       "source": "Zarząd Dróg Miejskich w Gdyni",
       "published": "2026-12-15T14:22:00+01:00",
       "title": "18–19 grudnia: ruch wahadłowy na ul. Zielonej",
       "summary": "Od 19:00 w piątek do 6:00 w sobotę zaplanowano remont około 60 metrów jezdni od ul. Błękitnej w stronę ul. Dąbka. Ruch będzie sterowany ręcznie, a sygnalizacja świetlna wyłączona. Pogoda może wpłynąć na termin zakończenia robót.",
       "url": "https://www.zdiz.gdynia.pl/ul-zielona-naprawa-nawierzchni/"
-    },
-    {
-      "category": "transport",
-      "source": "ZKM Gdynia",
-      "published": null,
-      "title": "17 grudnia: objazdy trolejbusów podczas obchodów rocznicowych",
-      "summary": "ZKM zaktualizował komunikat 14 grudnia o 16:01. W czwartek 17 grudnia około 5:45–7:30 zamknięcie al. Solidarności zmieni trasy linii 23, 24, 33 i 723. Około 17:15–18:15 objazdy w centrum obejmą linie 21, 22, 23, 24, 29, 32, 33 i 710. Linia 22 będzie kończyć kursy na Wzgórzu św. Maksymiliana zamiast przy dworcu głównym. Godziny mogą się zmienić.",
-      "url": "https://zkmgdynia.pl/komunikaty/56-rocznica-wydarzen-grudniowych-na-wybrzezu-zmiana-tras-linii-550"
     },
     {
       "category": "transport",
