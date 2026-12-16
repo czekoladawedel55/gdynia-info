@@ -1,6 +1,42 @@
 {
-  "checked_at": "2026-12-16T02:35:01.833214+01:00",
+  "checked_at": "2026-12-16T09:59:13.680905+01:00",
   "items": [
+    {
+      "category": "city",
+      "source": "Miasto Gdynia",
+      "title": "16.12.2026 Funkcjonowanie komunikacji miejskiej w okresie świąteczno-noworocznym",
+      "url": "https://www.gdynia.pl/mieszkaniec/komunikaty-3,7205/funkcjonowanie-komunikacji-miejskiej-w-okresie-swiateczno-noworocznym,600402",
+      "first_seen": "2026-12-16T09:59:13.680905+01:00",
+      "embed_allowed": false,
+      "teaser": "Święta Bożego Narodzenia oraz okres świąteczno-noworoczny to szczególny czas. Z racji wielu dni wolnych od pracy, komunikacja miejska od 19…",
+      "published": "2026-12-16T09:45:00+01:00",
+      "image": "https://www.gdynia.pl/cache/images/600x0/9c5d737d1a72b49c7b5e0d726c658bb5.jpg",
+      "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
+    },
+    {
+      "category": "city",
+      "source": "Miasto Gdynia",
+      "title": "16.12.2026 ul. Zielona – naprawa nawierzchni",
+      "url": "https://www.gdynia.pl/mieszkaniec/komunikaty-3,7205/ul-zielona-naprawa-nawierzchni,600433",
+      "first_seen": "2026-12-16T09:59:13.680905+01:00",
+      "embed_allowed": false,
+      "teaser": "Od piątku, 18 grudnia, od godziny 19:00 do godziny 6:00 soboty, 19 grudnia, na ul. Zielonej zostanie wprowadzona czasowa organizacja…",
+      "published": "2026-12-16T09:40:00+01:00",
+      "image": "https://www.gdynia.pl/cache/images/600x0/c1a72fdcb3fe8626475690e479ea1994.jpg",
+      "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
+    },
+    {
+      "category": "city",
+      "source": "Miasto Gdynia",
+      "title": "Co nowego Współpraca z Tajwanem szansą dla pomorskich firm i przedsiębiorstw",
+      "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/wspolpraca-z-tajwanem-szansa-dla-pomorskich-firm-i-przedsiebiorstw,600403",
+      "first_seen": "2026-12-16T09:59:13.680905+01:00",
+      "embed_allowed": false,
+      "teaser": "Jak wykorzystać potencjał jednego z najbardziej zaawansowanych technologicznie rynków świata, nawiązać kontakty z azjatyckimi przedsiębiorcami i skutecznie prowadzić z nimi…",
+      "published": "2026-12-16T08:30:00+01:00",
+      "image": "https://www.gdynia.pl/cache/images/600x0/2afdfd8a023352b8f73bc6f44689589f.jpg",
+      "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
+    },
     {
       "category": "city",
       "source": "Miasto Gdynia",
@@ -10,7 +46,8 @@
       "published": "2026-12-15T17:00:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/dd14e133becad061b8bb0185a64a932e.jpg",
       "teaser": "Przygotowania do realizacji projektów Budżetu Obywatelskiego 2026 właśnie się rozpoczęły. Dwie rady dzielnic podjęły już uchwały o dofinansowaniu trzech dodatkowych…",
-      "metadata_checked": "2026-12-16T01:55:44.924410+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
     },
     {
       "category": "city",
@@ -21,7 +58,8 @@
       "published": "2026-12-15T15:30:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/288b857b7d69961561a149ca331c0310.jpg",
       "teaser": "Piernikowe cuda powstają zgodnie z tradycyjną recepturą sprzed lat, bursztynową biżuterię z wielką precyzją tworzy uznany rzemieślnik, a sojowe świece,…",
-      "metadata_checked": "2026-12-16T01:55:44.924410+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
     },
     {
       "category": "city",
@@ -32,7 +70,8 @@
       "published": "2026-12-15T14:00:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/96119d069e829f531a135fc26fbc2993.JPG",
       "teaser": "Betlejemskie Światło Pokoju trafiło na pokład żaglowca „Zawisza Czarny”. 14 grudnia w ręce kapitana przekazali je zuchy i harcerze z…",
-      "metadata_checked": "2026-12-16T01:55:44.924410+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
     },
     {
       "category": "city",
@@ -43,7 +82,8 @@
       "published": "2026-12-15T13:00:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/c1fa4044309fee14e7fc68951c04fed1.jpg",
       "teaser": "W środę, 16 grudnia odbędzie się XXXIX sesja Rady Miasta Gdyni. Podczas obrad pod głosowanie poddane zostaną projekty uchwał dotyczących…",
-      "metadata_checked": "2026-12-16T01:55:44.924410+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
     },
     {
       "category": "city",
@@ -54,7 +94,8 @@
       "published": "2026-12-15T12:00:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/184f09018fb6da7854986a43b9f28d16.jpg",
       "teaser": "42 gdyńskich pedagogów uzyskało tytuł nauczyciela mianowanego. To ważna chwila w życiu każdego pedagoga – z jednej strony potwierdza posiadaną…",
-      "metadata_checked": "2026-12-16T01:55:44.924410+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
     },
     {
       "category": "city",
@@ -65,7 +106,8 @@
       "published": "2026-12-15T12:00:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/f76e544b3f28cfb7579f2716f1d7bf90.jpg",
       "teaser": "Informujemy, że ze względów bezpieczeństwa czasowo wyłączono jeden z serwerów obsługujących system Strefy Płatnego Parkowania. Stało się tak to po…",
-      "metadata_checked": "2026-12-16T01:55:44.924410+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
     },
     {
       "category": "transport",
@@ -76,7 +118,7 @@
       "updated": "2026-12-15T11:27:00+01:00",
       "teaser": "W dniu 17 grudnia 2026 r. (czwartek), w związku z uroczystościami 56. Rocznicy Wydarzeń Grudniowych na Wybrzeżu, w godz. ok.…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-16T01:55:44.924410+01:00"
+      "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
     },
     {
       "category": "transport",
@@ -87,7 +129,7 @@
       "updated": "2026-12-15T11:19:00+01:00",
       "teaser": "W związku z zakończeniem prac drogowych w rejonie ul. Swarzewskiej w Gdyni, od dnia 18 grudnia 2026 r. (piątek), od…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-16T01:55:44.924410+01:00"
+      "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
     },
     {
       "category": "transport",
@@ -98,7 +140,7 @@
       "updated": "2026-12-15T11:18:00+01:00",
       "teaser": "W związku z pracami drogowymi, powodującymi brak dostępu do krawędzi peronu przystanku Dąbka – Zielona 01 (kierunek: Okswie Dolne, Obłuże,…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-16T01:55:44.924410+01:00"
+      "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
     },
     {
       "category": "transport",
@@ -109,18 +151,7 @@
       "updated": "2026-12-15T11:17:00+01:00",
       "teaser": "Z dniem 21 grudnia 2026 r. (poniedziałek), na wniosek Urzędu Miasta Sopotu, wprowadzone zostają zmiany w funkcjonowaniu linii 177. Funkcjonowanie…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-16T01:55:44.924410+01:00"
-    },
-    {
-      "category": "city",
-      "source": "Miasto Gdynia",
-      "title": "Co nowego Piękny jubileusz Młodzieżowego Domu Kultury",
-      "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/piekny-jubileusz-mlodziezowego-domu-kultury,600417",
-      "first_seen": "2026-12-15T17:58:47.805173+01:00",
-      "published": "2026-12-15T11:00:00+01:00",
-      "image": "https://www.gdynia.pl/cache/images/600x0/00b2b0fa8a450d58a8a73386ce2ed76c.jpg",
-      "teaser": "Kwiaty, gratulacje, podziękowania, mnóstwo wzruszeń i przede wszystkim młodzi artyści na scenie Teatru Muzycznego im. Danuty Baduszkowej w Gdyni. W…",
-      "metadata_checked": "2026-12-16T01:55:44.924410+01:00"
+      "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
     },
     {
       "category": "city",
@@ -131,29 +162,8 @@
       "published": "2026-12-15T10:28:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/f76e544b3f28cfb7579f2716f1d7bf90.jpg",
       "teaser": "Referat Rejestracji Pojazdów Urzędu Miasta Gdyni - Centrum Obsługi Mieszkańca RIVIERA w piątek 18.12.2026 r. będzie przyjmował interesantów do godziny…",
-      "metadata_checked": "2026-12-16T01:55:44.924410+01:00"
-    },
-    {
-      "category": "city",
-      "source": "Miasto Gdynia",
-      "title": "11.12.2026 Ul. Kleeberga – naprawa nawierzchni",
-      "url": "https://www.gdynia.pl/mieszkaniec/komunikaty-3,7205/ul-kleeberga-naprawa-nawierzchni,600379",
-      "first_seen": "2026-12-13T20:49:10.922260+01:00",
-      "published": "2026-12-11T13:04:00+01:00",
-      "image": "https://www.gdynia.pl/cache/images/600x0/c1a72fdcb3fe8626475690e479ea1994.jpg",
-      "teaser": "Od wtorku, 15 grudnia, od godziny 8:00, na odcinku wewnętrznym ul. Gen. Dywizji Franciszka Kleeberga zostanie wprowadzona czasowa organizacja ruchu.",
-      "metadata_checked": "2026-12-16T01:55:44.924410+01:00"
-    },
-    {
-      "category": "city",
-      "source": "Miasto Gdynia",
-      "title": "11.12.2026 Ul. Skarbka – naprawa nawierzchni",
-      "url": "https://www.gdynia.pl/mieszkaniec/komunikaty-3,7205/ul-skarbka-naprawa-nawierzchni,600378",
-      "first_seen": "2026-12-13T20:49:10.922260+01:00",
-      "published": "2026-12-11T12:57:00+01:00",
-      "image": "https://www.gdynia.pl/cache/images/600x0/c1a72fdcb3fe8626475690e479ea1994.jpg",
-      "teaser": "Od poniedziałku 14 grudnia, od godziny 7:00, na ul. Skarbka zostanie wprowadzona czasowa organizacja ruchu.",
-      "metadata_checked": "2026-12-16T01:55:44.924410+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
     },
     {
       "category": "transport",
@@ -164,7 +174,7 @@
       "updated": "2026-12-10T12:40:00+01:00",
       "teaser": "W związku z pracami drogowymi i wprowadzeniem jednego kierunku ruchu na fragmencie ul. Swarzewskiej w Gdyni (od ul. Rozewskiej do…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-16T01:55:44.924410+01:00"
+      "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
     },
     {
       "category": "transport",
@@ -175,7 +185,7 @@
       "updated": "2026-12-10T11:38:00+01:00",
       "teaser": "W związku z pracami drogowymi, które uniemożliwią dostęp do przystanku Demptowo 02, od ok. godz. 7:00 w dniu 14 grudnia…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-16T01:55:44.924410+01:00"
+      "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
     },
     {
       "category": "transport",
@@ -186,7 +196,7 @@
       "updated": "2026-12-10T09:11:00+01:00",
       "teaser": "W dniach 19 - 20 grudnia 2026 r. (sobota - niedziela), w związku ze spodziewaną większą frekwencją pasażerów, linia 190…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-16T01:55:44.924410+01:00"
+      "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
     },
     {
       "category": "gkm",
@@ -198,7 +208,7 @@
       "image": "https://zkmgdynia.pl/data/domains/1/pl/c_news/9292/4286/images/1200px-1950te-star52-kuleszazkonduktorkami.jpg",
       "teaser": "Trasa linii 121 w ciągu 70 lat jej funkcjonowania była zmieniania kilkunastokrotnie i co charakterystyczne w dniu jubileuszu nie miała…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-16T01:55:44.924410+01:00"
+      "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
     },
     {
       "category": "transport",
@@ -209,7 +219,7 @@
       "updated": "2026-12-06T13:23:00+01:00",
       "teaser": "W związku z przebudową ul. Tetmajera w Gdyni i wprowadzeniem jednego kierunku ruchu na tej ulicy, od 24 sierpnia 2026…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-16T01:55:44.924410+01:00"
+      "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
     },
     {
       "category": "transport",
@@ -220,7 +230,7 @@
       "updated": "2026-12-04T18:20:00+01:00",
       "teaser": "W związku z pracami drogowymi i naprawą gwarancyjną nawierzchni zatoki przystankowej, od 7 grudnia 2026 r. (poniedziałek), od ok. godz.…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-16T01:55:44.924410+01:00"
+      "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
     },
     {
       "category": "transport",
@@ -231,7 +241,7 @@
       "updated": "2026-12-04T18:20:00+01:00",
       "teaser": "Z dniem 10 grudnia 2026 r. (czwartek) wprowadzone zostają skorygowane rozkłady jazdy autobusów linii: 105, 135, 165, 173 i 194.…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-16T01:55:44.924410+01:00"
+      "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
     },
     {
       "category": "transport",
@@ -242,7 +252,7 @@
       "updated": "2026-11-27T08:54:00+01:00",
       "teaser": "W związku z przebudową ul. Dębogórskiej w Rumi i częściowym zamknięciem Ronda Jana Pawła II, od czwartku 6 sierpnia 2026…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-16T01:55:44.924410+01:00"
+      "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
     },
     {
       "category": "gkm",
@@ -254,7 +264,7 @@
       "image": "https://zkmgdynia.pl/data/domains/1/pl/c_news/9292/4285/images/211889.jpg",
       "teaser": "Próbne egzemplarze legendarnego autobusu przegubowego Ikarus 280 powstały w latach 1971-1972. Ich seryjną produkcję uruchomiono w 1973 r. w zakładach…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-16T01:55:44.924410+01:00"
+      "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
     },
     {
       "category": "transport",
@@ -265,7 +275,7 @@
       "updated": "2026-10-04T10:20:00+02:00",
       "teaser": "W związku z rozpoczęciem budowy nowego wiaduktu w ciągu ul. Dąbka w Gdyni i koniecznością wprowadzenia tymczasowej organizacji ruchu, od…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-16T01:55:44.924410+01:00"
+      "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
     },
     {
       "category": "gkm",
@@ -277,7 +287,7 @@
       "image": "https://zkmgdynia.pl/data/domains/1/pl/c_news/9292/4284/images/1998-7751-kopia.jpg",
       "teaser": "30 lat temu prywatne przedsiębiorstwo przewozowe Przewozy Autobusowe Gryf (PA GRYF), stanowiące własność Mariana Koteckiego, stało się częścią gdyńskiej komunikacji…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-16T01:55:44.924410+01:00"
+      "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
     },
     {
       "category": "city",
@@ -287,7 +297,8 @@
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2025-07-30T11:35:00+02:00",
       "teaser": "Regulamin strony internetowej „Urząd Miasta Gdyni” w serwisie Facebook.com",
-      "metadata_checked": "2026-12-16T01:55:44.924410+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
     },
     {
       "category": "city",
@@ -296,7 +307,8 @@
       "url": "https://www.gdynia.pl/dla-mediow/serwis-foto,4123/serwis-foto,576871",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2023-10-05T15:03:00+02:00",
-      "metadata_checked": "2026-12-16T01:55:44.924410+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
     },
     {
       "category": "city",
@@ -305,7 +317,8 @@
       "url": "https://www.gdynia.pl/mieszkaniec/aktualnosci-14,7189/biuro-planowania-przestrzennego-miasta-gdyni,496354",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2021-08-19T08:00:00+02:00",
-      "metadata_checked": "2026-12-16T01:55:44.924410+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
     },
     {
       "category": "city",
@@ -315,7 +328,8 @@
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2021-07-13T12:00:00+02:00",
       "teaser": "Profil „Gdynia” jest oficjalnym kanałem Urzędu Miasta Gdyni w serwisie Facebook.com. Znajdziecie tu m.in. informacje dla mieszkańców, turystów o bieżących…",
-      "metadata_checked": "2026-12-16T01:55:44.924410+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
     },
     {
       "category": "city",
@@ -324,7 +338,8 @@
       "url": "https://www.gdynia.pl/ue/projekty-europejskie,8068/projekty-europejskie,532805",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2019-01-08T11:24:00+01:00",
-      "metadata_checked": "2026-12-16T01:55:44.924410+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
     },
     {
       "category": "city",
@@ -333,7 +348,8 @@
       "url": "https://www.gdynia.pl/dla-mediow/regulamin-korzystania-z-portalu-www-gdynia-pl,7571/regulamin-korzystania-z-portalu-www-gdynia-pl,515827",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2018-01-05T15:03:00+01:00",
-      "metadata_checked": "2026-12-16T01:55:44.924410+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
     },
     {
       "category": "city",
@@ -342,7 +358,8 @@
       "url": "https://www.gdynia.pl/dla-mediow/polityka-prywatnosci-portalu-www-gdynia-pl,7572/polityka-prywatnosci,515824",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2018-01-05T14:53:00+01:00",
-      "metadata_checked": "2026-12-16T01:55:44.924410+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
     },
     {
       "category": "city",
@@ -351,7 +368,8 @@
       "url": "https://www.gdynia.pl/dla-mediow/kamery,6546/kamery-nowe,502840",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2017-11-29T14:15:00+01:00",
-      "metadata_checked": "2026-12-16T01:55:44.924410+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
     },
     {
       "category": "city",
@@ -360,7 +378,8 @@
       "url": "https://www.gdynia.pl/wykaz-miejscowych-planow-zagospodarowania-przestrzennego,7193/biuro-planowania-przestrzennego-miasta-gdynia,496359",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2017-10-03T11:00:00+02:00",
-      "metadata_checked": "2026-12-16T01:55:44.924410+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
     },
     {
       "category": "city",
@@ -369,7 +388,8 @@
       "url": "https://www.gdynia.pl/dla-mediow/gdynskie-aplikacje,7254/aplikacje,496218",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2017-07-06T12:37:00+02:00",
-      "metadata_checked": "2026-12-16T01:55:44.924410+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
     }
   ],
   "sources": {
@@ -379,19 +399,55 @@
   },
   "initial": false,
   "morning": {
-    "at": "2026-12-15T17:58:47.805173+01:00",
+    "at": "2026-12-16T09:59:13.680905+01:00",
     "items": [
+      {
+        "category": "city",
+        "source": "Miasto Gdynia",
+        "title": "16.12.2026 Funkcjonowanie komunikacji miejskiej w okresie świąteczno-noworocznym",
+        "url": "https://www.gdynia.pl/mieszkaniec/komunikaty-3,7205/funkcjonowanie-komunikacji-miejskiej-w-okresie-swiateczno-noworocznym,600402",
+        "first_seen": "2026-12-16T09:59:13.680905+01:00",
+        "embed_allowed": false,
+        "teaser": "Święta Bożego Narodzenia oraz okres świąteczno-noworoczny to szczególny czas. Z racji wielu dni wolnych od pracy, komunikacja miejska od 19…",
+        "published": "2026-12-16T09:45:00+01:00",
+        "image": "https://www.gdynia.pl/cache/images/600x0/9c5d737d1a72b49c7b5e0d726c658bb5.jpg",
+        "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
+      },
+      {
+        "category": "city",
+        "source": "Miasto Gdynia",
+        "title": "16.12.2026 ul. Zielona – naprawa nawierzchni",
+        "url": "https://www.gdynia.pl/mieszkaniec/komunikaty-3,7205/ul-zielona-naprawa-nawierzchni,600433",
+        "first_seen": "2026-12-16T09:59:13.680905+01:00",
+        "embed_allowed": false,
+        "teaser": "Od piątku, 18 grudnia, od godziny 19:00 do godziny 6:00 soboty, 19 grudnia, na ul. Zielonej zostanie wprowadzona czasowa organizacja…",
+        "published": "2026-12-16T09:40:00+01:00",
+        "image": "https://www.gdynia.pl/cache/images/600x0/c1a72fdcb3fe8626475690e479ea1994.jpg",
+        "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
+      },
+      {
+        "category": "city",
+        "source": "Miasto Gdynia",
+        "title": "Co nowego Współpraca z Tajwanem szansą dla pomorskich firm i przedsiębiorstw",
+        "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/wspolpraca-z-tajwanem-szansa-dla-pomorskich-firm-i-przedsiebiorstw,600403",
+        "first_seen": "2026-12-16T09:59:13.680905+01:00",
+        "embed_allowed": false,
+        "teaser": "Jak wykorzystać potencjał jednego z najbardziej zaawansowanych technologicznie rynków świata, nawiązać kontakty z azjatyckimi przedsiębiorcami i skutecznie prowadzić z nimi…",
+        "published": "2026-12-16T08:30:00+01:00",
+        "image": "https://www.gdynia.pl/cache/images/600x0/2afdfd8a023352b8f73bc6f44689589f.jpg",
+        "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
+      },
       {
         "category": "city",
         "source": "Miasto Gdynia",
         "title": "Co nowego 88 pomysłów mieszkańców i mieszkanek do realizacji z Budżetu Obywatelskiego 2026",
         "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/88-pomyslow-mieszkancow-i-mieszkanek-do-realizacji-z-budzetu-obywatelskiego-2026,600428",
         "first_seen": "2026-12-15T17:58:47.805173+01:00",
-        "embed_allowed": false,
-        "teaser": "Przygotowania do realizacji projektów Budżetu Obywatelskiego 2026 właśnie się rozpoczęły. Dwie rady dzielnic podjęły już uchwały o dofinansowaniu trzech dodatkowych…",
         "published": "2026-12-15T17:00:00+01:00",
         "image": "https://www.gdynia.pl/cache/images/600x0/dd14e133becad061b8bb0185a64a932e.jpg",
-        "metadata_checked": "2026-12-15T17:58:47.805173+01:00"
+        "teaser": "Przygotowania do realizacji projektów Budżetu Obywatelskiego 2026 właśnie się rozpoczęły. Dwie rady dzielnic podjęły już uchwały o dofinansowaniu trzech dodatkowych…",
+        "embed_allowed": false,
+        "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
       },
       {
         "category": "city",
@@ -399,47 +455,11 @@
         "title": "Co nowego Perełki tradycyjnego rękodzieła odkryj na Gdyńskim Jarmarku Świątecznym",
         "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/perelki-tradycyjnego-rekodziela-odkryj-na-gdynskim-jarmarku-swiatecznym,600414",
         "first_seen": "2026-12-15T17:58:47.805173+01:00",
-        "embed_allowed": false,
-        "teaser": "Piernikowe cuda powstają zgodnie z tradycyjną recepturą sprzed lat, bursztynową biżuterię z wielką precyzją tworzy uznany rzemieślnik, a sojowe świece,…",
         "published": "2026-12-15T15:30:00+01:00",
         "image": "https://www.gdynia.pl/cache/images/600x0/288b857b7d69961561a149ca331c0310.jpg",
-        "metadata_checked": "2026-12-15T17:58:47.805173+01:00"
-      },
-      {
-        "category": "city",
-        "source": "Miasto Gdynia",
-        "title": "Co nowego Betlejemskie Światło Pokoju w drodze do Szwecji",
-        "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/betlejemskie-swiatlo-pokoju-w-drodze-do-szwecji,600419",
-        "first_seen": "2026-12-15T17:58:47.805173+01:00",
+        "teaser": "Piernikowe cuda powstają zgodnie z tradycyjną recepturą sprzed lat, bursztynową biżuterię z wielką precyzją tworzy uznany rzemieślnik, a sojowe świece,…",
         "embed_allowed": false,
-        "teaser": "Betlejemskie Światło Pokoju trafiło na pokład żaglowca „Zawisza Czarny”. 14 grudnia w ręce kapitana przekazali je zuchy i harcerze z…",
-        "published": "2026-12-15T14:00:00+01:00",
-        "image": "https://www.gdynia.pl/cache/images/600x0/96119d069e829f531a135fc26fbc2993.JPG",
-        "metadata_checked": "2026-12-15T17:58:47.805173+01:00"
-      },
-      {
-        "category": "city",
-        "source": "Miasto Gdynia",
-        "title": "Co nowego Przed nami XXXIX sesja Rady Miasta Gdyni",
-        "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/przed-nami-xxxix-sesja-rady-miasta-gdyni,600421",
-        "first_seen": "2026-12-15T17:58:47.805173+01:00",
-        "embed_allowed": false,
-        "teaser": "W środę, 16 grudnia odbędzie się XXXIX sesja Rady Miasta Gdyni. Podczas obrad pod głosowanie poddane zostaną projekty uchwał dotyczących…",
-        "published": "2026-12-15T13:00:00+01:00",
-        "image": "https://www.gdynia.pl/cache/images/600x0/c1fa4044309fee14e7fc68951c04fed1.jpg",
-        "metadata_checked": "2026-12-15T17:58:47.805173+01:00"
-      },
-      {
-        "category": "city",
-        "source": "Miasto Gdynia",
-        "title": "Co nowego Kolejni gdyńscy pedagodzy z awansami zawodowymi",
-        "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/kolejni-gdynscy-pedagodzy-z-awansami-zawodowymi,600399",
-        "first_seen": "2026-12-15T17:58:47.805173+01:00",
-        "embed_allowed": false,
-        "teaser": "42 gdyńskich pedagogów uzyskało tytuł nauczyciela mianowanego. To ważna chwila w życiu każdego pedagoga – z jednej strony potwierdza posiadaną…",
-        "published": "2026-12-15T12:00:00+01:00",
-        "image": "https://www.gdynia.pl/cache/images/600x0/184f09018fb6da7854986a43b9f28d16.jpg",
-        "metadata_checked": "2026-12-15T17:58:47.805173+01:00"
+        "metadata_checked": "2026-12-16T09:59:13.680905+01:00"
       }
     ]
   }
