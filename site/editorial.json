@@ -1,6 +1,14 @@
 {
-  "checked_at": "2026-12-16T01:55:14+01:00",
+  "checked_at": "2026-12-16T09:58:42+01:00",
   "items": [
+    {
+      "category": "city",
+      "source": "Kaszuby24 / Miasto Gdynia",
+      "published": "2026-12-16",
+      "title": "16 grudnia: radni zajmą się budżetem Gdyni i uchwałą dotyczącą ZKM",
+      "summary": "O godz. 11:00 rozpocznie się sesja Rady Miasta. W porządku obrad znalazły się projekty budżetu na 2027 rok oraz zmiany uchwały dotyczącej przekształcenia ZKM w jednostkę budżetową. To zapowiedź głosowania, nie informacja o przyjęciu uchwał.",
+      "url": "https://kaszuby24.pl/budzet-gdyni-na-2027-rok-i-zmiany-w-zkm-sesja-rady-zacznie-sie-w-srode-o-11/"
+    },
     {
       "category": "transport",
       "source": "ZKM Gdynia",
