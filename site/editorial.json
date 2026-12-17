@@ -1,6 +1,14 @@
 {
-  "checked_at": "2026-12-16T23:04:29+01:00",
+  "checked_at": "2026-12-17T10:58:07+01:00",
   "items": [
+    {
+      "category": "city",
+      "source": "Miasto Gdynia",
+      "published": "2026-12-16T11:45:00+01:00",
+      "title": "18 grudnia otwarcie prawoskrętu ze Swarzewskiej w Morską",
+      "summary": "Od godz. 7:00 w piątek ma obowiązywać stała organizacja ruchu. Powstał dodatkowy pas do skrętu w prawo, a także przebudowano chodniki i sygnalizację. Roboty kończą się dwa tygodnie przed terminem; ich koszt wynosi około 988 tys. zł. Informację miasta z 16 grudnia potwierdził 17 grudnia portal Kaszuby24.",
+      "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/prawoskret-z-ul-swarzewskiej-gotowy-dwa-tygodnie-przed-terminem,600435"
+    },
     {
       "category": "transport",
       "source": "Liczy się Gdynia",
