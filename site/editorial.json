@@ -1,6 +1,22 @@
 {
-  "checked_at": "2026-12-17T10:58:07+01:00",
+  "checked_at": "2026-12-17T13:57:41+01:00",
   "items": [
+    {
+      "category": "gkm",
+      "source": "Fundusze Europejskie",
+      "published": "2026-12-17",
+      "title": "Gdynia wśród beneficjentów dotacji na autobusy zeroemisyjne",
+      "summary": "17 grudnia ministerstwo ogłosiło wyniki naboru FEnIKS: wybrano 19 projektów, w tym gdyński. Radio Gdańsk podało tego dnia, że inwestycja w Gdyni obejmuje 40 autobusów elektrycznych Solaris i infrastrukturę ładowania, z dofinansowaniem ponad 123 mln zł. Nie jest to informacja o rozpoczęciu dostaw.",
+      "url": "https://funduszeeuropejskie.gov.pl/aktualnosci/19-projektow-wylonionych-do-dotacji-na-autobusy-zeroemisyjne/"
+    },
+    {
+      "category": "gkm",
+      "source": "TransInfo",
+      "published": "2026-12-16T08:04:00+01:00",
+      "title": "Gryf wybrany do obsługi siedmiu linii GKM w 2027 roku",
+      "summary": "Według branżowego portalu GKM 14 grudnia wybrała oferty PA Gryf w dwóch pakietach obejmujących siedem linii. Zamówienie dotyczy okresu od 1 stycznia do 30 września 2027 r., a wartość ofert wynosi łącznie około 9,52 mln zł brutto. Wybór ofert nie jest równoznaczny z podpisaniem umowy.",
+      "url": "https://transinfo.pl/infobus/gdynska-komunikacja-miejska-wybiera-operatora-na-dwa-pakiety-7-linii-za-952-mln-zl/"
+    },
     {
       "category": "city",
       "source": "Miasto Gdynia",
