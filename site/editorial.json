@@ -1,6 +1,14 @@
 {
-  "checked_at": "2026-12-17T13:57:41+01:00",
+  "checked_at": "2026-12-18T13:59:34+01:00",
   "items": [
+    {
+      "category": "city",
+      "source": "Miasto Gdynia",
+      "published": "2026-12-18",
+      "title": "Świąteczny weekend w Gdyni: jarmark i wydarzenia rodzinne",
+      "summary": "W opublikowanym 18 grudnia przeglądzie miasto zapowiada wydarzenia na 18–20 grudnia. Jarmark na Placu Wolnej Ukrainy będzie czynny w piątek od 14:00 do 20:00, a w sobotę i niedzielę od 12:00 do 20:00. W sobotę o 10:00 odbędą się bezpłatne warsztaty w Miejskich Halach Targowych, a od 15:00 do 17:30 spotkanie świąteczne w SP 39 na Obłużu.",
+      "url": "https://www.gdynia.pl/mieszkaniec/co-nowego%2C2774/jak-spedzic-weekend-wgdyni%2C600495"
+    },
     {
       "category": "gkm",
       "source": "Fundusze Europejskie",
