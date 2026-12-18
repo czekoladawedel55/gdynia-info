@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T02:49:56.000342+01:00",
+  "checked_at": "2026-12-18T08:20:27.225176+01:00",
   "items": [
     {
       "category": "transport",
@@ -10,7 +10,7 @@
       "updated": "2026-12-17T22:37:00+01:00",
       "teaser": "Z dniem 23 grudnia 2026 r. wprowadzone zostają skorygowane rozkłady jazdy linii 28, 710 i 740. Zmiany dotyczą jedynie pojedynczych…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-17T23:52:47.259600+01:00"
+      "metadata_checked": "2026-12-18T08:20:27.225176+01:00"
     },
     {
       "category": "transport",
@@ -21,7 +21,7 @@
       "updated": "2026-12-17T22:36:00+01:00",
       "teaser": "Święta Bożego Narodzenia oraz okres świąteczno-noworoczny to szczególny czas. W dniach od 19 grudnia 2026 r. do 1 stycznia 2027…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-17T23:52:47.259600+01:00"
+      "metadata_checked": "2026-12-18T08:20:27.225176+01:00"
     },
     {
       "category": "transport",
@@ -32,7 +32,7 @@
       "updated": "2026-12-17T22:35:00+01:00",
       "teaser": "Komunikat w sprawie zakończenia sprzedaży biletów okresowych ZKM w Gdyni oraz biletów MZKZG w placówkach Poczty Polskiej S.A. Informujemy, że…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-17T23:52:47.259600+01:00"
+      "metadata_checked": "2026-12-18T08:20:27.225176+01:00"
     },
     {
       "category": "city",
@@ -43,7 +43,8 @@
       "published": "2026-12-17T21:00:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/8f2704037f4d8979299e7a5e3837743e.jpg",
       "teaser": "Wieczorem 17 grudnia Gdynia ponownie uczciła pamięć ofiar Grudnia '70. Po mszy świętej w intencji poległych, odprawionej w Kościele pw.…",
-      "metadata_checked": "2026-12-17T23:52:47.259600+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-18T08:20:27.225176+01:00"
     },
     {
       "category": "city",
@@ -54,7 +55,6 @@
       "published": "2026-12-17T17:00:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/4fb5574d11a3df9c3dcb0e3c02675493.jpg",
       "teaser": "Rada Miasta Gdyni nie przyjęła projektu budżetu na 2027 rok. Oznacza to, że miasto rozpocznie nowy rok bez uchwały budżetowej.…",
-      "embed_allowed": false,
       "metadata_checked": "2026-12-18T02:49:56.000342+01:00"
     },
     {
@@ -66,7 +66,8 @@
       "published": "2026-12-17T15:00:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/fb01cf72312d39f7c6722080b088893b.jpg",
       "teaser": "Do listy odznaczonych Medalem im. Eugeniusza Kwiatkowskiego „Za wybitne zasługi dla Gdyni” dołączają: Ryszard Wrzosek, Marek Twardowski oraz Ryszard Szubartowski.…",
-      "metadata_checked": "2026-12-17T23:52:47.259600+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-18T08:20:27.225176+01:00"
     },
     {
       "category": "city",
@@ -76,7 +77,8 @@
       "first_seen": "2026-12-17T15:39:45.708328+01:00",
       "published": "2026-12-17T14:00:00+01:00",
       "teaser": "Upomnieli się o swoje prawa i ludzką godność. Domagali się chleba i wolności. Za ten protest wielu zapłaciło najwyższą cenę.…",
-      "metadata_checked": "2026-12-17T23:52:47.259600+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-18T08:20:27.225176+01:00"
     },
     {
       "category": "city",
@@ -87,7 +89,6 @@
       "published": "2026-12-17T11:45:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/d00742fdd24c85b4e360bc7edfa41143.jpg",
       "teaser": "Gdyńska flota autobusów elektrycznych powiększy się ponad dwukrotnie. Gdynia pozyskała ponad 123 mln zł unijnego dofinansowania na zakup 40 nowoczesnych,…",
-      "embed_allowed": false,
       "metadata_checked": "2026-12-18T02:49:56.000342+01:00"
     },
     {
@@ -99,7 +100,6 @@
       "published": "2026-12-17T11:00:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/9bd74d5614b34ba390ee339ce283e8b4.jpg",
       "teaser": "Ilu mieszkańców liczy Gdynia? Która z jej dzielnic jest najmłodsza? Jak rozwija się lokalna gospodarka i ilu turystów odwiedza nasze…",
-      "embed_allowed": false,
       "metadata_checked": "2026-12-18T02:49:56.000342+01:00"
     },
     {
@@ -111,7 +111,6 @@
       "published": "2026-12-16T09:45:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/9c5d737d1a72b49c7b5e0d726c658bb5.jpg",
       "teaser": "Święta Bożego Narodzenia oraz okres świąteczno-noworoczny to szczególny czas. Z racji wielu dni wolnych od pracy, komunikacja miejska od 19…",
-      "embed_allowed": false,
       "metadata_checked": "2026-12-18T02:49:56.000342+01:00"
     },
     {
@@ -123,7 +122,6 @@
       "published": "2026-12-16T09:40:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/c1a72fdcb3fe8626475690e479ea1994.jpg",
       "teaser": "Od piątku, 18 grudnia, od godziny 19:00 do godziny 6:00 soboty, 19 grudnia, na ul. Zielonej zostanie wprowadzona czasowa organizacja…",
-      "embed_allowed": false,
       "metadata_checked": "2026-12-18T02:49:56.000342+01:00"
     },
     {
@@ -168,7 +166,6 @@
       "published": "2026-12-15T10:28:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/f76e544b3f28cfb7579f2716f1d7bf90.jpg",
       "teaser": "Referat Rejestracji Pojazdów Urzędu Miasta Gdyni - Centrum Obsługi Mieszkańca RIVIERA w piątek 18.12.2026 r. będzie przyjmował interesantów do godziny…",
-      "embed_allowed": false,
       "metadata_checked": "2026-12-18T02:49:56.000342+01:00"
     },
     {
@@ -189,10 +186,9 @@
       "title": "07.12.2026 Godziny pracy BOK Strefy Płatnego Parkowania oraz kas w okresie świąteczno-noworocznym",
       "url": "https://www.gdynia.pl/mieszkaniec/komunikaty-3,7205/godziny-pracy-bok-strefy-platnego-parkowania-oraz-kas-w-okresie-swiateczno-noworocznym,600233",
       "first_seen": "2026-12-18T02:49:56.000342+01:00",
-      "embed_allowed": false,
-      "teaser": "Zarząd Dróg Miejskich w Gdyni informuje, że w czwartek, 31 grudnia 2026 r. kasy w Biurze Obsługi Klienta Strefy Płatnego…",
       "published": "2026-12-07T14:01:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/f76e544b3f28cfb7579f2716f1d7bf90.jpg",
+      "teaser": "Zarząd Dróg Miejskich w Gdyni informuje, że w czwartek, 31 grudnia 2026 r. kasy w Biurze Obsługi Klienta Strefy Płatnego…",
       "metadata_checked": "2026-12-18T02:49:56.000342+01:00"
     },
     {
@@ -271,7 +267,6 @@
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2025-07-30T11:35:00+02:00",
       "teaser": "Regulamin strony internetowej „Urząd Miasta Gdyni” w serwisie Facebook.com",
-      "embed_allowed": false,
       "metadata_checked": "2026-12-18T02:49:56.000342+01:00"
     },
     {
@@ -281,7 +276,6 @@
       "url": "https://www.gdynia.pl/dla-mediow/serwis-foto,4123/serwis-foto,576871",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2023-10-05T15:03:00+02:00",
-      "embed_allowed": false,
       "metadata_checked": "2026-12-18T02:49:56.000342+01:00"
     },
     {
@@ -291,7 +285,6 @@
       "url": "https://www.gdynia.pl/mieszkaniec/aktualnosci-14,7189/biuro-planowania-przestrzennego-miasta-gdyni,496354",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2021-08-19T08:00:00+02:00",
-      "embed_allowed": false,
       "metadata_checked": "2026-12-18T02:49:56.000342+01:00"
     },
     {
@@ -302,7 +295,6 @@
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2021-07-13T12:00:00+02:00",
       "teaser": "Profil „Gdynia” jest oficjalnym kanałem Urzędu Miasta Gdyni w serwisie Facebook.com. Znajdziecie tu m.in. informacje dla mieszkańców, turystów o bieżących…",
-      "embed_allowed": false,
       "metadata_checked": "2026-12-18T02:49:56.000342+01:00"
     },
     {
@@ -312,7 +304,6 @@
       "url": "https://www.gdynia.pl/ue/projekty-europejskie,8068/projekty-europejskie,532805",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2019-01-08T11:24:00+01:00",
-      "embed_allowed": false,
       "metadata_checked": "2026-12-18T02:49:56.000342+01:00"
     },
     {
@@ -322,7 +313,6 @@
       "url": "https://www.gdynia.pl/dla-mediow/regulamin-korzystania-z-portalu-www-gdynia-pl,7571/regulamin-korzystania-z-portalu-www-gdynia-pl,515827",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2018-01-05T15:03:00+01:00",
-      "embed_allowed": false,
       "metadata_checked": "2026-12-18T02:49:56.000342+01:00"
     },
     {
@@ -332,7 +322,6 @@
       "url": "https://www.gdynia.pl/dla-mediow/polityka-prywatnosci-portalu-www-gdynia-pl,7572/polityka-prywatnosci,515824",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2018-01-05T14:53:00+01:00",
-      "embed_allowed": false,
       "metadata_checked": "2026-12-18T02:49:56.000342+01:00"
     },
     {
@@ -342,7 +331,6 @@
       "url": "https://www.gdynia.pl/dla-mediow/kamery,6546/kamery-nowe,502840",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2017-11-29T14:15:00+01:00",
-      "embed_allowed": false,
       "metadata_checked": "2026-12-18T02:49:56.000342+01:00"
     },
     {
@@ -352,7 +340,6 @@
       "url": "https://www.gdynia.pl/wykaz-miejscowych-planow-zagospodarowania-przestrzennego,7193/biuro-planowania-przestrzennego-miasta-gdynia,496359",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2017-10-03T11:00:00+02:00",
-      "embed_allowed": false,
       "metadata_checked": "2026-12-18T02:49:56.000342+01:00"
     },
     {
@@ -362,7 +349,6 @@
       "url": "https://www.gdynia.pl/dla-mediow/gdynskie-aplikacje,7254/aplikacje,496218",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2017-07-06T12:37:00+02:00",
-      "embed_allowed": false,
       "metadata_checked": "2026-12-18T02:49:56.000342+01:00"
     }
   ],
@@ -373,62 +359,63 @@
   },
   "initial": false,
   "morning": {
-    "at": "2026-12-17T08:49:58.774974+01:00",
+    "at": "2026-12-18T08:20:27.225176+01:00",
     "items": [
       {
-        "category": "city",
-        "source": "Miasto Gdynia",
-        "title": "Co nowego Za nami XXXIX sesja Rady Miasta Gdyni",
-        "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/za-nami-xxxix-sesja-rady-miasta-gdyni,600446",
-        "first_seen": "2026-12-16T22:26:09.742017+01:00",
-        "published": "2026-12-16T20:05:00+01:00",
-        "image": "https://www.gdynia.pl/cache/images/600x0/bf9f8960cda41c5628fb8b45f839e558.jpg",
-        "teaser": "XXXIX sesja Rady Miasta Gdyni odbyła się 16 grudnia. W porządku obrad znalazły się uchwały dotyczące m.in. wyrażenia zgody na…",
-        "metadata_checked": "2026-12-17T02:51:21.655396+01:00"
-      },
-      {
-        "category": "city",
-        "source": "Miasto Gdynia",
-        "title": "Co nowego Bieg Urodzinowy Gdyni. Zapisy wystartowały!",
-        "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/bieg-urodzinowy-gdyni-zapisy-wystartowaly,600434",
-        "first_seen": "2026-12-16T13:51:55.399715+01:00",
-        "published": "2026-12-16T12:30:00+01:00",
-        "image": "https://www.gdynia.pl/cache/images/600x0/5dde91a2a3e267116fec57bf3f15be6e.jpg",
-        "teaser": "Znamy już termin najbliższego dużego wydarzenia sportowego w Gdyni w 2027 roku. Bieg Urodzinowy Gdyni, organizowany z okazji 101. rocznicy…",
-        "metadata_checked": "2026-12-17T02:51:21.655396+01:00"
-      },
-      {
-        "category": "city",
-        "source": "Miasto Gdynia",
-        "title": "Co nowego Prawoskręt z ul. Swarzewskiej gotowy dwa tygodnie przed terminem",
-        "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/prawoskret-z-ul-swarzewskiej-gotowy-dwa-tygodnie-przed-terminem,600435",
-        "first_seen": "2026-12-16T13:51:55.399715+01:00",
-        "published": "2026-12-16T11:45:00+01:00",
-        "image": "https://www.gdynia.pl/cache/images/600x0/055a3d7a7ded439d34e9062b55c25c74.jpg",
-        "teaser": "Prace związane z budową prawoskrętu z ul. Swarzewskiej w ul. Morską dobiegają końca. W piątek, 18 grudnia o godz. 7:00…",
-        "metadata_checked": "2026-12-17T02:51:21.655396+01:00"
-      },
-      {
-        "category": "city",
-        "source": "Miasto Gdynia",
-        "title": "Co nowego Molo w Orłowie. Czas na wzmocnienie jego konstrukcji",
-        "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/zdm-oglosil-postepowanie-na-kompleksowy-remont-mola-w-orlowie,600426",
-        "first_seen": "2026-12-16T13:51:55.399715+01:00",
-        "published": "2026-12-16T10:30:00+01:00",
-        "image": "https://www.gdynia.pl/cache/images/600x0/9b8c389f5db086b4b12f1e247aa8a298.jpg",
-        "teaser": "To jedno z tych miejsc, które w Gdyni znają wszyscy. Drewniany pomost, widok na klif i Zatokę Gdańską oraz charakterystyczna…",
-        "metadata_checked": "2026-12-17T02:51:21.655396+01:00"
+        "category": "transport",
+        "source": "ZKM Gdynia",
+        "title": "Korekta rozkładów jazdy",
+        "url": "https://zkmgdynia.pl/komunikaty/korekta-rozkladow-jazdy-549",
+        "first_seen": "2026-12-17T23:52:47.259600+01:00",
+        "updated": "2026-12-17T22:37:00+01:00",
+        "teaser": "Z dniem 23 grudnia 2026 r. wprowadzone zostają skorygowane rozkłady jazdy linii 28, 710 i 740. Zmiany dotyczą jedynie pojedynczych…",
+        "embed_allowed": true,
+        "metadata_checked": "2026-12-18T08:20:27.225176+01:00"
       },
       {
         "category": "transport",
         "source": "ZKM Gdynia",
-        "title": "56. Rocznica Wydarzeń Grudniowych na Wybrzeżu. Zmiana tras linii. PRZYSPIESZENIE ODJAZDÓW Z PĘTLI \"STOCZNIA GDYNIA\"",
-        "url": "https://zkmgdynia.pl/komunikaty/56-rocznica-wydarzen-grudniowych-na-wybrzezu-zmiana-tras-linii-przyspieszenie-odjazdow-z-petli-stocznia-gdynia-550",
-        "first_seen": "2026-12-16T13:51:55.399715+01:00",
-        "updated": "2026-12-16T10:13:00+01:00",
-        "teaser": "W dniu 17 grudnia 2026 r. (czwartek), w związku z uroczystościami 56. Rocznicy Wydarzeń Grudniowych na Wybrzeżu, w godz. ok.…",
+        "title": "Funkcjonowanie komunikacji w okresie świąteczno-noworocznym",
+        "url": "https://zkmgdynia.pl/komunikaty/funkcjonowanie-komunikacji-w-okresie-swiateczno-noworocznym-553",
+        "first_seen": "2026-12-17T23:52:47.259600+01:00",
+        "updated": "2026-12-17T22:36:00+01:00",
+        "teaser": "Święta Bożego Narodzenia oraz okres świąteczno-noworoczny to szczególny czas. W dniach od 19 grudnia 2026 r. do 1 stycznia 2027…",
         "embed_allowed": true,
-        "metadata_checked": "2026-12-17T08:49:58.774974+01:00"
+        "metadata_checked": "2026-12-18T08:20:27.225176+01:00"
+      },
+      {
+        "category": "transport",
+        "source": "ZKM Gdynia",
+        "title": "Zakończenie sprzedaży biletów okresowych ZKM w Gdyni oraz biletów MZKZG w placówkach Poczty Polskiej S.A.",
+        "url": "https://zkmgdynia.pl/komunikaty/zakonczenie-sprzedazy-biletow-okresowych-zkm-w-gdyni-oraz-biletow-mzkzg-w-placowkach-poczty-polskiej-s-a-546",
+        "first_seen": "2026-12-17T23:52:47.259600+01:00",
+        "updated": "2026-12-17T22:35:00+01:00",
+        "teaser": "Komunikat w sprawie zakończenia sprzedaży biletów okresowych ZKM w Gdyni oraz biletów MZKZG w placówkach Poczty Polskiej S.A. Informujemy, że…",
+        "embed_allowed": true,
+        "metadata_checked": "2026-12-18T08:20:27.225176+01:00"
+      },
+      {
+        "category": "city",
+        "source": "Miasto Gdynia",
+        "title": "Co nowego 56 lat po czarnym czwartku. Wieczorne uroczystości w rocznicę grudniowej masakry",
+        "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/56-lat-po-czarnym-czwartku-wieczorne-uroczystosci-w-rocznice-grudniowej-masakry,600531",
+        "first_seen": "2026-12-17T23:52:47.259600+01:00",
+        "published": "2026-12-17T21:00:00+01:00",
+        "image": "https://www.gdynia.pl/cache/images/600x0/8f2704037f4d8979299e7a5e3837743e.jpg",
+        "teaser": "Wieczorem 17 grudnia Gdynia ponownie uczciła pamięć ofiar Grudnia '70. Po mszy świętej w intencji poległych, odprawionej w Kościele pw.…",
+        "embed_allowed": false,
+        "metadata_checked": "2026-12-18T08:20:27.225176+01:00"
+      },
+      {
+        "category": "city",
+        "source": "Miasto Gdynia",
+        "title": "Co nowego Projekt budżetu miasta będzie przedmiotem dalszych dyskusji",
+        "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/projekt-budzetu-miasta-bedzie-przedmiotem-dalszych-dyskusji,600530",
+        "first_seen": "2026-12-17T20:18:30.572781+01:00",
+        "published": "2026-12-17T17:00:00+01:00",
+        "image": "https://www.gdynia.pl/cache/images/600x0/4fb5574d11a3df9c3dcb0e3c02675493.jpg",
+        "teaser": "Rada Miasta Gdyni nie przyjęła projektu budżetu na 2027 rok. Oznacza to, że miasto rozpocznie nowy rok bez uchwały budżetowej.…",
+        "metadata_checked": "2026-12-18T02:49:56.000342+01:00"
       }
     ]
   }
