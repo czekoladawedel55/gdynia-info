@@ -1,6 +1,22 @@
 {
-  "checked_at": "2026-12-18T13:59:34+01:00",
+  "checked_at": "2026-12-18T20:05:02+01:00",
   "items": [
+    {
+      "category": "city",
+      "source": "Zarząd Dróg Miejskich w Gdyni",
+      "published": "2026-12-18T14:13:00+01:00",
+      "title": "21–22 grudnia: zwężenie ul. Hutniczej w kierunku Rumi",
+      "summary": "Od 8:00 w poniedziałek zaplanowano wymianę nawierzchni na około 120-metrowym odcinku przy stacji Shell. Jezdnia będzie zwężona do połowy. Zakończenie robót przewidziano na wtorek do 5:00.",
+      "url": "https://www.gdynia.pl/mieszkaniec/komunikaty-3%2C7205/ul-hutnicza-naprawa-nawierzchni%2C600548"
+    },
+    {
+      "category": "city",
+      "source": "Zarząd Dróg Miejskich w Gdyni",
+      "published": "2026-12-18T13:51:00+01:00",
+      "title": "21–22 grudnia: czasowa organizacja ruchu na ul. Puckiej",
+      "summary": "Od poniedziałku o 8:00 w rejonie budynku nr 17 będą prowadzone prace przy kanalizacji deszczowej. Ich zakończenie przewidziano na wtorek 22 grudnia.",
+      "url": "https://www.gdynia.pl/mieszkaniec/komunikaty-3%2C7205/ul-pucka-naprawa-kanalizacja-deszczowej%2C600547"
+    },
     {
       "category": "city",
       "source": "Miasto Gdynia",
