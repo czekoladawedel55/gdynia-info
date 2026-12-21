@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-21T22:59:38+01:00",
+  "checked_at": "2026-12-22T00:02:49+01:00",
   "items": [
     {
       "category": "gkm",
-      "source": "TransInfo",
-      "published": "2026-12-21T15:03:00+01:00",
-      "title": "GKM podpisała umowę z Solarisem na 20 elektrobusów",
-      "summary": "21 grudnia GKM zawarła pierwszy kontrakt na 20 nowych autobusów elektrycznych. Druga umowa na kolejne 20 pojazdów jest planowana na styczeń 2027 r. Dokładny skład pierwszej partii i harmonogram dostaw wymagają potwierdzenia.",
-      "url": "https://transinfo.pl/infobus/gdynia-uruchamia-autobusowy-feniks-2026-i-umowa-z-solarisem-na-20-elektrobusow-podpisana/"
+      "source": "Miasto Gdynia",
+      "published": "2026-12-21T13:00:00+01:00",
+      "title": "GKM podpisała umowę na 20 elektrobusów – planowany start jesienią 2027",
+      "summary": "Miasto potwierdziło kontrakt z 21 grudnia i plan skierowania nowych pojazdów na połączenia z Sopotem i Kosakowem od 1 października 2027 r. Oba projekty obejmują łącznie 4 autobusy 10,5 m, 19 autobusów 12 m i 17 przegubowych 18 m oraz 40 ładowarek. Drugi kontrakt planowany jest na styczeń.",
+      "url": "https://www.gdynia.pl/mieszkaniec/co-nowego%2C2774/podpisano-umowe-na-dostawe-pierwszych-20-elektrobusow%2C600567"
     },
     {
       "category": "city",
@@ -16,6 +16,14 @@
       "title": "Od 22 grudnia nowe zasady ruchu na Słowiczej, Modrzewiowej i Rumskiej",
       "summary": "Na trzech ulicach zacznie obowiązywać zakaz wjazdu pojazdów o rzeczywistej masie całkowitej powyżej 8 ton. Na Słowiczej między numerami 4 i 14 powstanie strefa zamieszkania, a na zwężeniu zmieni się oznakowanie pierwszeństwa.",
       "url": "https://www.zdiz.gdynia.pl/ul-slowicza-zmiany-w-organizacji-ruchu/"
+    },
+    {
+      "category": "city",
+      "source": "Kaszuby24",
+      "published": "2026-12-21",
+      "title": "Świąteczne zasady płatnego parkowania w Gdyni",
+      "summary": "Według portalu powołującego się na zarządcę dróg, 24 i 31 grudnia opłaty w śródmiejskiej strefie obowiązują od 8 do 14, a 25 i 26 grudnia oraz 1 i 6 stycznia parkowanie jest bezpłatne.",
+      "url": "https://www.kaszuby24.pl/parkowanie-gdynia-swieta-2026-wigilia-sylwester-bez-oplat/"
     },
     {
       "category": "city",
@@ -80,14 +88,6 @@
       "title": "Radni Gdyni odrzucili projekt budżetu na 2027 rok",
       "summary": "Na sesji 16 grudnia Rada Miasta nie przyjęła projektu budżetu na 2027 rok. Termin uchwalenia budżetu upływa z końcem stycznia.",
       "url": "https://radiogdansk.pl/wiadomosci/trojmiasto/2026/12/16/gdynia-bez-budzetu-na-2027-rok-radni-odrzucili-projekt/"
-    },
-    {
-      "category": "transport",
-      "source": "ZKM Gdynia",
-      "published": null,
-      "title": "18–19 grudnia: przeniesienie przystanku Dąbka – Zielona 01",
-      "summary": "Od około 19:00 w piątek do około 5:00 w sobotę przystanek w kierunku Oksywia Dolnego, Obłuża i Śródmieścia będzie przesunięty o około 60 metrów za skrzyżowanie z ul. Błękitną. Zmiana dotyczy linii 109, 128, 182, 197, 282, 770 i N10.",
-      "url": "https://zkmgdynia.pl/komunikaty/tymczasowa-zmiana-lokalizacji-przystanku-dabka-zielona-01-554"
     },
     {
       "category": "transport",
