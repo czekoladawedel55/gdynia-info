@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T18:02:26+01:00",
+  "checked_at": "2026-12-21T22:59:38+01:00",
   "items": [
     {
       "category": "gkm",
@@ -8,6 +8,14 @@
       "title": "GKM podpisała umowę z Solarisem na 20 elektrobusów",
       "summary": "21 grudnia GKM zawarła pierwszy kontrakt na 20 nowych autobusów elektrycznych. Druga umowa na kolejne 20 pojazdów jest planowana na styczeń 2027 r. Dokładny skład pierwszej partii i harmonogram dostaw wymagają potwierdzenia.",
       "url": "https://transinfo.pl/infobus/gdynia-uruchamia-autobusowy-feniks-2026-i-umowa-z-solarisem-na-20-elektrobusow-podpisana/"
+    },
+    {
+      "category": "city",
+      "source": "Zarząd Dróg Miejskich w Gdyni",
+      "published": "2026-12-21T14:08:00+01:00",
+      "title": "Od 22 grudnia nowe zasady ruchu na Słowiczej, Modrzewiowej i Rumskiej",
+      "summary": "Na trzech ulicach zacznie obowiązywać zakaz wjazdu pojazdów o rzeczywistej masie całkowitej powyżej 8 ton. Na Słowiczej między numerami 4 i 14 powstanie strefa zamieszkania, a na zwężeniu zmieni się oznakowanie pierwszeństwa.",
+      "url": "https://www.zdiz.gdynia.pl/ul-slowicza-zmiany-w-organizacji-ruchu/"
     },
     {
       "category": "city",
@@ -80,14 +88,6 @@
       "title": "18–19 grudnia: przeniesienie przystanku Dąbka – Zielona 01",
       "summary": "Od około 19:00 w piątek do około 5:00 w sobotę przystanek w kierunku Oksywia Dolnego, Obłuża i Śródmieścia będzie przesunięty o około 60 metrów za skrzyżowanie z ul. Błękitną. Zmiana dotyczy linii 109, 128, 182, 197, 282, 770 i N10.",
       "url": "https://zkmgdynia.pl/komunikaty/tymczasowa-zmiana-lokalizacji-przystanku-dabka-zielona-01-554"
-    },
-    {
-      "category": "city",
-      "source": "Zarząd Dróg Miejskich w Gdyni",
-      "published": "2026-12-15T14:22:00+01:00",
-      "title": "18–19 grudnia: ruch wahadłowy na ul. Zielonej",
-      "summary": "Od 19:00 w piątek do 6:00 w sobotę zaplanowano remont około 60 metrów jezdni od ul. Błękitnej w stronę ul. Dąbka. Ruch będzie sterowany ręcznie, a sygnalizacja świetlna wyłączona. Pogoda może wpłynąć na termin zakończenia robót.",
-      "url": "https://www.zdiz.gdynia.pl/ul-zielona-naprawa-nawierzchni/"
     },
     {
       "category": "transport",
