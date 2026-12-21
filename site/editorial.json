@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-18T23:58:18+01:00",
+  "checked_at": "2026-12-21T18:02:26+01:00",
   "items": [
     {
       "category": "gkm",
-      "source": "24 Gdynia",
-      "published": "2026-12-18",
-      "title": "21 grudnia planowane podpisanie umowy na 20 elektrobusów Solaris",
-      "summary": "GKM i Solaris mają zawrzeć pierwszą umowę 21 grudnia o 9:30. Kolejny kontrakt na 20 pojazdów zapowiedziano na styczeń. Przewidziano również ładowarki w zajezdniach przy Platynowej i Chwaszczyńskiej. Umowy nie zostały jeszcze podpisane.",
-      "url": "https://24gdynia.pl/artykul/90519-gdynia-kupi-20-elektrobusow-umowa-zostanie-podpisana-21-grudnia"
+      "source": "TransInfo",
+      "published": "2026-12-21T15:03:00+01:00",
+      "title": "GKM podpisała umowę z Solarisem na 20 elektrobusów",
+      "summary": "21 grudnia GKM zawarła pierwszy kontrakt na 20 nowych autobusów elektrycznych. Druga umowa na kolejne 20 pojazdów jest planowana na styczeń 2027 r. Dokładny skład pierwszej partii i harmonogram dostaw wymagają potwierdzenia.",
+      "url": "https://transinfo.pl/infobus/gdynia-uruchamia-autobusowy-feniks-2026-i-umowa-z-solarisem-na-20-elektrobusow-podpisana/"
     },
     {
       "category": "city",
@@ -26,12 +26,12 @@
       "url": "https://www.gdynia.pl/mieszkaniec/komunikaty-3%2C7205/ul-pucka-naprawa-kanalizacja-deszczowej%2C600547"
     },
     {
-      "category": "city",
-      "source": "Miasto Gdynia",
-      "published": "2026-12-18",
-      "title": "Świąteczny weekend w Gdyni: jarmark i wydarzenia rodzinne",
-      "summary": "W opublikowanym 18 grudnia przeglądzie miasto zapowiada wydarzenia na 18–20 grudnia. Jarmark na Placu Wolnej Ukrainy będzie czynny w piątek od 14:00 do 20:00, a w sobotę i niedzielę od 12:00 do 20:00. W sobotę o 10:00 odbędą się bezpłatne warsztaty w Miejskich Halach Targowych, a od 15:00 do 17:30 spotkanie świąteczne w SP 39 na Obłużu.",
-      "url": "https://www.gdynia.pl/mieszkaniec/co-nowego%2C2774/jak-spedzic-weekend-wgdyni%2C600495"
+      "category": "transport",
+      "source": "ZKM Gdynia",
+      "published": null,
+      "title": "Świąteczne rozkłady autobusów i trolejbusów",
+      "summary": "Według komunikatu zaktualizowanego 17 grudnia, 21 i 22 grudnia obowiązują rozkłady szkolne, a 23 grudnia rozkłady dni powszednich wolnych od nauki szkolnej. Zmienione zasady obowiązują do 1 stycznia 2027 r.",
+      "url": "https://zkmgdynia.pl/komunikaty/funkcjonowanie-komunikacji-w-okresie-swiateczno-noworocznym-553"
     },
     {
       "category": "gkm",
