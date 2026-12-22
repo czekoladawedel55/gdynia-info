@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T00:02:49+01:00",
+  "checked_at": "2026-12-22T04:57:51+01:00",
   "items": [
     {
       "category": "gkm",
@@ -8,6 +8,14 @@
       "title": "GKM podpisała umowę na 20 elektrobusów – planowany start jesienią 2027",
       "summary": "Miasto potwierdziło kontrakt z 21 grudnia i plan skierowania nowych pojazdów na połączenia z Sopotem i Kosakowem od 1 października 2027 r. Oba projekty obejmują łącznie 4 autobusy 10,5 m, 19 autobusów 12 m i 17 przegubowych 18 m oraz 40 ładowarek. Drugi kontrakt planowany jest na styczeń.",
       "url": "https://www.gdynia.pl/mieszkaniec/co-nowego%2C2774/podpisano-umowe-na-dostawe-pierwszych-20-elektrobusow%2C600567"
+    },
+    {
+      "category": "city",
+      "source": "GDDKiA Gdańsk",
+      "published": "2026-12-21",
+      "title": "Droga Czerwona: otwarto oferty na dokumentację kolejnych odcinków",
+      "summary": "GDDKiA poinformowała 21 grudnia o ofertach na dokumentację dwóch odcinków o łącznej długości 3,5 km. Najniższą cenę, około 5,22 mln zł, zaproponowały Mosty Katowice. Trwa ocena ofert; podpisanie umowy planowane jest na I kwartał 2027 r. Nie oznacza to rozpoczęcia budowy.",
+      "url": "https://www.gov.pl/web/gddkia-gdansk/kto-przygotuje-dokumentacje-dla-kolejnych-dwoch-odcinkow-drogi-czerwonej"
     },
     {
       "category": "city",
@@ -88,14 +96,6 @@
       "title": "Radni Gdyni odrzucili projekt budżetu na 2027 rok",
       "summary": "Na sesji 16 grudnia Rada Miasta nie przyjęła projektu budżetu na 2027 rok. Termin uchwalenia budżetu upływa z końcem stycznia.",
       "url": "https://radiogdansk.pl/wiadomosci/trojmiasto/2026/12/16/gdynia-bez-budzetu-na-2027-rok-radni-odrzucili-projekt/"
-    },
-    {
-      "category": "transport",
-      "source": "ZKM Gdynia",
-      "published": null,
-      "title": "Autobus 102 wróci na stałą trasę 18 grudnia",
-      "summary": "W komunikacie zaktualizowanym 14 grudnia 2026 o 08:41 ZKM potwierdził, że od pierwszego kursu 18 grudnia linia 102 wróci na stałą trasę w kierunku Chyloni Dworca PKP. Powrócą również stałe rozkłady i obsługa zawieszonych przystanków.",
-      "url": "https://zkmgdynia.pl/komunikaty/przywrocenie-stalej-trasy-linii-552"
     }
   ]
 }
