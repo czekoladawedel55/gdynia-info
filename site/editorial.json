@@ -1,6 +1,22 @@
 {
-  "checked_at": "2026-12-23T12:04:46+01:00",
+  "checked_at": "2026-12-23T15:02:41+01:00",
   "items": [
+    {
+      "category": "transport",
+      "source": "Trojmiasto.pl – wypowiedź dyrektora ZKM",
+      "published": "2026-12-23T12:10:00+01:00",
+      "title": "ZKM zapowiada linię 247 przez obwodnicę Witomina",
+      "summary": "Dyrektor ZKM zapowiedział wstępnie uruchomienie 1 lutego 2027 r. linii 247 między Wiczlinem Działkami a Dworcem Głównym. Autobusy mają korzystać z nowej obwodnicy. Termin jest planowany, a nie ostatecznie zatwierdzony.",
+      "url": "https://www.trojmiasto.pl/wiadomosci/Obwodnica-Witomina-otwarta-Od-lutego-nowa-linia-autobusowa-n230928.html"
+    },
+    {
+      "category": "city",
+      "source": "Miasto Gdynia",
+      "published": "2026-12-22",
+      "title": "Dofinansowanie rewitalizacji Oksywia i Witomina",
+      "summary": "22 grudnia podpisano umowy na dwa projekty o wartości ponad 51,5 mln zł, z blisko 36 mln zł dofinansowania unijnego. Plany obejmują m.in. bezpieczną ulicę szkolną na Uczniowskiej, kanalizację i nowe wejście do Parku Leśnego.",
+      "url": "https://www.gdynia.pl/mieszkaniec/co-nowego%2C2774/blisko-36-mln-zl-z-funduszy-europejskich-na-rewitalizacje-oksywia-i-witomina%2C600589"
+    },
     {
       "category": "city",
       "source": "GospodarkaMorska.pl",
@@ -80,22 +96,6 @@
       "title": "Gdynia wśród beneficjentów dotacji na autobusy zeroemisyjne",
       "summary": "17 grudnia ministerstwo ogłosiło wyniki naboru FEnIKS: wybrano 19 projektów, w tym gdyński. Radio Gdańsk podało tego dnia, że inwestycja w Gdyni obejmuje 40 autobusów elektrycznych Solaris i infrastrukturę ładowania, z dofinansowaniem ponad 123 mln zł. Nie jest to informacja o rozpoczęciu dostaw.",
       "url": "https://funduszeeuropejskie.gov.pl/aktualnosci/19-projektow-wylonionych-do-dotacji-na-autobusy-zeroemisyjne/"
-    },
-    {
-      "category": "gkm",
-      "source": "TransInfo",
-      "published": "2026-12-16T08:04:00+01:00",
-      "title": "Gryf wybrany do obsługi siedmiu linii GKM w 2027 roku",
-      "summary": "Według branżowego portalu GKM 14 grudnia wybrała oferty PA Gryf w dwóch pakietach obejmujących siedem linii. Zamówienie dotyczy okresu od 1 stycznia do 30 września 2027 r., a wartość ofert wynosi łącznie około 9,52 mln zł brutto. Wybór ofert nie jest równoznaczny z podpisaniem umowy.",
-      "url": "https://transinfo.pl/infobus/gdynska-komunikacja-miejska-wybiera-operatora-na-dwa-pakiety-7-linii-za-952-mln-zl/"
-    },
-    {
-      "category": "city",
-      "source": "Miasto Gdynia",
-      "published": "2026-12-16T11:45:00+01:00",
-      "title": "18 grudnia otwarcie prawoskrętu ze Swarzewskiej w Morską",
-      "summary": "Od godz. 7:00 w piątek ma obowiązywać stała organizacja ruchu. Powstał dodatkowy pas do skrętu w prawo, a także przebudowano chodniki i sygnalizację. Roboty kończą się dwa tygodnie przed terminem; ich koszt wynosi około 988 tys. zł. Informację miasta z 16 grudnia potwierdził 17 grudnia portal Kaszuby24.",
-      "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/prawoskret-z-ul-swarzewskiej-gotowy-dwa-tygodnie-przed-terminem,600435"
     }
   ]
 }
