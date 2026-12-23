@@ -1,6 +1,22 @@
 {
-  "checked_at": "2026-12-22T20:03:32+01:00",
+  "checked_at": "2026-12-23T10:03:40+01:00",
   "items": [
+    {
+      "category": "gkm",
+      "source": "Solaris Bus & Coach",
+      "published": "2026-12-22",
+      "title": "Solaris ujawnia wyposażenie i podział zamówienia GKM",
+      "summary": "Producent potwierdził 4 elektrobusy 10,5 m, 9 dwunastometrowych i 7 przegubowych. Pojazdy otrzymają pompy ciepła, USB i defibrylatory. Solaris wskazuje dostawy pod koniec 2027 r.; wcześniejszy komunikat miasta zakładał rozpoczęcie obsługi od października 2027 r. Terminy wymagają doprecyzowania.",
+      "url": "https://www.solarisbus.pl/pl/biuro-prasowe-solaris-bus-coach-sp-z-o-o/solaris-dostarczy-20-autobusow-elektrycznych-do-gdyni-2513"
+    },
+    {
+      "category": "city",
+      "source": "Miasto Gdynia",
+      "published": "2026-12-22T13:30:00+01:00",
+      "title": "Podpisano umowę na budowę ulicy Fredry",
+      "summary": "22 grudnia miasto zawarło umowę z MTM na przebudowę około 129 metrów ulicy na Kamiennej Górze. Powstaną nowa nawierzchnia, chodnik i miejsca postojowe. Wartość prac to około 1,03 mln zł, a termin realizacji wynosi 30 tygodni.",
+      "url": "https://www.gdynia.pl/mieszkaniec/co-nowego%2C2774/umowa-na-budowa-ul-fredry-podpisana%2C600592"
+    },
     {
       "category": "city",
       "source": "BałtykTeraz / Urząd Miasta Gdyni",
@@ -80,22 +96,6 @@
       "title": "18 grudnia otwarcie prawoskrętu ze Swarzewskiej w Morską",
       "summary": "Od godz. 7:00 w piątek ma obowiązywać stała organizacja ruchu. Powstał dodatkowy pas do skrętu w prawo, a także przebudowano chodniki i sygnalizację. Roboty kończą się dwa tygodnie przed terminem; ich koszt wynosi około 988 tys. zł. Informację miasta z 16 grudnia potwierdził 17 grudnia portal Kaszuby24.",
       "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/prawoskret-z-ul-swarzewskiej-gotowy-dwa-tygodnie-przed-terminem,600435"
-    },
-    {
-      "category": "transport",
-      "source": "Liczy się Gdynia",
-      "published": "2026-12-16T20:43:00+01:00",
-      "title": "Rada Miasta przyjęła zmianę uchwały dotyczącej ZKM",
-      "summary": "Według relacji opublikowanej 16 grudnia o 20:43, powołującej się na Urząd Miasta, radni przyjęli zmianę uchwały dotyczącej przekształcenia ZKM z zakładu budżetowego w jednostkę budżetową. Nie oznacza to automatycznie zmian rozkładów jazdy.",
-      "url": "https://liczysiegdynia.pl/wiadomosci/radni-gdyni-nie-uchwalili-budzetu-miasta-na-2027-rok"
-    },
-    {
-      "category": "city",
-      "source": "Radio Gdańsk",
-      "published": "2026-12-16T17:04:00+01:00",
-      "title": "Radni Gdyni odrzucili projekt budżetu na 2027 rok",
-      "summary": "Na sesji 16 grudnia Rada Miasta nie przyjęła projektu budżetu na 2027 rok. Termin uchwalenia budżetu upływa z końcem stycznia.",
-      "url": "https://radiogdansk.pl/wiadomosci/trojmiasto/2026/12/16/gdynia-bez-budzetu-na-2027-rok-radni-odrzucili-projekt/"
     }
   ]
 }
