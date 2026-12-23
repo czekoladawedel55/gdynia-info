@@ -1,16 +1,27 @@
 {
-  "checked_at": "2026-12-23T10:04:18.262229+01:00",
+  "checked_at": "2026-12-23T12:05:27.002764+01:00",
   "items": [
+    {
+      "category": "city",
+      "source": "Miasto Gdynia",
+      "title": "Co nowego Nowe miejsce do ćwiczeń przy ulicy Jana z Kolna",
+      "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/nowe-miejsce-do-cwiczen-przy-ulicy-jana-z-kolna,600606",
+      "first_seen": "2026-12-23T12:05:27.002764+01:00",
+      "embed_allowed": false,
+      "teaser": "Przy Szkole Podstawowej nr 21 przy ul. Jana z Kolna powstał Plac Sportów Miejskich. Inwestycja, zrealizowana w ramach Budżetu Obywatelskiego,…",
+      "published": "2026-12-23T12:00:00+01:00",
+      "image": "https://www.gdynia.pl/cache/images/600x0/4435a76bf0b55b4166553cb8f77530cd.jpg",
+      "metadata_checked": "2026-12-23T12:05:27.002764+01:00"
+    },
     {
       "category": "city",
       "source": "Miasto Gdynia",
       "title": "Co nowego Świąteczne życzenia dla Gdynian i Gdynianek",
       "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/swiateczne-zyczenia-dla-gdynian-i-gdynianek,600568",
       "first_seen": "2026-12-23T10:04:18.262229+01:00",
-      "embed_allowed": false,
-      "teaser": "Prezydent Gdyni Aleksandra Kosiorek razem z wiceprezydentami: Tomaszem Augustyniakiem, Rafałem Geremkiem i Iwoną Tanewską oraz Andrzejem Ryńskim, dyrektorem zarządzającym ds.…",
       "published": "2026-12-23T09:00:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/93f4e2732a2dec353786670ecec809f6.jpg",
+      "teaser": "Prezydent Gdyni Aleksandra Kosiorek razem z wiceprezydentami: Tomaszem Augustyniakiem, Rafałem Geremkiem i Iwoną Tanewską oraz Andrzejem Ryńskim, dyrektorem zarządzającym ds.…",
       "metadata_checked": "2026-12-23T10:04:18.262229+01:00"
     },
     {
@@ -22,7 +33,8 @@
       "published": "2026-12-22T16:30:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/6a431c21213a60e28b2debcd5a9c20d4.JPG",
       "teaser": "We wtorek, 22 grudnia do Centrum Aktywności Seniora licznie przybyli wolontariusze i seniorzy. Co roku spotykają się w tym miejscu,…",
-      "metadata_checked": "2026-12-23T08:28:28.279901+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-23T12:05:27.002764+01:00"
     },
     {
       "category": "city",
@@ -33,7 +45,8 @@
       "published": "2026-12-22T15:00:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/6fc6c68aa829138a67be2bf5f2dbe99d.jpg",
       "teaser": "Bezpieczna ulica szkolna na Uczniowskiej, kanalizacja na Kępie Oksywskiej, nowe wejście do Parku Leśnego, remonty budynków mieszkalnych, wsparcie dla wspólnot…",
-      "metadata_checked": "2026-12-23T08:28:28.279901+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-23T12:05:27.002764+01:00"
     },
     {
       "category": "city",
@@ -44,7 +57,8 @@
       "published": "2026-12-22T14:30:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/ad012b8bf572250c249298051c13642d.jpg",
       "teaser": "Kort tenisowy, boisko do siatkówki plażowej, scena plenerowa i strefa aktywności dla seniorów – trzeci etap budowy Witosfery na Witominie…",
-      "metadata_checked": "2026-12-23T08:28:28.279901+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-23T12:05:27.002764+01:00"
     },
     {
       "category": "city",
@@ -55,18 +69,8 @@
       "published": "2026-12-22T13:30:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/273c410ab9ff7ded8cf02e25e6c9c5af.jpg",
       "teaser": "Gdynia podpisała dziś umowę z wykonawcą budowy ulicy A. Fredry. Na przeprowadzenie prac wykonawca ma 30 tygodni. W ramach robót…",
-      "metadata_checked": "2026-12-23T08:28:28.279901+01:00"
-    },
-    {
-      "category": "city",
-      "source": "Miasto Gdynia",
-      "title": "Co nowego Szkoła życia z Gdyńską Akademią Parkour na Oksywiu",
-      "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/szkola-zycia-z-gdynska-akademia-parkour-na-oksywiu,600574",
-      "first_seen": "2026-12-22T16:59:23.794537+01:00",
-      "published": "2026-12-22T10:00:00+01:00",
-      "image": "https://www.gdynia.pl/cache/images/600x0/4eb02b3d85b5fde345d5fe5f18f5295b.jpg",
-      "teaser": "Dla jednych to sposób na aktywne spędzanie czasu, dla innych początek wieloletniej pasji, która może zaprowadzić nawet na drugi koniec…",
-      "metadata_checked": "2026-12-23T08:28:28.279901+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-23T12:05:27.002764+01:00"
     },
     {
       "category": "city",
@@ -77,7 +81,8 @@
       "published": "2026-12-21T15:43:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/c1a72fdcb3fe8626475690e479ea1994.jpg",
       "teaser": "Od 22 grudnia na ul. Słowiczej oraz ulicach Modrzewiowej i Rumskiej zostaną wprowadzone zmiany w stałej organizacji ruchu.",
-      "metadata_checked": "2026-12-23T08:28:28.279901+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-23T12:05:27.002764+01:00"
     },
     {
       "category": "transport",
@@ -121,7 +126,8 @@
       "published": "2026-12-17T12:42:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/77f0472c49697d551a42cbbb60198fd6.jpg",
       "teaser": "W okresie świąteczno-noworocznym Centrum Obsługi Mieszkańca i biura Strefy Płatnego Parkowania będą funkcjonować w zmienionych godzinach.",
-      "metadata_checked": "2026-12-23T08:28:28.279901+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-23T12:05:27.002764+01:00"
     },
     {
       "category": "city",
@@ -132,7 +138,8 @@
       "published": "2026-12-16T09:45:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/9c5d737d1a72b49c7b5e0d726c658bb5.jpg",
       "teaser": "Święta Bożego Narodzenia oraz okres świąteczno-noworoczny to szczególny czas. Z racji wielu dni wolnych od pracy, komunikacja miejska od 19…",
-      "metadata_checked": "2026-12-23T08:28:28.279901+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-23T12:05:27.002764+01:00"
     },
     {
       "category": "transport",
@@ -188,7 +195,8 @@
       "published": "2026-12-07T14:01:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/f76e544b3f28cfb7579f2716f1d7bf90.jpg",
       "teaser": "Zarząd Dróg Miejskich w Gdyni informuje, że w czwartek, 31 grudnia 2026 r. kasy w Biurze Obsługi Klienta Strefy Płatnego…",
-      "metadata_checked": "2026-12-23T08:28:28.279901+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-23T12:05:27.002764+01:00"
     },
     {
       "category": "transport",
@@ -254,7 +262,8 @@
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2025-07-30T11:35:00+02:00",
       "teaser": "Regulamin strony internetowej „Urząd Miasta Gdyni” w serwisie Facebook.com",
-      "metadata_checked": "2026-12-23T08:28:28.279901+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-23T12:05:27.002764+01:00"
     },
     {
       "category": "city",
@@ -263,7 +272,8 @@
       "url": "https://www.gdynia.pl/dla-mediow/serwis-foto,4123/serwis-foto,576871",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2023-10-05T15:03:00+02:00",
-      "metadata_checked": "2026-12-23T08:28:28.279901+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-23T12:05:27.002764+01:00"
     },
     {
       "category": "city",
@@ -272,7 +282,8 @@
       "url": "https://www.gdynia.pl/mieszkaniec/aktualnosci-14,7189/biuro-planowania-przestrzennego-miasta-gdyni,496354",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2021-08-19T08:00:00+02:00",
-      "metadata_checked": "2026-12-23T08:28:28.279901+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-23T12:05:27.002764+01:00"
     },
     {
       "category": "city",
@@ -282,7 +293,8 @@
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2021-07-13T12:00:00+02:00",
       "teaser": "Profil „Gdynia” jest oficjalnym kanałem Urzędu Miasta Gdyni w serwisie Facebook.com. Znajdziecie tu m.in. informacje dla mieszkańców, turystów o bieżących…",
-      "metadata_checked": "2026-12-23T08:28:28.279901+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-23T12:05:27.002764+01:00"
     },
     {
       "category": "city",
@@ -291,7 +303,8 @@
       "url": "https://www.gdynia.pl/ue/projekty-europejskie,8068/projekty-europejskie,532805",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2019-01-08T11:24:00+01:00",
-      "metadata_checked": "2026-12-23T08:28:28.279901+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-23T12:05:27.002764+01:00"
     },
     {
       "category": "city",
@@ -300,7 +313,8 @@
       "url": "https://www.gdynia.pl/dla-mediow/regulamin-korzystania-z-portalu-www-gdynia-pl,7571/regulamin-korzystania-z-portalu-www-gdynia-pl,515827",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2018-01-05T15:03:00+01:00",
-      "metadata_checked": "2026-12-23T08:28:28.279901+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-23T12:05:27.002764+01:00"
     },
     {
       "category": "city",
@@ -309,7 +323,8 @@
       "url": "https://www.gdynia.pl/dla-mediow/polityka-prywatnosci-portalu-www-gdynia-pl,7572/polityka-prywatnosci,515824",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2018-01-05T14:53:00+01:00",
-      "metadata_checked": "2026-12-23T08:28:28.279901+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-23T12:05:27.002764+01:00"
     },
     {
       "category": "city",
@@ -318,7 +333,8 @@
       "url": "https://www.gdynia.pl/dla-mediow/kamery,6546/kamery-nowe,502840",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2017-11-29T14:15:00+01:00",
-      "metadata_checked": "2026-12-23T08:28:28.279901+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-23T12:05:27.002764+01:00"
     },
     {
       "category": "city",
@@ -327,7 +343,8 @@
       "url": "https://www.gdynia.pl/wykaz-miejscowych-planow-zagospodarowania-przestrzennego,7193/biuro-planowania-przestrzennego-miasta-gdynia,496359",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2017-10-03T11:00:00+02:00",
-      "metadata_checked": "2026-12-23T08:28:28.279901+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-23T12:05:27.002764+01:00"
     },
     {
       "category": "city",
@@ -336,7 +353,8 @@
       "url": "https://www.gdynia.pl/dla-mediow/gdynskie-aplikacje,7254/aplikacje,496218",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2017-07-06T12:37:00+02:00",
-      "metadata_checked": "2026-12-23T08:28:28.279901+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-23T12:05:27.002764+01:00"
     }
   ],
   "sources": {
