@@ -1,6 +1,14 @@
 {
-  "checked_at": "2026-12-23T10:03:40+01:00",
+  "checked_at": "2026-12-23T12:04:46+01:00",
   "items": [
+    {
+      "category": "city",
+      "source": "GospodarkaMorska.pl",
+      "published": "2026-12-23T11:04:00+01:00",
+      "title": "Obwodnica Witomina otwarta dla kierowców",
+      "summary": "23 grudnia udostępniono nową trasę między ulicami Chwarznieńską i Kielecką. Droga ma 2585 m długości, buspas w każdym kierunku oraz ciąg pieszo-rowerowy. Koszt inwestycji przekroczył 81,7 mln zł. Otwarcie nie oznacza automatycznie zmiany tras autobusów.",
+      "url": "https://www.gospodarkamorska.pl/obwodnica-witomina-otwarta-nowa-droga-usprawni-komunikacje-w-gdyni-97487"
+    },
     {
       "category": "gkm",
       "source": "Solaris Bus & Coach",
@@ -16,14 +24,6 @@
       "title": "Podpisano umowę na budowę ulicy Fredry",
       "summary": "22 grudnia miasto zawarło umowę z MTM na przebudowę około 129 metrów ulicy na Kamiennej Górze. Powstaną nowa nawierzchnia, chodnik i miejsca postojowe. Wartość prac to około 1,03 mln zł, a termin realizacji wynosi 30 tygodni.",
       "url": "https://www.gdynia.pl/mieszkaniec/co-nowego%2C2774/umowa-na-budowa-ul-fredry-podpisana%2C600592"
-    },
-    {
-      "category": "city",
-      "source": "BałtykTeraz / Urząd Miasta Gdyni",
-      "published": "2026-12-22T16:21:00+01:00",
-      "title": "23 grudnia oficjalne otwarcie obwodnicy Witomina",
-      "summary": "Według zapowiedzi miasta uroczystość rozpocznie się 23 grudnia o 10:00 przy kładce w ciągu ul. Sosnowej. W programie przewidziano przejazd nową trasą. Termin potwierdziły również lokalne media.",
-      "url": "https://baltykteraz.pl/obwodnica-witomina-w-gdyni-zostanie-otwarta-23-grudnia-o-godz-10-00/"
     },
     {
       "category": "transport",
