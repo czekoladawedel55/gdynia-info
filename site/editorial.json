@@ -1,6 +1,14 @@
 {
-  "checked_at": "2026-12-23T15:02:41+01:00",
+  "checked_at": "2026-12-24T00:02:41+01:00",
   "items": [
+    {
+      "category": "city",
+      "source": "Miasto Gdynia",
+      "published": "2026-12-23T14:30:00+01:00",
+      "title": "Miejska wigilia dla samotnych i potrzebujących 24 grudnia",
+      "summary": "W czwartek 24 grudnia o 14:00 odbędzie się wspólna wieczerza w Zespole Sportowych Szkół Ogólnokształcących przy ul. Władysława IV 54. Miasto zaprasza osoby samotne i potrzebujące.",
+      "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/tradycyjna-miejska-wigilia-dla-samotnych-i-potrzebujacych,600309"
+    },
     {
       "category": "transport",
       "source": "Trojmiasto.pl – wypowiedź dyrektora ZKM",
@@ -88,14 +96,6 @@
       "title": "Świąteczne rozkłady autobusów i trolejbusów",
       "summary": "Według komunikatu zaktualizowanego 17 grudnia, 21 i 22 grudnia obowiązują rozkłady szkolne, a 23 grudnia rozkłady dni powszednich wolnych od nauki szkolnej. Zmienione zasady obowiązują do 1 stycznia 2027 r.",
       "url": "https://zkmgdynia.pl/komunikaty/funkcjonowanie-komunikacji-w-okresie-swiateczno-noworocznym-553"
-    },
-    {
-      "category": "gkm",
-      "source": "Fundusze Europejskie",
-      "published": "2026-12-17",
-      "title": "Gdynia wśród beneficjentów dotacji na autobusy zeroemisyjne",
-      "summary": "17 grudnia ministerstwo ogłosiło wyniki naboru FEnIKS: wybrano 19 projektów, w tym gdyński. Radio Gdańsk podało tego dnia, że inwestycja w Gdyni obejmuje 40 autobusów elektrycznych Solaris i infrastrukturę ładowania, z dofinansowaniem ponad 123 mln zł. Nie jest to informacja o rozpoczęciu dostaw.",
-      "url": "https://funduszeeuropejskie.gov.pl/aktualnosci/19-projektow-wylonionych-do-dotacji-na-autobusy-zeroemisyjne/"
     }
   ]
 }
