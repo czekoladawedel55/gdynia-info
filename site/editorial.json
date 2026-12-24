@@ -1,6 +1,14 @@
 {
-  "checked_at": "2026-12-24T00:02:41+01:00",
+  "checked_at": "2026-12-24T04:03:37+01:00",
   "items": [
+    {
+      "category": "city",
+      "source": "Zarząd Dróg Miejskich w Gdyni / Miasto Gdynia",
+      "published": "2026-12-23T13:41:00+01:00",
+      "title": "Zwężenie ulicy Płk. Dąbka po awarii wodociągowej",
+      "summary": "23 grudnia wprowadzono zwężenie jezdni na wysokości budynku nr 232 w związku z awarią PEWIK. Według komunikatu ograniczenie obowiązuje do usunięcia awarii; nie podano terminu zakończenia.",
+      "url": "https://www.gdynia.pl/mieszkaniec/komunikaty-3%2C7205/ul-plk-dabka-zwezenie-jezdni-w-zwiazku-z-awaria%2C600613"
+    },
     {
       "category": "city",
       "source": "Miasto Gdynia",
@@ -50,14 +58,6 @@
       "url": "https://www.gdynia.pl/mieszkaniec/co-nowego%2C2774/umowa-na-budowa-ul-fredry-podpisana%2C600592"
     },
     {
-      "category": "transport",
-      "source": "MZKZG / ZKM Gdynia",
-      "published": "2026-12-21T14:16:00+01:00",
-      "title": "Od 23 grudnia korekty kursów linii 28, 710 i 740",
-      "summary": "Zmiany dotyczą pojedynczych kursów dojazdowych do zajezdni lub z niej. Na linii 28 znika kurs o 13:13 z Morskiej–Estakady do Pustek Cisowskich, na 710 zmieniają się wieczorne odjazdy, a na 740 kurs ze szpitala w Redłowie zostaje przesunięty z 18:35 na 18:30.",
-      "url": "https://mzkzg.org/komunikaty/korekta-rozkladow-jazdy-linii-zkm-w-gdyni-684"
-    },
-    {
       "category": "gkm",
       "source": "Miasto Gdynia",
       "published": "2026-12-21T13:00:00+01:00",
@@ -94,7 +94,7 @@
       "source": "ZKM Gdynia",
       "published": null,
       "title": "Świąteczne rozkłady autobusów i trolejbusów",
-      "summary": "Według komunikatu zaktualizowanego 17 grudnia, 21 i 22 grudnia obowiązują rozkłady szkolne, a 23 grudnia rozkłady dni powszednich wolnych od nauki szkolnej. Zmienione zasady obowiązują do 1 stycznia 2027 r.",
+      "summary": "24–27 grudnia obowiązują rozkłady niedzielne. W nocy 24/25 grudnia uruchomione zostaną N73 i N86 oraz zmienione rozkłady 146 i N65. Od 28 do 31 grudnia obowiązują rozkłady feryjne, a 1 stycznia świąteczne.",
       "url": "https://zkmgdynia.pl/komunikaty/funkcjonowanie-komunikacji-w-okresie-swiateczno-noworocznym-553"
     }
   ]
