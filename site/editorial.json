@@ -1,6 +1,14 @@
 {
-  "checked_at": "2026-12-24T06:55:55+01:00",
+  "checked_at": "2026-12-24T11:02:18+01:00",
   "items": [
+    {
+      "category": "city",
+      "source": "Gdyńskie Centrum Sportu",
+      "published": "2026-12-23",
+      "title": "Nowy plac sportowy przy Szkole Podstawowej nr 21",
+      "summary": "GCS poinformowało o realizacji placu sportowego przy ul. Jana z Kolna. Inwestycja z Budżetu Obywatelskiego kosztowała 542,4 tys. zł i obejmuje około 600 m². Obiekt ma służyć bezpłatnie uczniom i mieszkańcom.",
+      "url": "https://gdyniasport.pl/pl/aktualnosci/nowe-miejsce-do-cwiczen-przy-jana-z-kolna"
+    },
     {
       "category": "city",
       "source": "Zarząd Dróg Miejskich w Gdyni / Miasto Gdynia",
@@ -80,14 +88,6 @@
       "title": "Od 22 grudnia nowe zasady ruchu na Słowiczej, Modrzewiowej i Rumskiej",
       "summary": "Na trzech ulicach zacznie obowiązywać zakaz wjazdu pojazdów o rzeczywistej masie całkowitej powyżej 8 ton. Na Słowiczej między numerami 4 i 14 powstanie strefa zamieszkania, a na zwężeniu zmieni się oznakowanie pierwszeństwa.",
       "url": "https://www.zdiz.gdynia.pl/ul-slowicza-zmiany-w-organizacji-ruchu/"
-    },
-    {
-      "category": "city",
-      "source": "Kaszuby24",
-      "published": "2026-12-21",
-      "title": "Świąteczne zasady płatnego parkowania w Gdyni",
-      "summary": "Według portalu powołującego się na zarządcę dróg, 24 i 31 grudnia opłaty w śródmiejskiej strefie obowiązują od 8 do 14, a 25 i 26 grudnia oraz 1 i 6 stycznia parkowanie jest bezpłatne.",
-      "url": "https://www.kaszuby24.pl/parkowanie-gdynia-swieta-2026-wigilia-sylwester-bez-oplat/"
     },
     {
       "category": "transport",
