@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T04:03:37+01:00",
+  "checked_at": "2026-12-24T06:55:55+01:00",
   "items": [
     {
       "category": "city",
@@ -19,11 +19,11 @@
     },
     {
       "category": "transport",
-      "source": "Trojmiasto.pl – wypowiedź dyrektora ZKM",
-      "published": "2026-12-23T12:10:00+01:00",
-      "title": "ZKM zapowiada linię 247 przez obwodnicę Witomina",
-      "summary": "Dyrektor ZKM zapowiedział wstępnie uruchomienie 1 lutego 2027 r. linii 247 między Wiczlinem Działkami a Dworcem Głównym. Autobusy mają korzystać z nowej obwodnicy. Termin jest planowany, a nie ostatecznie zatwierdzony.",
-      "url": "https://www.trojmiasto.pl/wiadomosci/Obwodnica-Witomina-otwarta-Od-lutego-nowa-linia-autobusowa-n230928.html"
+      "source": "Miasto Gdynia",
+      "published": "2026-12-23",
+      "title": "Miasto potwierdza plan linii 247 przez Wzgórze św. Maksymiliana",
+      "summary": "Nowa linia ma połączyć Wiczlino-Działki z Dworcem Głównym przez obwodnicę Witomina, Wzgórze św. Maksymiliana i ul. Władysława IV. Dyrektor ZKM wskazuje 1 lutego 2027 r. jako wstępny termin uruchomienia.",
+      "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/obwodnica-witomina-oficjalnie-otwarta,600616"
     },
     {
       "category": "city",
@@ -35,11 +35,11 @@
     },
     {
       "category": "city",
-      "source": "GospodarkaMorska.pl",
-      "published": "2026-12-23T11:04:00+01:00",
-      "title": "Obwodnica Witomina otwarta dla kierowców",
-      "summary": "23 grudnia udostępniono nową trasę między ulicami Chwarznieńską i Kielecką. Droga ma 2585 m długości, buspas w każdym kierunku oraz ciąg pieszo-rowerowy. Koszt inwestycji przekroczył 81,7 mln zł. Otwarcie nie oznacza automatycznie zmiany tras autobusów.",
-      "url": "https://www.gospodarkamorska.pl/obwodnica-witomina-otwarta-nowa-droga-usprawni-komunikacje-w-gdyni-97487"
+      "source": "Miasto Gdynia",
+      "published": "2026-12-23",
+      "title": "Obwodnica Witomina otwarta – miasto podaje wartość inwestycji",
+      "summary": "23 grudnia udostępniono trasę długości 2585 m między ulicami Chwarznieńską i Kielecką, z buspasami i ciągiem pieszo-rowerowym. Oficjalnie podana wartość przedsięwzięcia to 84,68 mln zł brutto. Odbył się inauguracyjny przejazd autobusem.",
+      "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/obwodnica-witomina-oficjalnie-otwarta,600616"
     },
     {
       "category": "gkm",
