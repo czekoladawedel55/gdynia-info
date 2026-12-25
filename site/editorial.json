@@ -1,13 +1,21 @@
 {
-  "checked_at": "2026-12-24T11:02:18+01:00",
+  "checked_at": "2026-12-25T17:02:21+01:00",
   "items": [
     {
-      "category": "city",
-      "source": "Gdyńskie Centrum Sportu",
-      "published": "2026-12-23",
-      "title": "Nowy plac sportowy przy Szkole Podstawowej nr 21",
-      "summary": "GCS poinformowało o realizacji placu sportowego przy ul. Jana z Kolna. Inwestycja z Budżetu Obywatelskiego kosztowała 542,4 tys. zł i obejmuje około 600 m². Obiekt ma służyć bezpłatnie uczniom i mieszkańcom.",
-      "url": "https://gdyniasport.pl/pl/aktualnosci/nowe-miejsce-do-cwiczen-przy-jana-z-kolna"
+      "category": "transport",
+      "source": "ZKM Gdynia",
+      "published": "2026-12-25T09:22:00+01:00",
+      "title": "Więcej kursów linii Z od Nowego Roku",
+      "summary": "Od 1 stycznia 2027 r. zwiększy się liczba połączeń Gdyni z Żukowem we wszystkie dni tygodnia. W dni robocze między szczytami autobusy będą kursować co godzinę, a weekendowe kursy po 16:00 mniej więcej co 90 minut. Kurs z Żukowa o 18:10 w dni robocze pojedzie do Dworca Głównego.",
+      "url": "https://zkmgdynia.pl/komunikaty/nowy-rozklad-jazdy-556"
+    },
+    {
+      "category": "transport",
+      "source": "ZKM Gdynia",
+      "published": "2026-12-25T09:21:00+01:00",
+      "title": "Noworoczne korekty linii S, 146, 173 i 770",
+      "summary": "Od 1 stycznia 2027 r. zmienią się wybrane kursy dojazdowe i zjazdowe. Linia S zyska niedzielny kurs o 7:56 w kierunku Pustek Cisowskich, a 146 szkolny kurs o 6:38 w kierunku Rewy. Zmienią się również pojedyncze odjazdy 173 i 770.",
+      "url": "https://zkmgdynia.pl/komunikaty/korekta-rozkladow-jazdy-557"
     },
     {
       "category": "city",
@@ -16,14 +24,6 @@
       "title": "Zwężenie ulicy Płk. Dąbka po awarii wodociągowej",
       "summary": "23 grudnia wprowadzono zwężenie jezdni na wysokości budynku nr 232 w związku z awarią PEWIK. Według komunikatu ograniczenie obowiązuje do usunięcia awarii; nie podano terminu zakończenia.",
       "url": "https://www.gdynia.pl/mieszkaniec/komunikaty-3%2C7205/ul-plk-dabka-zwezenie-jezdni-w-zwiazku-z-awaria%2C600613"
-    },
-    {
-      "category": "city",
-      "source": "Miasto Gdynia",
-      "published": "2026-12-23T14:30:00+01:00",
-      "title": "Miejska wigilia dla samotnych i potrzebujących 24 grudnia",
-      "summary": "W czwartek 24 grudnia o 14:00 odbędzie się wspólna wieczerza w Zespole Sportowych Szkół Ogólnokształcących przy ul. Władysława IV 54. Miasto zaprasza osoby samotne i potrzebujące.",
-      "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/tradycyjna-miejska-wigilia-dla-samotnych-i-potrzebujacych,600309"
     },
     {
       "category": "transport",
