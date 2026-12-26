@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T04:08:01.666902+01:00",
+  "checked_at": "2026-12-26T10:46:41.867834+01:00",
   "items": [
     {
       "category": "city",
@@ -10,7 +10,8 @@
       "published": "2026-12-25T17:00:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/aed7b925ccd9189df44481255f8ea9fe.jpg",
       "teaser": "Zasypane śniegiem ulice, sanki, bałwany, kilkunastostopniowe mrozy i lód w gdyńskim porcie. Takie obrazy zimy wielu z nas pamięta jeszcze…",
-      "metadata_checked": "2026-12-26T00:19:25.911117+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-26T10:46:41.867834+01:00"
     },
     {
       "category": "city",
@@ -22,7 +23,7 @@
       "image": "https://www.gdynia.pl/cache/images/600x0/4ab971235f8808ed2b751c40e546b918.jpg",
       "teaser": "W okresie PRL-u obchody świąt Bożego Narodzenia w Gdyni właściwie nie różniły się znacząco od tych w innych częściach kraju.…",
       "embed_allowed": false,
-      "metadata_checked": "2026-12-26T04:08:01.666902+01:00"
+      "metadata_checked": "2026-12-26T10:46:41.867834+01:00"
     },
     {
       "category": "transport",
@@ -33,7 +34,7 @@
       "updated": "2026-12-25T09:22:00+01:00",
       "teaser": "Na wniosek Urzędu Gminy w Żukowie z dniem 1 stycznia 2027 r. wprowadzony zostaje nowy rozkład jazdy autobusów linii Z.…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-26T04:08:01.666902+01:00"
+      "metadata_checked": "2026-12-26T10:46:41.867834+01:00"
     },
     {
       "category": "transport",
@@ -44,7 +45,7 @@
       "updated": "2026-12-25T09:21:00+01:00",
       "teaser": "Z dniem 1 stycznia 2027 r. wprowadzone zostają skorygowane rozkłady jazdy linii S, 146, 173 i 770. Zmiany dotyczą pojedynczych…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-26T04:08:01.666902+01:00"
+      "metadata_checked": "2026-12-26T10:46:41.867834+01:00"
     },
     {
       "category": "city",
@@ -56,7 +57,7 @@
       "image": "https://www.gdynia.pl/cache/images/600x0/bab4a8130a5835f6a4efa74253df02c4.jpg",
       "teaser": "Około 500 osób uczestniczyło w tegorocznej miejskiej wigilii dla samotnych i potrzebujących. W Zespole Sportowych Szkół Ogólnokształcących w Gdyni nie…",
       "embed_allowed": false,
-      "metadata_checked": "2026-12-26T04:08:01.666902+01:00"
+      "metadata_checked": "2026-12-26T10:46:41.867834+01:00"
     },
     {
       "category": "city",
@@ -68,7 +69,7 @@
       "image": "https://www.gdynia.pl/cache/images/600x0/ab9b8825b1256e47cb5cc9eb9ab19af6.jpg",
       "teaser": "Policjanci, lekarze, ratownicy medyczni, strażacy, strażnicy miejscy, kierowcy, pracownicy portu, celnicy. Setki osób pracują w Gdyni w Boże Narodzenie, sylwestra…",
       "embed_allowed": false,
-      "metadata_checked": "2026-12-26T04:08:01.666902+01:00"
+      "metadata_checked": "2026-12-26T10:46:41.867834+01:00"
     },
     {
       "category": "city",
@@ -80,7 +81,7 @@
       "image": "https://www.gdynia.pl/cache/images/600x0/9e7c0af2cd7022c141a7fbf42b170869.jpg",
       "teaser": "Wspólne kolędowanie, spacery wśród świetlnych iluminacji, rodzinne eksperymenty, jazda na łyżwach, filmowe klasyki i spotkania ze sztuką. Przed nami cztery…",
       "embed_allowed": false,
-      "metadata_checked": "2026-12-26T04:08:01.666902+01:00"
+      "metadata_checked": "2026-12-26T10:46:41.867834+01:00"
     },
     {
       "category": "city",
@@ -92,7 +93,7 @@
       "image": "https://www.gdynia.pl/cache/images/600x0/d2c124872d268c4a6c32b0ed0c8dec6c.JPG",
       "teaser": "Warsztaty kulinarne, muzyczne i plastyczne. Teatralne, komputerowe, dotyczące historii sztuki, a także sportowe i związane z profilaktyką zdrowia. Także spotkania…",
       "embed_allowed": false,
-      "metadata_checked": "2026-12-26T04:08:01.666902+01:00"
+      "metadata_checked": "2026-12-26T10:46:41.867834+01:00"
     },
     {
       "category": "city",
@@ -104,7 +105,7 @@
       "image": "https://www.gdynia.pl/cache/images/600x0/c1a72fdcb3fe8626475690e479ea1994.jpg",
       "teaser": "W związku z awarią PEWIK-u na ul. Płk. Dąbka, na wysokości budynku nr 232, wprowadzono czasowe zwężenie jezdni.",
       "embed_allowed": false,
-      "metadata_checked": "2026-12-26T04:08:01.666902+01:00"
+      "metadata_checked": "2026-12-26T10:46:41.867834+01:00"
     },
     {
       "category": "city",
@@ -116,7 +117,7 @@
       "image": "https://www.gdynia.pl/cache/images/600x0/c1a72fdcb3fe8626475690e479ea1994.jpg",
       "teaser": "Od 22 grudnia na ul. Słowiczej oraz ulicach Modrzewiowej i Rumskiej zostaną wprowadzone zmiany w stałej organizacji ruchu.",
       "embed_allowed": false,
-      "metadata_checked": "2026-12-26T04:08:01.666902+01:00"
+      "metadata_checked": "2026-12-26T10:46:41.867834+01:00"
     },
     {
       "category": "transport",
@@ -127,7 +128,7 @@
       "updated": "2026-12-17T22:37:00+01:00",
       "teaser": "Z dniem 23 grudnia 2026 r. wprowadzone zostają skorygowane rozkłady jazdy linii 28, 710 i 740. Zmiany dotyczą jedynie pojedynczych…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-26T04:08:01.666902+01:00"
+      "metadata_checked": "2026-12-26T10:46:41.867834+01:00"
     },
     {
       "category": "transport",
@@ -138,7 +139,7 @@
       "updated": "2026-12-17T22:36:00+01:00",
       "teaser": "Święta Bożego Narodzenia oraz okres świąteczno-noworoczny to szczególny czas. W dniach od 23 grudnia 2026 r. do 1 stycznia 2027…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-26T04:08:01.666902+01:00"
+      "metadata_checked": "2026-12-26T10:46:41.867834+01:00"
     },
     {
       "category": "transport",
@@ -149,7 +150,7 @@
       "updated": "2026-12-17T22:35:00+01:00",
       "teaser": "Komunikat w sprawie zakończenia sprzedaży biletów okresowych ZKM w Gdyni oraz biletów MZKZG w placówkach Poczty Polskiej S.A. Informujemy, że…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-26T04:08:01.666902+01:00"
+      "metadata_checked": "2026-12-26T10:46:41.867834+01:00"
     },
     {
       "category": "city",
@@ -161,7 +162,7 @@
       "image": "https://www.gdynia.pl/cache/images/600x0/77f0472c49697d551a42cbbb60198fd6.jpg",
       "teaser": "W okresie świąteczno-noworocznym Centrum Obsługi Mieszkańca i biura Strefy Płatnego Parkowania będą funkcjonować w zmienionych godzinach.",
       "embed_allowed": false,
-      "metadata_checked": "2026-12-26T04:08:01.666902+01:00"
+      "metadata_checked": "2026-12-26T10:46:41.867834+01:00"
     },
     {
       "category": "city",
@@ -173,7 +174,7 @@
       "image": "https://www.gdynia.pl/cache/images/600x0/9c5d737d1a72b49c7b5e0d726c658bb5.jpg",
       "teaser": "Święta Bożego Narodzenia oraz okres świąteczno-noworoczny to szczególny czas. Z racji wielu dni wolnych od pracy, komunikacja miejska od 19…",
       "embed_allowed": false,
-      "metadata_checked": "2026-12-26T04:08:01.666902+01:00"
+      "metadata_checked": "2026-12-26T10:46:41.867834+01:00"
     },
     {
       "category": "transport",
@@ -184,7 +185,7 @@
       "updated": "2026-12-15T11:18:00+01:00",
       "teaser": "W związku z pracami drogowymi, powodującymi brak dostępu do krawędzi peronu przystanku Dąbka – Zielona 01 (kierunek: Okswie Dolne, Obłuże,…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-26T04:08:01.666902+01:00"
+      "metadata_checked": "2026-12-26T10:46:41.867834+01:00"
     },
     {
       "category": "transport",
@@ -195,7 +196,7 @@
       "updated": "2026-12-15T11:17:00+01:00",
       "teaser": "Z dniem 21 grudnia 2026 r. (poniedziałek), na wniosek Urzędu Miasta Sopotu, wprowadzone zostają zmiany w funkcjonowaniu linii 177. Funkcjonowanie…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-26T04:08:01.666902+01:00"
+      "metadata_checked": "2026-12-26T10:46:41.867834+01:00"
     },
     {
       "category": "gkm",
@@ -207,7 +208,7 @@
       "image": "https://zkmgdynia.pl/data/domains/1/pl/c_news/9292/4286/images/1200px-1950te-star52-kuleszazkonduktorkami.jpg",
       "teaser": "Trasa linii 121 w ciągu 70 lat jej funkcjonowania była zmieniania kilkunastokrotnie i co charakterystyczne w dniu jubileuszu nie miała…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-26T04:08:01.666902+01:00"
+      "metadata_checked": "2026-12-26T10:46:41.867834+01:00"
     },
     {
       "category": "transport",
@@ -218,7 +219,7 @@
       "updated": "2026-12-06T13:23:00+01:00",
       "teaser": "W związku z przebudową ul. Tetmajera w Gdyni i wprowadzeniem jednego kierunku ruchu na tej ulicy, od 24 sierpnia 2026…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-26T04:08:01.666902+01:00"
+      "metadata_checked": "2026-12-26T10:46:41.867834+01:00"
     },
     {
       "category": "transport",
@@ -229,7 +230,7 @@
       "updated": "2026-12-04T18:20:00+01:00",
       "teaser": "W związku z pracami drogowymi i naprawą gwarancyjną nawierzchni zatoki przystankowej, od 7 grudnia 2026 r. (poniedziałek) do ok. 3…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-26T04:08:01.666902+01:00"
+      "metadata_checked": "2026-12-26T10:46:41.867834+01:00"
     },
     {
       "category": "transport",
@@ -240,7 +241,7 @@
       "updated": "2026-11-27T08:54:00+01:00",
       "teaser": "W związku z przebudową ul. Dębogórskiej w Rumi i częściowym zamknięciem Ronda Jana Pawła II, od czwartku 6 sierpnia 2026…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-26T04:08:01.666902+01:00"
+      "metadata_checked": "2026-12-26T10:46:41.867834+01:00"
     },
     {
       "category": "gkm",
@@ -252,7 +253,7 @@
       "image": "https://zkmgdynia.pl/data/domains/1/pl/c_news/9292/4285/images/211889.jpg",
       "teaser": "Próbne egzemplarze legendarnego autobusu przegubowego Ikarus 280 powstały w latach 1971-1972. Ich seryjną produkcję uruchomiono w 1973 r. w zakładach…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-26T04:08:01.666902+01:00"
+      "metadata_checked": "2026-12-26T10:46:41.867834+01:00"
     },
     {
       "category": "transport",
@@ -263,7 +264,7 @@
       "updated": "2026-10-04T10:20:00+02:00",
       "teaser": "W związku z rozpoczęciem budowy nowego wiaduktu w ciągu ul. Dąbka w Gdyni i koniecznością wprowadzenia tymczasowej organizacji ruchu, od…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-26T04:08:01.666902+01:00"
+      "metadata_checked": "2026-12-26T10:46:41.867834+01:00"
     },
     {
       "category": "city",
@@ -274,7 +275,7 @@
       "published": "2025-07-30T11:35:00+02:00",
       "teaser": "Regulamin strony internetowej „Urząd Miasta Gdyni” w serwisie Facebook.com",
       "embed_allowed": false,
-      "metadata_checked": "2026-12-26T04:08:01.666902+01:00"
+      "metadata_checked": "2026-12-26T10:46:41.867834+01:00"
     },
     {
       "category": "city",
@@ -284,7 +285,7 @@
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2023-10-05T15:03:00+02:00",
       "embed_allowed": false,
-      "metadata_checked": "2026-12-26T04:08:01.666902+01:00"
+      "metadata_checked": "2026-12-26T10:46:41.867834+01:00"
     },
     {
       "category": "city",
@@ -294,7 +295,7 @@
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2021-08-19T08:00:00+02:00",
       "embed_allowed": false,
-      "metadata_checked": "2026-12-26T04:08:01.666902+01:00"
+      "metadata_checked": "2026-12-26T10:46:41.867834+01:00"
     },
     {
       "category": "city",
@@ -305,7 +306,7 @@
       "published": "2021-07-13T12:00:00+02:00",
       "teaser": "Profil „Gdynia” jest oficjalnym kanałem Urzędu Miasta Gdyni w serwisie Facebook.com. Znajdziecie tu m.in. informacje dla mieszkańców, turystów o bieżących…",
       "embed_allowed": false,
-      "metadata_checked": "2026-12-26T04:08:01.666902+01:00"
+      "metadata_checked": "2026-12-26T10:46:41.867834+01:00"
     },
     {
       "category": "city",
@@ -315,7 +316,7 @@
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2019-01-08T11:24:00+01:00",
       "embed_allowed": false,
-      "metadata_checked": "2026-12-26T04:08:01.666902+01:00"
+      "metadata_checked": "2026-12-26T10:46:41.867834+01:00"
     },
     {
       "category": "city",
@@ -325,7 +326,7 @@
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2018-01-05T15:03:00+01:00",
       "embed_allowed": false,
-      "metadata_checked": "2026-12-26T04:08:01.666902+01:00"
+      "metadata_checked": "2026-12-26T10:46:41.867834+01:00"
     },
     {
       "category": "city",
@@ -335,7 +336,7 @@
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2018-01-05T14:53:00+01:00",
       "embed_allowed": false,
-      "metadata_checked": "2026-12-26T04:08:01.666902+01:00"
+      "metadata_checked": "2026-12-26T10:46:41.867834+01:00"
     },
     {
       "category": "city",
@@ -345,7 +346,7 @@
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2017-11-29T14:15:00+01:00",
       "embed_allowed": false,
-      "metadata_checked": "2026-12-26T04:08:01.666902+01:00"
+      "metadata_checked": "2026-12-26T10:46:41.867834+01:00"
     },
     {
       "category": "city",
@@ -355,7 +356,7 @@
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2017-10-03T11:00:00+02:00",
       "embed_allowed": false,
-      "metadata_checked": "2026-12-26T04:08:01.666902+01:00"
+      "metadata_checked": "2026-12-26T10:46:41.867834+01:00"
     },
     {
       "category": "city",
@@ -365,7 +366,7 @@
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2017-07-06T12:37:00+02:00",
       "embed_allowed": false,
-      "metadata_checked": "2026-12-26T04:08:01.666902+01:00"
+      "metadata_checked": "2026-12-26T10:46:41.867834+01:00"
     }
   ],
   "sources": {
@@ -375,19 +376,31 @@
   },
   "initial": false,
   "morning": {
-    "at": "2026-12-25T13:39:01.388755+01:00",
+    "at": "2026-12-26T10:46:41.867834+01:00",
     "items": [
+      {
+        "category": "city",
+        "source": "Miasto Gdynia",
+        "title": "Co nowego Kiedyś zamarzało morze, dziś wypatrujemy płatków śniegu",
+        "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/kiedys-zamarzalo-morze-dzis-wypatrujemy-platkow-sniegu,600602",
+        "first_seen": "2026-12-25T17:03:03.061153+01:00",
+        "published": "2026-12-25T17:00:00+01:00",
+        "image": "https://www.gdynia.pl/cache/images/600x0/aed7b925ccd9189df44481255f8ea9fe.jpg",
+        "teaser": "Zasypane śniegiem ulice, sanki, bałwany, kilkunastostopniowe mrozy i lód w gdyńskim porcie. Takie obrazy zimy wielu z nas pamięta jeszcze…",
+        "embed_allowed": false,
+        "metadata_checked": "2026-12-26T10:46:41.867834+01:00"
+      },
       {
         "category": "city",
         "source": "Miasto Gdynia",
         "title": "Co nowego Pocztówka z przeszłości. Święta po gdyńsku",
         "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/pocztowka-z-przeszlosci-swieta-po-gdynsku,600591",
         "first_seen": "2026-12-25T13:39:01.388755+01:00",
-        "embed_allowed": false,
-        "teaser": "W okresie PRL-u obchody świąt Bożego Narodzenia w Gdyni właściwie nie różniły się znacząco od tych w innych częściach kraju.…",
         "published": "2026-12-25T12:00:00+01:00",
         "image": "https://www.gdynia.pl/cache/images/600x0/4ab971235f8808ed2b751c40e546b918.jpg",
-        "metadata_checked": "2026-12-25T13:39:01.388755+01:00"
+        "teaser": "W okresie PRL-u obchody świąt Bożego Narodzenia w Gdyni właściwie nie różniły się znacząco od tych w innych częściach kraju.…",
+        "embed_allowed": false,
+        "metadata_checked": "2026-12-26T10:46:41.867834+01:00"
       },
       {
         "category": "transport",
@@ -395,10 +408,10 @@
         "title": "Nowy rozkład jazdy",
         "url": "https://zkmgdynia.pl/komunikaty/nowy-rozklad-jazdy-556",
         "first_seen": "2026-12-25T13:39:01.388755+01:00",
-        "embed_allowed": true,
-        "teaser": "Na wniosek Urzędu Gminy w Żukowie z dniem 1 stycznia 2027 r. wprowadzony zostaje nowy rozkład jazdy autobusów linii Z.…",
         "updated": "2026-12-25T09:22:00+01:00",
-        "metadata_checked": "2026-12-25T13:39:01.388755+01:00"
+        "teaser": "Na wniosek Urzędu Gminy w Żukowie z dniem 1 stycznia 2027 r. wprowadzony zostaje nowy rozkład jazdy autobusów linii Z.…",
+        "embed_allowed": true,
+        "metadata_checked": "2026-12-26T10:46:41.867834+01:00"
       },
       {
         "category": "transport",
@@ -406,10 +419,10 @@
         "title": "Korekta rozkładów jazdy",
         "url": "https://zkmgdynia.pl/komunikaty/korekta-rozkladow-jazdy-557",
         "first_seen": "2026-12-25T13:39:01.388755+01:00",
-        "embed_allowed": true,
-        "teaser": "Z dniem 1 stycznia 2027 r. wprowadzone zostają skorygowane rozkłady jazdy linii S, 146, 173 i 770. Zmiany dotyczą pojedynczych…",
         "updated": "2026-12-25T09:21:00+01:00",
-        "metadata_checked": "2026-12-25T13:39:01.388755+01:00"
+        "teaser": "Z dniem 1 stycznia 2027 r. wprowadzone zostają skorygowane rozkłady jazdy linii S, 146, 173 i 770. Zmiany dotyczą pojedynczych…",
+        "embed_allowed": true,
+        "metadata_checked": "2026-12-26T10:46:41.867834+01:00"
       },
       {
         "category": "city",
@@ -421,19 +434,7 @@
         "image": "https://www.gdynia.pl/cache/images/600x0/bab4a8130a5835f6a4efa74253df02c4.jpg",
         "teaser": "Około 500 osób uczestniczyło w tegorocznej miejskiej wigilii dla samotnych i potrzebujących. W Zespole Sportowych Szkół Ogólnokształcących w Gdyni nie…",
         "embed_allowed": false,
-        "metadata_checked": "2026-12-25T13:39:01.388755+01:00"
-      },
-      {
-        "category": "city",
-        "source": "Miasto Gdynia",
-        "title": "Co nowego Ktoś czuwa, by świętować mógł ktoś",
-        "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/ktos-czuwa-by-swietowac-mogl-ktos,600551",
-        "first_seen": "2026-12-24T15:25:28.379007+01:00",
-        "published": "2026-12-24T13:00:00+01:00",
-        "image": "https://www.gdynia.pl/cache/images/600x0/ab9b8825b1256e47cb5cc9eb9ab19af6.jpg",
-        "teaser": "Policjanci, lekarze, ratownicy medyczni, strażacy, strażnicy miejscy, kierowcy, pracownicy portu, celnicy. Setki osób pracują w Gdyni w Boże Narodzenie, sylwestra…",
-        "embed_allowed": false,
-        "metadata_checked": "2026-12-25T13:39:01.388755+01:00"
+        "metadata_checked": "2026-12-26T10:46:41.867834+01:00"
       }
     ]
   }
