@@ -1,6 +1,14 @@
 {
-  "checked_at": "2026-12-25T17:02:21+01:00",
+  "checked_at": "2026-12-28T06:57:54+01:00",
   "items": [
+    {
+      "category": "transport",
+      "source": "PKS Gdynia",
+      "published": "2026-12-24",
+      "title": "Od stycznia mniej kursów PKS 672 na Karwiny",
+      "summary": "Od 1 stycznia 2027 r. przewoźnik ograniczy część kursów między Gdynią, Szemudem i Wejherowem. Wieczorny odjazd z Gdyni do Wejherowa zostanie przesunięty z 19:25 na 18:50 w dni robocze. Nowe regionalne linie 741 i 742 zapewnią przesiadki na linię Z w Miszewie i Chwaszczynie.",
+      "url": "https://pksgdynia.pl/zmiany-w-ofercie-przewozowej-od-1-stycznia-2027-r/"
+    },
     {
       "category": "transport",
       "source": "ZKM Gdynia",
@@ -82,19 +90,11 @@
       "url": "https://www.gov.pl/web/gddkia-gdansk/kto-przygotuje-dokumentacje-dla-kolejnych-dwoch-odcinkow-drogi-czerwonej"
     },
     {
-      "category": "city",
-      "source": "Zarząd Dróg Miejskich w Gdyni",
-      "published": "2026-12-21T14:08:00+01:00",
-      "title": "Od 22 grudnia nowe zasady ruchu na Słowiczej, Modrzewiowej i Rumskiej",
-      "summary": "Na trzech ulicach zacznie obowiązywać zakaz wjazdu pojazdów o rzeczywistej masie całkowitej powyżej 8 ton. Na Słowiczej między numerami 4 i 14 powstanie strefa zamieszkania, a na zwężeniu zmieni się oznakowanie pierwszeństwa.",
-      "url": "https://www.zdiz.gdynia.pl/ul-slowicza-zmiany-w-organizacji-ruchu/"
-    },
-    {
       "category": "transport",
       "source": "ZKM Gdynia",
-      "published": null,
-      "title": "Świąteczne rozkłady autobusów i trolejbusów",
-      "summary": "24–27 grudnia obowiązują rozkłady niedzielne. W nocy 24/25 grudnia uruchomione zostaną N73 i N86 oraz zmienione rozkłady 146 i N65. Od 28 do 31 grudnia obowiązują rozkłady feryjne, a 1 stycznia świąteczne.",
+      "published": "2026-12-25T09:26:00+01:00",
+      "title": "Rozkłady feryjne i obsługa nocy sylwestrowej",
+      "summary": "28–31 grudnia obowiązują rozkłady feryjne. W noc sylwestrową wszystkie kursy linii nocnych zaplanowano pojazdami przegubowymi, z możliwością dodatkowych kursów. 1 stycznia obowiązują rozkłady świąteczne, od 2 stycznia stałe zasady.",
       "url": "https://zkmgdynia.pl/komunikaty/funkcjonowanie-komunikacji-w-okresie-swiateczno-noworocznym-553"
     }
   ]
