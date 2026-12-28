@@ -1,6 +1,14 @@
 {
-  "checked_at": "2026-12-28T06:57:54+01:00",
+  "checked_at": "2026-12-28T13:56:28+01:00",
   "items": [
+    {
+      "category": "transport",
+      "source": "ZKM Gdynia",
+      "published": null,
+      "title": "Linie 204 i 252 wrócą na stałe trasy",
+      "summary": "ZKM zapowiada przywrócenie stałych tras obu linii od 2 stycznia 2027 r. Dotychczasowy objazd związany z przebudową ul. Tetmajera kierował autobusy do pętli Dom Marynarza zamiast Norwida. Data publikacji nowego komunikatu nie jest widoczna w wykazie.",
+      "url": "https://zkmgdynia.pl/komunikaty/"
+    },
     {
       "category": "transport",
       "source": "PKS Gdynia",
@@ -48,14 +56,6 @@
       "title": "Dofinansowanie rewitalizacji Oksywia i Witomina",
       "summary": "22 grudnia podpisano umowy na dwa projekty o wartości ponad 51,5 mln zł, z blisko 36 mln zł dofinansowania unijnego. Plany obejmują m.in. bezpieczną ulicę szkolną na Uczniowskiej, kanalizację i nowe wejście do Parku Leśnego.",
       "url": "https://www.gdynia.pl/mieszkaniec/co-nowego%2C2774/blisko-36-mln-zl-z-funduszy-europejskich-na-rewitalizacje-oksywia-i-witomina%2C600589"
-    },
-    {
-      "category": "city",
-      "source": "Miasto Gdynia",
-      "published": "2026-12-23",
-      "title": "Obwodnica Witomina otwarta – miasto podaje wartość inwestycji",
-      "summary": "23 grudnia udostępniono trasę długości 2585 m między ulicami Chwarznieńską i Kielecką, z buspasami i ciągiem pieszo-rowerowym. Oficjalnie podana wartość przedsięwzięcia to 84,68 mln zł brutto. Odbył się inauguracyjny przejazd autobusem.",
-      "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/obwodnica-witomina-oficjalnie-otwarta,600616"
     },
     {
       "category": "gkm",
