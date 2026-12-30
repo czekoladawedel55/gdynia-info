@@ -1,6 +1,30 @@
 {
-  "checked_at": "2026-12-30T10:03:33+01:00",
+  "checked_at": "2026-12-30T13:59:32+01:00",
   "items": [
+    {
+      "category": "transport",
+      "source": "Miasto Gdynia",
+      "published": "2026-12-30T09:00:00+01:00",
+      "title": "Przetarg na projekt nowej trakcji trolejbusowej przy Morskiej",
+      "summary": "Miasto szuka projektanta sieci w kierunku centrum między Owsianą a Zbożową oraz buspasa od Zbożowej w stronę Kcyńskiej. Oferty do 7 stycznia 2027 r., godz. 10:00. Dokumentacja ma powstać w 46 tygodni od podpisania umowy; to jeszcze nie budowa.",
+      "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/szukamy-projektanta-trakcji-trolejbusowej-i-buspasa-na-ul-morskiej,600647"
+    },
+    {
+      "category": "transport",
+      "source": "Miasto Gdynia",
+      "published": "2026-12-30T11:45:00+01:00",
+      "title": "Nowa metropolia od stycznia z priorytetem integracji komunikacji",
+      "summary": "1 stycznia 2027 r. formalnie powstanie Gdański Obszar Metropolitalny obejmujący 61 samorządów. Wśród zadań są wspólne taryfy i koordynacja połączeń. Pełne wykonywanie zadań publicznych przewidziano od kwietnia; nie oznacza to natychmiastowej zmiany biletów.",
+      "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/1-stycznia-rusza-metropolia-z-prawdziwego-zdarzenia,600649"
+    },
+    {
+      "category": "transport",
+      "source": "Miasto Gdynia",
+      "published": "2026-12-30T10:00:00+01:00",
+      "title": "Nowe dojście do SKM Grabówek dostępne dla pasażerów",
+      "summary": "Miasto potwierdziło dostępność nowego wejścia od strony Morskiej z pochylnią, schodami i oświetleniem. Kolejową część przejścia oddano 3 grudnia. Koszt miejskiej części wyniósł około 2,7 mln zł.",
+      "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/nowe-dojscie-do-przystanku-skm-gdynia-grabowek-gotowe,600651"
+    },
     {
       "category": "transport",
       "source": "ZKM Gdynia",
@@ -42,28 +66,12 @@
       "url": "https://zkmgdynia.pl/komunikaty/korekta-rozkladow-jazdy-557"
     },
     {
-      "category": "city",
-      "source": "Zarząd Dróg Miejskich w Gdyni / Miasto Gdynia",
-      "published": "2026-12-23T13:41:00+01:00",
-      "title": "Zwężenie ulicy Płk. Dąbka po awarii wodociągowej",
-      "summary": "23 grudnia wprowadzono zwężenie jezdni na wysokości budynku nr 232 w związku z awarią PEWIK. Według komunikatu ograniczenie obowiązuje do usunięcia awarii; nie podano terminu zakończenia.",
-      "url": "https://www.gdynia.pl/mieszkaniec/komunikaty-3%2C7205/ul-plk-dabka-zwezenie-jezdni-w-zwiazku-z-awaria%2C600613"
-    },
-    {
       "category": "transport",
       "source": "Miasto Gdynia",
       "published": "2026-12-23",
       "title": "Miasto potwierdza plan linii 247 przez Wzgórze św. Maksymiliana",
       "summary": "Nowa linia ma połączyć Wiczlino-Działki z Dworcem Głównym przez obwodnicę Witomina, Wzgórze św. Maksymiliana i ul. Władysława IV. Dyrektor ZKM wskazuje 1 lutego 2027 r. jako wstępny termin uruchomienia.",
       "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/obwodnica-witomina-oficjalnie-otwarta,600616"
-    },
-    {
-      "category": "city",
-      "source": "Miasto Gdynia",
-      "published": "2026-12-22",
-      "title": "Dofinansowanie rewitalizacji Oksywia i Witomina",
-      "summary": "22 grudnia podpisano umowy na dwa projekty o wartości ponad 51,5 mln zł, z blisko 36 mln zł dofinansowania unijnego. Plany obejmują m.in. bezpieczną ulicę szkolną na Uczniowskiej, kanalizację i nowe wejście do Parku Leśnego.",
-      "url": "https://www.gdynia.pl/mieszkaniec/co-nowego%2C2774/blisko-36-mln-zl-z-funduszy-europejskich-na-rewitalizacje-oksywia-i-witomina%2C600589"
     },
     {
       "category": "gkm",
@@ -80,14 +88,6 @@
       "title": "GKM podpisała umowę na 20 elektrobusów – planowany start jesienią 2027",
       "summary": "Miasto potwierdziło kontrakt z 21 grudnia i plan skierowania nowych pojazdów na połączenia z Sopotem i Kosakowem od 1 października 2027 r. Oba projekty obejmują łącznie 4 autobusy 10,5 m, 19 autobusów 12 m i 17 przegubowych 18 m oraz 40 ładowarek. Drugi kontrakt planowany jest na styczeń.",
       "url": "https://www.gdynia.pl/mieszkaniec/co-nowego%2C2774/podpisano-umowe-na-dostawe-pierwszych-20-elektrobusow%2C600567"
-    },
-    {
-      "category": "city",
-      "source": "GDDKiA Gdańsk",
-      "published": "2026-12-21",
-      "title": "Droga Czerwona: otwarto oferty na dokumentację kolejnych odcinków",
-      "summary": "GDDKiA poinformowała 21 grudnia o ofertach na dokumentację dwóch odcinków o łącznej długości 3,5 km. Najniższą cenę, około 5,22 mln zł, zaproponowały Mosty Katowice. Trwa ocena ofert; podpisanie umowy planowane jest na I kwartał 2027 r. Nie oznacza to rozpoczęcia budowy.",
-      "url": "https://www.gov.pl/web/gddkia-gdansk/kto-przygotuje-dokumentacje-dla-kolejnych-dwoch-odcinkow-drogi-czerwonej"
     },
     {
       "category": "transport",
