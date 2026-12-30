@@ -1,16 +1,17 @@
 {
-  "checked_at": "2026-12-30T03:30:15.755485+01:00",
+  "checked_at": "2026-12-30T10:04:13.363470+01:00",
   "items": [
     {
       "category": "city",
       "source": "Miasto Gdynia",
-      "title": "29.12.2026 MCZK informuje: SZTORM/2",
-      "url": "https://www.gdynia.pl/mieszkaniec/komunikaty-3,7205/mczk-informuje-sztorm-2,600646",
-      "first_seen": "2026-12-29T23:00:02.403952+01:00",
-      "published": "2026-12-29T19:14:00+01:00",
-      "image": "https://www.gdynia.pl/cache/images/600x0/e07d0597050742a16e5856bc6da94c4f.jpg",
-      "teaser": "MCZK informuje: pomorskie, wschodnia strefa brzegowa, wieczorem 29.12 i w nocy 29/30.12 sztorm/2 do 8 B.",
-      "metadata_checked": "2026-12-29T23:00:02.403952+01:00"
+      "title": "Co nowego Szukamy projektanta trakcji trolejbusowej i buspasa na ul. Morskiej",
+      "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/szukamy-projektanta-trakcji-trolejbusowej-i-buspasa-na-ul-morskiej,600647",
+      "first_seen": "2026-12-30T10:04:13.363470+01:00",
+      "embed_allowed": false,
+      "teaser": "Gmina ogłosiła postępowanie przetargowe na opracowanie dokumentacji projektowo-kosztorysowej dla budowy trakcji trolejbusowej w ul. Morskiej. Chodzi o odcinek od skrzyżowania…",
+      "published": "2026-12-30T09:00:00+01:00",
+      "image": "https://www.gdynia.pl/cache/images/600x0/46a3790bdf83ba9c7a8a8d7aeb07936e.jpg",
+      "metadata_checked": "2026-12-30T10:04:13.363470+01:00"
     },
     {
       "category": "city",
@@ -21,7 +22,8 @@
       "published": "2026-12-29T12:30:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/253192c692253117dab7c42f3b92beed.jpg",
       "teaser": "Gdynianki i Gdynianie już wkrótce będą mogli odwiedzić nowe miejsce do odpoczynku, spacerów i sąsiedzkich spotkań. Między ulicami Armii Krajowej,…",
-      "metadata_checked": "2026-12-29T23:00:02.403952+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-30T10:04:13.363470+01:00"
     },
     {
       "category": "city",
@@ -32,7 +34,8 @@
       "published": "2026-12-29T11:00:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/5e6858eaebc015d537e8cca8caadf589.jpg",
       "teaser": "Sto fotografii wybranych spośród 25 tysięcy zdjęć wykonanych na przestrzeni dziesięciu lat. Każda z nich jest zapisem emocji, wspomnień i…",
-      "metadata_checked": "2026-12-29T23:00:02.403952+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-30T10:04:13.363470+01:00"
     },
     {
       "category": "city",
@@ -43,7 +46,8 @@
       "published": "2026-12-28T14:00:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/7d15829d75135e7cda0dd15a17e1af35.jpeg",
       "teaser": "Kilka sekund kolorowych rozbłysków na niebie dla jednych jest atrakcją, dla innych oznacza strach, cierpienie i poczucie zagrożenia. Huk petard…",
-      "metadata_checked": "2026-12-29T23:00:02.403952+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-30T10:04:13.363470+01:00"
     },
     {
       "category": "city",
@@ -54,7 +58,8 @@
       "published": "2026-12-28T10:44:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/dca6cb8b8f061c06d68b3f23284e75f2.jpg",
       "teaser": "Informacje o zagrożeniach w najbliższej okolicy, ostrzeżenia służb państwowych oraz wskazówki, jak zachować się w sytuacjach kryzysowych. To wszystko znajdziemy…",
-      "metadata_checked": "2026-12-29T23:00:02.403952+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-30T10:04:13.363470+01:00"
     },
     {
       "category": "city",
@@ -65,18 +70,8 @@
       "published": "2026-12-26T12:00:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/71cf9cb89016ea329ec740fee4b12a94.jpg",
       "teaser": "Zaledwie 379 samochodów osobowych, ponad 8 tys. rowerów, osiem kin, kilkadziesiąt zakładów szewskich i konie wykorzystywane do wywożenia śmieci. Tak…",
-      "metadata_checked": "2026-12-29T23:00:02.403952+01:00"
-    },
-    {
-      "category": "city",
-      "source": "Miasto Gdynia",
-      "title": "Co nowego Kiedyś zamarzało morze, dziś wypatrujemy płatków śniegu",
-      "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/kiedys-zamarzalo-morze-dzis-wypatrujemy-platkow-sniegu,600602",
-      "first_seen": "2026-12-25T17:03:03.061153+01:00",
-      "published": "2026-12-25T17:00:00+01:00",
-      "image": "https://www.gdynia.pl/cache/images/600x0/aed7b925ccd9189df44481255f8ea9fe.jpg",
-      "teaser": "Zasypane śniegiem ulice, sanki, bałwany, kilkunastostopniowe mrozy i lód w gdyńskim porcie. Takie obrazy zimy wielu z nas pamięta jeszcze…",
-      "metadata_checked": "2026-12-29T23:00:02.403952+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-30T10:04:13.363470+01:00"
     },
     {
       "category": "transport",
@@ -87,7 +82,7 @@
       "updated": "2026-12-25T09:22:00+01:00",
       "teaser": "Na wniosek Urzędu Gminy w Żukowie z dniem 1 stycznia 2027 r. wprowadzony zostaje nowy rozkład jazdy autobusów linii Z.…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-29T23:00:02.403952+01:00"
+      "metadata_checked": "2026-12-30T10:04:13.363470+01:00"
     },
     {
       "category": "transport",
@@ -98,7 +93,7 @@
       "updated": "2026-12-25T09:21:00+01:00",
       "teaser": "Z dniem 1 stycznia 2027 r. wprowadzone zostają skorygowane rozkłady jazdy linii S, 146, 173 i 770. Zmiany dotyczą pojedynczych…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-29T23:00:02.403952+01:00"
+      "metadata_checked": "2026-12-30T10:04:13.363470+01:00"
     },
     {
       "category": "city",
@@ -109,7 +104,20 @@
       "published": "2026-12-23T13:41:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/c1a72fdcb3fe8626475690e479ea1994.jpg",
       "teaser": "W związku z awarią PEWIK-u na ul. Płk. Dąbka, na wysokości budynku nr 232, wprowadzono czasowe zwężenie jezdni.",
-      "metadata_checked": "2026-12-29T23:00:02.403952+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-30T10:04:13.363470+01:00"
+    },
+    {
+      "category": "city",
+      "source": "Miasto Gdynia",
+      "title": "21.12.2026 ul. Słowicza – zmiany w organizacji ruchu",
+      "url": "https://www.gdynia.pl/mieszkaniec/komunikaty-3,7205/ul-slowicza-zmiany-w-organizacji-ruchu,600579",
+      "first_seen": "2026-12-30T10:04:13.363470+01:00",
+      "embed_allowed": false,
+      "teaser": "Od 22 grudnia na ul. Słowiczej oraz ulicach Modrzewiowej i Rumskiej zostaną wprowadzone zmiany w stałej organizacji ruchu.",
+      "published": "2026-12-21T15:43:00+01:00",
+      "image": "https://www.gdynia.pl/cache/images/600x0/c1a72fdcb3fe8626475690e479ea1994.jpg",
+      "metadata_checked": "2026-12-30T10:04:13.363470+01:00"
     },
     {
       "category": "transport",
@@ -120,7 +128,7 @@
       "updated": "2026-12-17T22:37:00+01:00",
       "teaser": "Z dniem 23 grudnia 2026 r. wprowadzone zostają skorygowane rozkłady jazdy linii 28, 710 i 740. Zmiany dotyczą jedynie pojedynczych…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-29T23:00:02.403952+01:00"
+      "metadata_checked": "2026-12-30T10:04:13.363470+01:00"
     },
     {
       "category": "transport",
@@ -131,7 +139,7 @@
       "updated": "2026-12-17T22:36:00+01:00",
       "teaser": "W dniach od 28 grudnia 2026 r. do 1 stycznia 2027 r. komunikacja miejska funkcjonować będzie według zmienionych zasad. Od…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-29T23:00:02.403952+01:00"
+      "metadata_checked": "2026-12-30T10:04:13.363470+01:00"
     },
     {
       "category": "transport",
@@ -142,7 +150,7 @@
       "updated": "2026-12-17T22:35:00+01:00",
       "teaser": "Komunikat w sprawie zakończenia sprzedaży biletów okresowych ZKM w Gdyni oraz biletów MZKZG w placówkach Poczty Polskiej S.A. Informujemy, że…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-29T23:00:02.403952+01:00"
+      "metadata_checked": "2026-12-30T10:04:13.363470+01:00"
     },
     {
       "category": "city",
@@ -153,7 +161,8 @@
       "published": "2026-12-17T12:42:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/77f0472c49697d551a42cbbb60198fd6.jpg",
       "teaser": "W okresie świąteczno-noworocznym Centrum Obsługi Mieszkańca i biura Strefy Płatnego Parkowania będą funkcjonować w zmienionych godzinach.",
-      "metadata_checked": "2026-12-29T23:00:02.403952+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-30T10:04:13.363470+01:00"
     },
     {
       "category": "city",
@@ -164,7 +173,8 @@
       "published": "2026-12-16T09:45:00+01:00",
       "image": "https://www.gdynia.pl/cache/images/600x0/9c5d737d1a72b49c7b5e0d726c658bb5.jpg",
       "teaser": "Święta Bożego Narodzenia oraz okres świąteczno-noworoczny to szczególny czas. Z racji wielu dni wolnych od pracy, komunikacja miejska od 19…",
-      "metadata_checked": "2026-12-29T23:00:02.403952+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-30T10:04:13.363470+01:00"
     },
     {
       "category": "transport",
@@ -175,7 +185,7 @@
       "updated": "2026-12-15T11:17:00+01:00",
       "teaser": "Z dniem 21 grudnia 2026 r. (poniedziałek), na wniosek Urzędu Miasta Sopotu, wprowadzone zostają zmiany w funkcjonowaniu linii 177. Funkcjonowanie…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-29T23:00:02.403952+01:00"
+      "metadata_checked": "2026-12-30T10:04:13.363470+01:00"
     },
     {
       "category": "gkm",
@@ -187,7 +197,7 @@
       "image": "https://zkmgdynia.pl/data/domains/1/pl/c_news/9292/4286/images/1200px-1950te-star52-kuleszazkonduktorkami.jpg",
       "teaser": "Trasa linii 121 w ciągu 70 lat jej funkcjonowania była zmieniania kilkunastokrotnie i co charakterystyczne w dniu jubileuszu nie miała…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-29T23:00:02.403952+01:00"
+      "metadata_checked": "2026-12-30T10:04:13.363470+01:00"
     },
     {
       "category": "transport",
@@ -198,7 +208,7 @@
       "updated": "2026-12-06T13:23:00+01:00",
       "teaser": "W związku z przebudową ul. Tetmajera w Gdyni i wprowadzeniem jednego kierunku ruchu na tej ulicy, od 24 sierpnia 2026…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-29T23:00:02.403952+01:00"
+      "metadata_checked": "2026-12-30T10:04:13.363470+01:00"
     },
     {
       "category": "transport",
@@ -209,7 +219,7 @@
       "updated": "2026-12-04T18:20:00+01:00",
       "teaser": "W związku z pracami drogowymi i naprawą gwarancyjną nawierzchni zatoki przystankowej, od 7 grudnia 2026 r. (poniedziałek) do ok. 3…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-29T23:00:02.403952+01:00"
+      "metadata_checked": "2026-12-30T10:04:13.363470+01:00"
     },
     {
       "category": "transport",
@@ -220,7 +230,7 @@
       "updated": "2026-11-27T08:54:00+01:00",
       "teaser": "W związku z przebudową ul. Dębogórskiej w Rumi i częściowym zamknięciem Ronda Jana Pawła II, od czwartku 6 sierpnia 2026…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-29T23:00:02.403952+01:00"
+      "metadata_checked": "2026-12-30T10:04:13.363470+01:00"
     },
     {
       "category": "gkm",
@@ -232,7 +242,7 @@
       "image": "https://zkmgdynia.pl/data/domains/1/pl/c_news/9292/4285/images/211889.jpg",
       "teaser": "Próbne egzemplarze legendarnego autobusu przegubowego Ikarus 280 powstały w latach 1971-1972. Ich seryjną produkcję uruchomiono w 1973 r. w zakładach…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-29T23:00:02.403952+01:00"
+      "metadata_checked": "2026-12-30T10:04:13.363470+01:00"
     },
     {
       "category": "transport",
@@ -243,7 +253,7 @@
       "updated": "2026-10-04T10:20:00+02:00",
       "teaser": "W związku z rozpoczęciem budowy nowego wiaduktu w ciągu ul. Dąbka w Gdyni i koniecznością wprowadzenia tymczasowej organizacji ruchu, od…",
       "embed_allowed": true,
-      "metadata_checked": "2026-12-29T23:00:02.403952+01:00"
+      "metadata_checked": "2026-12-30T10:04:13.363470+01:00"
     },
     {
       "category": "city",
@@ -253,7 +263,8 @@
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2025-07-30T11:35:00+02:00",
       "teaser": "Regulamin strony internetowej „Urząd Miasta Gdyni” w serwisie Facebook.com",
-      "metadata_checked": "2026-12-29T23:00:02.403952+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-30T10:04:13.363470+01:00"
     },
     {
       "category": "city",
@@ -262,7 +273,8 @@
       "url": "https://www.gdynia.pl/dla-mediow/serwis-foto,4123/serwis-foto,576871",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2023-10-05T15:03:00+02:00",
-      "metadata_checked": "2026-12-29T23:00:02.403952+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-30T10:04:13.363470+01:00"
     },
     {
       "category": "city",
@@ -271,7 +283,8 @@
       "url": "https://www.gdynia.pl/mieszkaniec/aktualnosci-14,7189/biuro-planowania-przestrzennego-miasta-gdyni,496354",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2021-08-19T08:00:00+02:00",
-      "metadata_checked": "2026-12-29T23:00:02.403952+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-30T10:04:13.363470+01:00"
     },
     {
       "category": "city",
@@ -281,7 +294,8 @@
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2021-07-13T12:00:00+02:00",
       "teaser": "Profil „Gdynia” jest oficjalnym kanałem Urzędu Miasta Gdyni w serwisie Facebook.com. Znajdziecie tu m.in. informacje dla mieszkańców, turystów o bieżących…",
-      "metadata_checked": "2026-12-29T23:00:02.403952+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-30T10:04:13.363470+01:00"
     },
     {
       "category": "city",
@@ -290,7 +304,8 @@
       "url": "https://www.gdynia.pl/ue/projekty-europejskie,8068/projekty-europejskie,532805",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2019-01-08T11:24:00+01:00",
-      "metadata_checked": "2026-12-29T23:00:02.403952+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-30T10:04:13.363470+01:00"
     },
     {
       "category": "city",
@@ -299,7 +314,8 @@
       "url": "https://www.gdynia.pl/dla-mediow/regulamin-korzystania-z-portalu-www-gdynia-pl,7571/regulamin-korzystania-z-portalu-www-gdynia-pl,515827",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2018-01-05T15:03:00+01:00",
-      "metadata_checked": "2026-12-29T23:00:02.403952+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-30T10:04:13.363470+01:00"
     },
     {
       "category": "city",
@@ -308,7 +324,8 @@
       "url": "https://www.gdynia.pl/dla-mediow/polityka-prywatnosci-portalu-www-gdynia-pl,7572/polityka-prywatnosci,515824",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2018-01-05T14:53:00+01:00",
-      "metadata_checked": "2026-12-29T23:00:02.403952+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-30T10:04:13.363470+01:00"
     },
     {
       "category": "city",
@@ -317,7 +334,8 @@
       "url": "https://www.gdynia.pl/dla-mediow/kamery,6546/kamery-nowe,502840",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2017-11-29T14:15:00+01:00",
-      "metadata_checked": "2026-12-29T23:00:02.403952+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-30T10:04:13.363470+01:00"
     },
     {
       "category": "city",
@@ -326,7 +344,8 @@
       "url": "https://www.gdynia.pl/wykaz-miejscowych-planow-zagospodarowania-przestrzennego,7193/biuro-planowania-przestrzennego-miasta-gdynia,496359",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2017-10-03T11:00:00+02:00",
-      "metadata_checked": "2026-12-29T23:00:02.403952+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-30T10:04:13.363470+01:00"
     },
     {
       "category": "city",
@@ -335,7 +354,8 @@
       "url": "https://www.gdynia.pl/dla-mediow/gdynskie-aplikacje,7254/aplikacje,496218",
       "first_seen": "2026-12-13T20:49:10.922260+01:00",
       "published": "2017-07-06T12:37:00+02:00",
-      "metadata_checked": "2026-12-29T23:00:02.403952+01:00"
+      "embed_allowed": false,
+      "metadata_checked": "2026-12-30T10:04:13.363470+01:00"
     }
   ],
   "sources": {
@@ -345,8 +365,44 @@
   },
   "initial": false,
   "morning": {
-    "at": "2026-12-29T08:45:29.680564+01:00",
+    "at": "2026-12-30T10:04:13.363470+01:00",
     "items": [
+      {
+        "category": "city",
+        "source": "Miasto Gdynia",
+        "title": "Co nowego Szukamy projektanta trakcji trolejbusowej i buspasa na ul. Morskiej",
+        "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/szukamy-projektanta-trakcji-trolejbusowej-i-buspasa-na-ul-morskiej,600647",
+        "first_seen": "2026-12-30T10:04:13.363470+01:00",
+        "embed_allowed": false,
+        "teaser": "Gmina ogłosiła postępowanie przetargowe na opracowanie dokumentacji projektowo-kosztorysowej dla budowy trakcji trolejbusowej w ul. Morskiej. Chodzi o odcinek od skrzyżowania…",
+        "published": "2026-12-30T09:00:00+01:00",
+        "image": "https://www.gdynia.pl/cache/images/600x0/46a3790bdf83ba9c7a8a8d7aeb07936e.jpg",
+        "metadata_checked": "2026-12-30T10:04:13.363470+01:00"
+      },
+      {
+        "category": "city",
+        "source": "Miasto Gdynia",
+        "title": "Co nowego Nowy park w samym sercu Gdyni",
+        "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/nowy-park-w-samym-sercu-gdyni,600640",
+        "first_seen": "2026-12-29T16:58:11.475412+01:00",
+        "published": "2026-12-29T12:30:00+01:00",
+        "image": "https://www.gdynia.pl/cache/images/600x0/253192c692253117dab7c42f3b92beed.jpg",
+        "teaser": "Gdynianki i Gdynianie już wkrótce będą mogli odwiedzić nowe miejsce do odpoczynku, spacerów i sąsiedzkich spotkań. Między ulicami Armii Krajowej,…",
+        "embed_allowed": false,
+        "metadata_checked": "2026-12-30T10:04:13.363470+01:00"
+      },
+      {
+        "category": "city",
+        "source": "Miasto Gdynia",
+        "title": "Co nowego Gdyńscy seniorzy w stu kadrach na stulecie miasta",
+        "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/gdynscy-seniorzy-w-stu-kadrach-na-stulecie-miasta,600634",
+        "first_seen": "2026-12-29T16:58:11.475412+01:00",
+        "published": "2026-12-29T11:00:00+01:00",
+        "image": "https://www.gdynia.pl/cache/images/600x0/5e6858eaebc015d537e8cca8caadf589.jpg",
+        "teaser": "Sto fotografii wybranych spośród 25 tysięcy zdjęć wykonanych na przestrzeni dziesięciu lat. Każda z nich jest zapisem emocji, wspomnień i…",
+        "embed_allowed": false,
+        "metadata_checked": "2026-12-30T10:04:13.363470+01:00"
+      },
       {
         "category": "city",
         "source": "Miasto Gdynia",
@@ -357,19 +413,7 @@
         "image": "https://www.gdynia.pl/cache/images/600x0/7d15829d75135e7cda0dd15a17e1af35.jpeg",
         "teaser": "Kilka sekund kolorowych rozbłysków na niebie dla jednych jest atrakcją, dla innych oznacza strach, cierpienie i poczucie zagrożenia. Huk petard…",
         "embed_allowed": false,
-        "metadata_checked": "2026-12-29T08:45:29.680564+01:00"
-      },
-      {
-        "category": "city",
-        "source": "Miasto Gdynia",
-        "title": "28.12.2026 Ostrzeżenie meteorologiczne przed wiatrem",
-        "url": "https://www.gdynia.pl/mieszkaniec/komunikaty-3,7205/ostrzezenie-meteorologiczne-nr-146,600627",
-        "first_seen": "2026-12-28T13:57:09.803210+01:00",
-        "published": "2026-12-28T12:01:00+01:00",
-        "image": "https://www.gdynia.pl/cache/images/600x0/83364feb40202959d67c7c3a558e8120.jpg",
-        "teaser": "Sztorm/2 Strefa brzegowa - część wschodnia Wiatr południowo-zachodni, skręcający na zachodni 5 do 6, w porywach 7, wieczorem wzrastający na…",
-        "embed_allowed": false,
-        "metadata_checked": "2026-12-29T08:45:29.680564+01:00"
+        "metadata_checked": "2026-12-30T10:04:13.363470+01:00"
       },
       {
         "category": "city",
@@ -381,31 +425,7 @@
         "image": "https://www.gdynia.pl/cache/images/600x0/dca6cb8b8f061c06d68b3f23284e75f2.jpg",
         "teaser": "Informacje o zagrożeniach w najbliższej okolicy, ostrzeżenia służb państwowych oraz wskazówki, jak zachować się w sytuacjach kryzysowych. To wszystko znajdziemy…",
         "embed_allowed": false,
-        "metadata_checked": "2026-12-29T08:45:29.680564+01:00"
-      },
-      {
-        "category": "city",
-        "source": "Miasto Gdynia",
-        "title": "Co nowego Sto lat życia w mieście z „Rocznikiem Statystycznym Gdyni 2026”",
-        "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/sto-lat-zycia-w-miescie-z-rocznikiem-statystycznym-gdyni-2026,600533",
-        "first_seen": "2026-12-26T16:55:32.250536+01:00",
-        "published": "2026-12-26T12:00:00+01:00",
-        "image": "https://www.gdynia.pl/cache/images/600x0/71cf9cb89016ea329ec740fee4b12a94.jpg",
-        "teaser": "Zaledwie 379 samochodów osobowych, ponad 8 tys. rowerów, osiem kin, kilkadziesiąt zakładów szewskich i konie wykorzystywane do wywożenia śmieci. Tak…",
-        "embed_allowed": false,
-        "metadata_checked": "2026-12-29T08:45:29.680564+01:00"
-      },
-      {
-        "category": "city",
-        "source": "Miasto Gdynia",
-        "title": "Co nowego Kiedyś zamarzało morze, dziś wypatrujemy płatków śniegu",
-        "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/kiedys-zamarzalo-morze-dzis-wypatrujemy-platkow-sniegu,600602",
-        "first_seen": "2026-12-25T17:03:03.061153+01:00",
-        "published": "2026-12-25T17:00:00+01:00",
-        "image": "https://www.gdynia.pl/cache/images/600x0/aed7b925ccd9189df44481255f8ea9fe.jpg",
-        "teaser": "Zasypane śniegiem ulice, sanki, bałwany, kilkunastostopniowe mrozy i lód w gdyńskim porcie. Takie obrazy zimy wielu z nas pamięta jeszcze…",
-        "embed_allowed": false,
-        "metadata_checked": "2026-12-29T08:45:29.680564+01:00"
+        "metadata_checked": "2026-12-30T10:04:13.363470+01:00"
       }
     ]
   }
