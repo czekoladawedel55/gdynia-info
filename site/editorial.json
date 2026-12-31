@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T12:58:16+01:00",
+  "checked_at": "2026-12-31T15:59:38+01:00",
   "items": [
     {
       "category": "transport",
@@ -13,9 +13,9 @@
       "category": "transport",
       "source": "ZKM Gdynia",
       "published": null,
-      "title": "6 stycznia zmiany komunikacji podczas orszaków w Gdyni i Żukowie",
-      "summary": "ZKM zapowiada zmiany 6 stycznia 2027 r. około 12:40–14:15 na liniach Z, 22, 23, 24, 29, 32, 33, 105, 133 i 282. Miasto w komunikacie z 29 grudnia zapowiedziało utrudnienia drogowe w centrum Gdyni podczas przemarszu około 13:00–14:30.",
-      "url": "https://zkmgdynia.pl/komunikaty/"
+      "title": "6 stycznia zmiany komunikacji także w Rumi – ZKM uwzględnia linię R",
+      "summary": "ZKM w wykazie na stronie głównej uwzględnia orszaki w Gdyni, Rumi i Żukowie 6 stycznia 2027 r., około 12:40–14:15. Wśród linii objętych zmianami wymienia także R, obok Z, 22, 23, 24, 29, 32, 33, 105, 133 i 282. Szczegółów zmiany linii R ani daty aktualizacji nie potwierdzono.",
+      "url": "https://zkmgdynia.pl/?id=224&lang=pl&mod=komunikaty"
     },
     {
       "category": "transport",
