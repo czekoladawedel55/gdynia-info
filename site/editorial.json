@@ -1,6 +1,14 @@
 {
-  "checked_at": "2026-12-31T10:22:01+01:00",
+  "checked_at": "2026-12-31T12:58:16+01:00",
   "items": [
+    {
+      "category": "transport",
+      "source": "Trojmiasto.pl (informacja ZDM Gdynia)",
+      "published": "2026-12-31T11:00:00+01:00",
+      "title": "ZDM potwierdza likwidację buspasa na Chwarznieńskiej",
+      "summary": "Po otwarciu Obwodnicy Witomina 23 grudnia zlikwidowano tymczasowy buspas na ul. Chwarznieńskiej w kierunku centrum. Pozostałe oznakowanie ma usunąć wykonawca. Informację ZDM opublikowano 31 grudnia; dokładnej daty likwidacji nie podano.",
+      "url": "https://www.trojmiasto.pl/wiadomosci/Buspas-na-Chwarznienskiej-zlikwidowany-n231179.html"
+    },
     {
       "category": "transport",
       "source": "ZKM Gdynia",
@@ -40,14 +48,6 @@
       "title": "Linie 204 i 252 wrócą na stałe trasy",
       "summary": "Od 2 stycznia 2027 r., po zakończeniu prac na ul. Tetmajera, linie 204 i 252 wracają na stałe trasy oraz do pętli Norwida. W stronę Działek Leśnych – Sztumskiej obie linie zachowają postój na przystanku Dom Marynarza 02. MZKZG zaktualizował komunikat 28 grudnia.",
       "url": "https://mzkzg.org/komunikaty/przywrocenie-stalych-tras-linii-zkm-w-gdyni-691"
-    },
-    {
-      "category": "transport",
-      "source": "PKS Gdynia",
-      "published": "2026-12-24",
-      "title": "Od stycznia mniej kursów PKS 672 na Karwiny",
-      "summary": "Od 1 stycznia 2027 r. przewoźnik ograniczy część kursów między Gdynią, Szemudem i Wejherowem. Wieczorny odjazd z Gdyni do Wejherowa zostanie przesunięty z 19:25 na 18:50 w dni robocze. Nowe regionalne linie 741 i 742 zapewnią przesiadki na linię Z w Miszewie i Chwaszczynie.",
-      "url": "https://pksgdynia.pl/zmiany-w-ofercie-przewozowej-od-1-stycznia-2027-r/"
     },
     {
       "category": "transport",
