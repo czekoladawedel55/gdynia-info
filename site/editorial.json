@@ -1,6 +1,14 @@
 {
-  "checked_at": "2026-12-31T15:59:38+01:00",
+  "checked_at": "2027-01-01T11:59:12+01:00",
   "items": [
+    {
+      "category": "transport",
+      "source": "Miasto Gdynia",
+      "published": "2027-01-01",
+      "title": "Gdynia przygotowuje przekazanie organizacji komunikacji metropolii od 2028 r.",
+      "summary": "Miasto potwierdziło powstanie ustawowego związku metropolitalnego 1 stycznia 2027 r. Gdynia, Gdańsk i Wejherowo przygotowują przekazanie organizacji transportu publicznego od 2028 r. Podstawą przyszłego systemu ma być kolej. Ceny biletów, zakres i szczegółowe terminy integracji nie są jeszcze ustalone.",
+      "url": "https://www.gdynia.pl/mieszkaniec/co-nowego%2C2774/od-1-stycznia-po-dekadzie-staran-pomorze-ma-ustawowa-metropolie%2C600650"
+    },
     {
       "category": "transport",
       "source": "Trojmiasto.pl (informacja ZDM Gdynia)",
@@ -24,14 +32,6 @@
       "title": "Przetarg na projekt nowej trakcji trolejbusowej przy Morskiej",
       "summary": "Miasto szuka projektanta sieci w kierunku centrum między Owsianą a Zbożową oraz buspasa od Zbożowej w stronę Kcyńskiej. Oferty do 7 stycznia 2027 r., godz. 10:00. Dokumentacja ma powstać w 46 tygodni od podpisania umowy; to jeszcze nie budowa.",
       "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/szukamy-projektanta-trakcji-trolejbusowej-i-buspasa-na-ul-morskiej,600647"
-    },
-    {
-      "category": "transport",
-      "source": "Miasto Gdynia",
-      "published": "2026-12-30T11:45:00+01:00",
-      "title": "Nowa metropolia od stycznia z priorytetem integracji komunikacji",
-      "summary": "1 stycznia 2027 r. formalnie powstanie Gdański Obszar Metropolitalny obejmujący 61 samorządów. Wśród zadań są wspólne taryfy i koordynacja połączeń. Pełne wykonywanie zadań publicznych przewidziano od kwietnia; nie oznacza to natychmiastowej zmiany biletów.",
-      "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/1-stycznia-rusza-metropolia-z-prawdziwego-zdarzenia,600649"
     },
     {
       "category": "transport",
