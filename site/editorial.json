@@ -1,6 +1,14 @@
 {
-  "checked_at": "2027-01-01T11:59:12+01:00",
+  "checked_at": "2027-01-01T19:01:11+01:00",
   "items": [
+    {
+      "category": "city",
+      "source": "Radio Gdańsk",
+      "published": "2027-01-01T17:15:00+01:00",
+      "title": "Gdynia planuje inwestycje drogowe, ale budżet na 2027 r. nadal nieuchwalony",
+      "summary": "Według informacji dyrektora ds. inwestycji projekt budżetu przewiduje ok. 16 mln zł na dokończenie wiaduktu przy ul. Dąbka oraz ok. 10 mln zł na drogę rowerową i chodnik przy Wielkopolskiej. Planowana jest także przebudowa Morskiej między węzłem Żołnierzy Wyklętych a Kalksztajnów. Finansowanie nie jest jeszcze ostatecznie zatwierdzone.",
+      "url": "https://radiogdansk.pl/wiadomosci/trojmiasto/2027/01/01/nie-ma-budzetu-ale-sa-plany-tak-gdynia-wchodzi-w-2027-rok/"
+    },
     {
       "category": "transport",
       "source": "Miasto Gdynia",
@@ -88,14 +96,6 @@
       "title": "GKM podpisała umowę na 20 elektrobusów – planowany start jesienią 2027",
       "summary": "Miasto potwierdziło kontrakt z 21 grudnia i plan skierowania nowych pojazdów na połączenia z Sopotem i Kosakowem od 1 października 2027 r. Oba projekty obejmują łącznie 4 autobusy 10,5 m, 19 autobusów 12 m i 17 przegubowych 18 m oraz 40 ładowarek. Drugi kontrakt planowany jest na styczeń.",
       "url": "https://www.gdynia.pl/mieszkaniec/co-nowego%2C2774/podpisano-umowe-na-dostawe-pierwszych-20-elektrobusow%2C600567"
-    },
-    {
-      "category": "transport",
-      "source": "ZKM Gdynia",
-      "published": "2026-12-25T09:26:00+01:00",
-      "title": "Rozkłady feryjne i obsługa nocy sylwestrowej",
-      "summary": "28–31 grudnia obowiązują rozkłady feryjne. W noc sylwestrową wszystkie kursy linii nocnych zaplanowano pojazdami przegubowymi, z możliwością dodatkowych kursów. 1 stycznia obowiązują rozkłady świąteczne, od 2 stycznia stałe zasady.",
-      "url": "https://zkmgdynia.pl/komunikaty/funkcjonowanie-komunikacji-w-okresie-swiateczno-noworocznym-553"
     }
   ]
 }
